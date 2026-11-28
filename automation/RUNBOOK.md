@@ -1,4 +1,25 @@
-# Kunlik avtomatik ish (har kuni 12:00, Toshkent)
+# Kunlik avtomatik ish (har kuni ~17:00, Toshkent; Instagram yuklash ERTASI kuni 05:00–16:00 har soatda)
+
+## 0.0 YUKLASH JADVALI (egasi 2026-11-28, QAT'IY — boshqa bo'limlardan ustun)
+- Instagram'ga har kuni 05:00 dan 16:00 gacha (Toshkent) HAR SOATDA 1 TA Reels (kuniga 12 ta). Yuklashni rejali vazifaning soatlik qismi (`yukla.py`, HH:58 da) bajaradi.
+- Kunlik ish (~17:00) Reels'ni YUKLAMAYDI va `create_video_post` ni CHAQIRMAYDI: 12 ta video tayyorlanadi, ular ERTAGA chiqadi.
+- Har video barcha tekshiruvlardan (qc, langcheck, hookcheck, kontakt-varaq) o'tgach `media/` ga qo'shiladi va push qilinadi (`pub4.sh`, prefiks ertangi sana, masalan `n29_`). URL faqat commit SHA bilan: `https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/<SHA>/media/<fayl>`; har URL `curl -sI` da 200.
+- Navbat fayli `automation/queue/<ERTANGI SANA>.json`: `{"date":"YYYY-MM-DD","items":[{"slot":5,"id":"v01","name":"NOM","type":"Horror","sec":37.3,"video_url":"<SHA URL>","caption":"1-qator hook\n2-qator chaqiriq\n#heshteg #heshteg #uzbek","thumb_offset":1500,"tg_after":null}, ...]}`. slot 5..16, takrorsiz, jami 12. Bir xil tur ketma-ket kelmasin; izohdagi A/B ovoziga bog'liq seriya 1-qismlari ertalabki slotlarga.
+- Reels'ga bog'liq Telegram kanal posti (horror davomi/yakuni, "natija Telegramda" so'rovnomasi) kunlik ishda YUBORILMAYDI: elementning `tg_after` maydoniga Bot API JSON (`{"method":"sendPhoto"|"sendPoll","params":{...buyurtma tugmasi bilan}}`) qilib yoziladi; soatlik qism Reels chiqishi bilan yuboradi.
+- AI yangilik videolari, haftalik postlar, story va izohlarga javob kunlik ishda bajariladi; promo post va story uchun BUGUN allaqachon chiqqan Reels'lardan eng yaxshisi olinadi.
+- Navbat fayli python bilan tekshiriladi (JSON, slotlar, URL 200, caption bo'sh emas), `ccr-be4dfb80-ltms6l` ga push qilinadi va `git show FETCH_HEAD:automation/queue/<sana>.json` bilan remote'da tasdiqlanadi (4 urinish; o'tmasa hisobotda ⚠️).
+- Bugungi natija: `automation/queue/<BUGUN>.json` dagi videolardan nechtasi Instagram'ga chiqqanini Windsor get_data bilan sanang.
+- Hisobot sarlavhasi: "✅ 12/12 video tayyor — ertaga 05:00–16:00 har soatda 1 tadan yuklanadi" (kam bo'lsa "⚠️ N/12 tayyor ..."), alohida qator "📤 Bugun Instagram'ga chiqdi: N/M" (bugungi navbat bo'lmasa yozilmaydi). Tahlilda reel turini navbat faylidan (slot) toping.
+
+## 0.0b O'SISH QOIDALARI (egasi 2026-11-28, QAT'IY — boshqa bo'limlardan ustun)
+Asos — 26–27-noyabr: hech bir video 5 mingdan oshmadi, ulashish 0–16, o'rtacha tomosha 10–14 s. Portlaganlar keng mavzu va ko'p ulashish bilan: o'zga sayyoraliklar challenge 190k (10 277 ulashish), jumboq 36k (437), "o'zbek onasi gaplari" 26k, multfilm jangi 30k.
+- G1. Mavzu keng, hammaga tanish: oila, ona, maktab, bolalik, to'y, mahalla, hayotiy vaziyat, jumboq. Tor mavzular (telefon/brend nomlari, biznes, AI texnikasi) YO'Q.
+- G2. Har kuni 2 ta isbotlangan format: 1 ta jumboq/test ("Faqat aqlli odamlar 5 soniyada topadi") va 1 ta "Har bir o'zbek ..." videosi. Ular 1 ta jang va 1 ta "kimni tanlaysiz" o'rniga; jami 12 ta qoladi. Tarkib: horror 5, jang 2, Claude 2, kimni tanlaysiz 1, jumboq 1, "Har bir o'zbek" 1.
+- G3. Reklama kam: Telegram chaqirig'i kuniga FAQAT 2 ta videoda — 1 horror ("davomi Telegramda") va 1 Claude (faqat oxirida; Claude videosi o'rtasidagi to'xtatish olib tashlanadi). Qolgan videolar va caption'larda faqat like/obuna/ulashish. Reels'da "pul ishlash", "xizmat", "buyurtma" so'zlari yo'q.
+- G4. Har videoda ulashishga aniq sabab: "buni onangga/sinfdoshingga/do'stingga yubor", "do'stingni belgila — u topa oladimi?".
+- G5. Birinchi 1 soniya: katta yozuvli savol yoki raqam + harakat; kadr har 2–3 s da almashadi; uzunlik ko'proq 30–33 s.
+- G6. Bir xil shablon yoki hook 2 kun ketma-ket takrorlanmasin.
+- G7. Hisobotning "Kechagi natija" qatorida jami ulashish va o'rtacha tomosha vaqtini oldingi kun bilan solishtiring. Nishon: ulashish/ko'rish ≥ 1%, o'rtacha tomosha ≥ 15 s.
 
 MAJBURIY: HAR BIR videoda (Instagram ham, kanal ham, reklama ham) ovozga sinxron KO'K subtitr (#3db4ff, qora kontur; kalit so'z sariq) bo'lsin (lib.js `drawSub`, har gap uchun). Subtitrsiz video joylanmaydi: yuklashdan oldin kadrlarda subtitr borligini tekshiring.
 
@@ -20,10 +41,10 @@ Egasi hech narsa qilmaydi. Savol bermang, oxirigacha o'zingiz bajaring. Egasiga 
 
 ## 0.3 Egasi 2026-11-24 (kech) QAT'IY qoidalari
 - **Har qanday video 40 soniyadan OSHMASIN. Uzunlik 30-40 s oralig'ida bo'lsin (30, 35, 40 s aralash, hammasi bir xil emas).** Horror ham 30-40 s (~65-85 so'z), boshqalar 30-40 s. Tayyor videoni `ffprobe` bilan tekshiring; 40 s dan oshsa matnni qisqartirib qayta yarating.
-- **Horror videolardan 2 tasi** oxirida Telegram kanalni reklama qilib tugasin ("Shunday hikoyalar va AI yangiliklari uchun profildagi havola orqali Telegram kanalimizga o'ting!" + `endCard`/`subscribeBtn`). Qolgan 3 tasi odatiy cliffhanger/savol bilan tugaydi. Bu 1.1-bo'limdagi "davomi Telegramda" videosidan alohida emas: bittasi shu ikkisining ichida bo'lishi mumkin.
+- **(0.0b G3 bo'yicha ESKIRDI: endi faqat 1 horror "davomi Telegramda")** ~~Horror videolardan 2 tasi~~ oxirida Telegram kanalni reklama qilib tugasin ("Shunday hikoyalar va AI yangiliklari uchun profildagi havola orqali Telegram kanalimizga o'ting!" + `endCard`/`subscribeBtn`). Qolgan 3 tasi odatiy cliffhanger/savol bilan tugaydi. Bu 1.1-bo'limdagi "davomi Telegramda" videosidan alohida emas: bittasi shu ikkisining ichida bo'lishi mumkin.
 - **Qahramonda ko'k quloqchin/mikrofon YO'Q** (hamma videoda). `drawHost` da faqat `headset:true` berilsa chiziladi; hech qachon bermang.
 - **Horror uchun yuklangan skillarni ishlating**: `anthropic-skills:qishloq-horror-2d` (2D tungi qishloq, 40-55 s -> 45 s ga qisqartiring), `anthropic-skills:3d-horror-videolar` (hikoya tuzilmasi, yovuz/joy/syujet g'oyalari). Skilldagi blokli/Roblox vizualni ISHLATILMAYDI, faqat ssenariy, struktura va g'oyalar. 5 horrordan kamida 1 tasi `qishloq-horror-2d` uslubida bo'lsin.
-- **Hisobot**: Instagramga hammasi yuklangach botga QISQA matn: "Hammasi muvaffaqiyatli yuklandi (soni/reja)", yo'nalish bo'yicha videolar nomi va soniyasi (`report.py` shu shaklda). Uzun matn yozmang.
+- **Hisobot**: Instagramga hammasi yuklangach botga QISQA matn: "✅ 12/12 video tayyor — ertaga 05:00–16:00 har soatda 1 tadan yuklanadi" (0.0-bo'lim), yo'nalish bo'yicha videolar nomi va soniyasi (`report.py` shu shaklda). Uzun matn yozmang.
 
 ## 0.4 STRATEG TSIKLI (egasi 2026-11-24, QAT'IY; 0.2 ning o'rniga ham shu amal qiladi)
 Siz 10 yillik tajribali Instagram Reels strateg, tahlilchi va prodyuserisiz. Maqsad: 30 kunda 50 000+ obunachi, har video o'rtacha 100 000 ko'rish. Har video va har kun oldingisidan yaxshi bo'lsin. Format 9:16, 30-40 s, kuniga 12 ta, o'zbekcha.
@@ -105,7 +126,7 @@ Siz 10 yillik tajribali Instagram Reels strateg, tahlilchi va prodyuserisiz. Maq
 ## 1.3 Claude suhbat videosi qoidalari
 - **Claude qahramoni** = pikselli apelsin-rang qisqichbaqa (`claude.png`, `drawClaude2d` shunga mos chizadi: ikkita qora kvadrat ko'z, yon qo'llar, 4 oyoq). Boshqa shaklda chizmang. Sahna `SPEC.scene` bilan (`desk` yoki `space`; yangi sahnalarni `tmpl2d_claude.js` ga qo'shing). Namuna: `examples/claude_space_spec.json` (kosmik stantsiya, kislorod).
 - Qahramon: egasi yuborgan rasm `claude.png` (agar yo'q bo'lsa `drawClaude2d`). Har safar BOSHQA muhit (ofis, shifoxona, maktab, kosmos, oshxona...), BOSHQA muammo, BOSHQA stil; odam qahramoni va kasbi ham har kuni yangi.
-- **Video o'rtasida (taxminan 40-60% da)** Claude to'xtaydi: "To'xtang! Davom etishdan oldin Telegram kanalimizga o'tib oling, u yerda AI yangiliklari va darslar bor!" va hikoya davom etadi.
+- **(0.0b G3: BEKOR QILINDI — o'rtadagi to'xtatish yo'q; Telegram chaqirig'i faqat 1 Claude videosining oxirida, ikkinchisida faqat like/obuna/ulashish)** ~~Video o'rtasida~~ Claude to'xtaydi: "To'xtang! Davom etishdan oldin Telegram kanalimizga o'tib oling, u yerda AI yangiliklari va darslar bor!" va hikoya davom etadi.
 - **Oxirida**: "Sizga ham shunday videolar, slayd yasash yoki AI yangiliklari kerak bo'lsa, profildagi havola orqali Telegram kanalimizga o'ting!" + obuna/like.
 
 ## 1.4a Tayyor shablonlar (sinovdan o'tgan, 2026-11-24)
@@ -127,16 +148,16 @@ Siz 10 yillik tajribali Instagram Reels strateg, tahlilchi va prodyuserisiz. Maq
 - **Xato tutish**: bitta video 2 urinishda chiqmasa uni o'tkazib yuboring va hisobotga yozing; butun ishni to'xtatmang. TTS 400 xatosi: boshqa modelga o'ting (`tts.py` o'zi qiladi). Kunlik TTS limiti tugasa `tts.py` 08:00 UTC gacha (<=2 soat) kutadi.
 - Ovoz uzunligi nishoni: 1 so'z ~0.45 s (pauzalar bilan). Horror 65-85 so'z (30-40 s).
 
-## 1. Instagram: 18 ta video (avval shu)
+## 1. Instagram: 12 ta video (avval shu; yuklash 0.0 bo'yicha ertaga)
 - Talablar: `instagram_prompt.md` (qat'iy).
 - Trend: boshlashdan oldin WebSearch bilan shu haftaning Instagram Reels / TikTok trendlarini (formatlar, hook'lar, mavzular, O'zbekiston va dunyo bo'yicha) qidiring va bugungi 18 ta mavzuni ularga moslang. Har kuni mavzu, hook, shablon va vizual uslub yangi bo'lsin; history.md dagilarni takrorlamang.
-- **Tarkib (Instagram'ga KUNIGA 12 ta Reels, egasi 2026-11-24 da belgilagan, QAT'IY):** (1) horror/sirli hikoya **5** — har safar boshqa mavzu, joy, muhit va uslub, shablon takrorlanmasin; (2) **"izoh = ovoz" jang-jadval 3** (`tmpl2d_battle.js`, har safar boshqa qiziqarli mavzu: telefonlar, o'yinlar, multfilmlar, taomlar, futbolchilar, mashinalar...); (3) **Claude AI bilan suhbat 2** (Claude qahramon rasmi `claude.png`, har safar boshqa muhit/muammo/uslub; video o'rtasida va oxirida kanal reklamasi, 1.3-bo'lim); (4) **"kimni tanlaysiz" 2** (`tmpl2d_choice.js`: dilemma yoki Ronaldo-Messi turidagi qiziqarli taqqoslash). A yoki B, alohida reklama reeli va Instagram uchun AI yangilik videolari ENDI YO'Q. Telegram kanal uchun (2 AI yangilik, horror davomi, so'rovnoma, promo, story) o'zgarishsiz. Natija tahlili asosida tarkib 0.2-bo'limga ko'ra moslanadi.
+- **Tarkib (Instagram'ga KUNIGA 12 ta Reels, egasi 2026-11-24 da belgilagan, QAT'IY):** (0.0b G2 bo'yicha YANGILANDI: horror 5, jang 2, Claude 2, kimni tanlaysiz 1, jumboq 1, "Har bir o'zbek" 1) (1) horror/sirli hikoya **5** — har safar boshqa mavzu, joy, muhit va uslub, shablon takrorlanmasin; (2) **"izoh = ovoz" jang-jadval 3** (`tmpl2d_battle.js`, har safar boshqa qiziqarli mavzu: telefonlar, o'yinlar, multfilmlar, taomlar, futbolchilar, mashinalar...); (3) **Claude AI bilan suhbat 2** (Claude qahramon rasmi `claude.png`, har safar boshqa muhit/muammo/uslub; video o'rtasida va oxirida kanal reklamasi, 1.3-bo'lim); (4) **"kimni tanlaysiz" 2** (`tmpl2d_choice.js`: dilemma yoki Ronaldo-Messi turidagi qiziqarli taqqoslash). A yoki B, alohida reklama reeli va Instagram uchun AI yangilik videolari ENDI YO'Q. Telegram kanal uchun (2 AI yangilik, horror davomi, so'rovnoma, promo, story) o'zgarishsiz. Natija tahlili asosida tarkib 0.2-bo'limga ko'ra moslanadi.
 - Ish tartibi har video uchun: `scripts.json` -> `python3 tts.py vNN` -> `python3 prep.py vNN` -> `python3 check.py vNN` -> `vNN.js` sahna (namunalar: `examples/v01.js`...`v10.js`; `lib.js` dagi set/prop/overlay funksiyalari) -> `node render.js vNN sheet` + kontakt-varaqni ko'rib tuzatish -> `node render.js vNN full` -> `python3 mix.py vNN` -> ffmpeg mux (`-c copy -movflags +faststart`) -> `final.mp4`.
 - 3 ta videoni parallel render qiling.
 - TTS kalitlari: `GEMINI_API_KEY` va zaxira `GEMINI_API_KEY_2` (muhitda bo'lsa; boshqa Google loyihasidan). `tts.py` birinchi kalit kunlik limiti tugasa o'zi ikkinchisiga o'tadi. Har ikki kalitning limiti tugasa, qolganini qilmang va hisobotda ayting.
 - TTS limiti: har model uchun kuniga ~10 so'rov (jami ~20). 18 Instagram + 2 kanal uchun so'rovlarni tejang, qayta yozdirmang. Limit tugasa, qolganini qilmasdan hisobotda ayting.
 - Joylash (ochiq URL): bitta `media` tarmog'idan foydalaning va uni har kuni yangidan, tarixsiz yozing: `git checkout --orphan media-tmp && git rm -rfq --cached . && git add vNN.mp4 story.jpg ... && git commit -m media && git push -f origin HEAD:media` (eski videolar shu bilan o'chadi, ombor kattalashmaydi). URL: `https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/media/vNN.mp4`. Yangi videolar qo'shilganda shu tarmoqqa oddiy commit + push qiling. Agar `media` ga push rad etilsa, sessiyaning o'z ishchi tarmog'iga `media/` papka qilib push qiling va hisobotda ayting.
-- Instagram'ga `create_video_post` bilan yuklang: `caption` MAJBURIY va qisqa: **1-qator hook (video boshidagi savol/jumla) + 2-qator bitta aniq harakat chaqirig'i** (masalan "Izohda A yoki B yozing 👇", "Davomi Telegramda, havola profilda"). Sarlavha-nom, heshteg va uzun matn YO'Q. `share_to_feed: true`, `thumb_offset: 1500`. Har video tayyor bo'lishi bilan yuklang.
+- Instagram'ga `create_video_post` bilan yuklang: `caption` MAJBURIY va qisqa: **1-qator hook (video boshidagi savol/jumla) + 2-qator bitta aniq harakat chaqirig'i** (masalan "Izohda A yoki B yozing 👇", "Davomi Telegramda, havola profilda"). Sarlavha-nom, heshteg va uzun matn YO'Q. `share_to_feed: true`, `thumb_offset: 1500`. (0.0: tayyor bo'lishi bilan YUKLANMAYDI — navbat fayliga yoziladi, ertaga soatlik yuklanadi.) Caption'da "pul ishlash/xizmat/buyurtma" yo'q (G3).
 - Agar chaqiruv 60 s da timeout bo'lsa, QAYTA YUBORMANG: avval `get_data` (fields `media_id`, `media_permalink`, date_preset `last_3dT`) bilan chiqqanini tekshiring.
 - Tarmoq o'chirish kerak emas (`git push --delete` bu muhitda taqiqlangan); ertasi kuni `media` force-push bilan tozalanadi.
 
