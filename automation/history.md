@@ -281,3 +281,4 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 28. (2026-11-28) qc LRA<3 (v11 ro'yxat videosi, 2.9): bir xil ohangli ro'yxatlarda dyn.py ni ikki marta (band -3/-4, hook +4, savol +5) qo'llang.
 29. (2026-11-28) 3D sahnada kamera qahramonga 5 birlikdan yaqin bo'lsa kadr bitta yuz/blok bilan to'ladi: yaqin kadr 6-7 birlik, fov 36-42.
 30. (2026-11-28) ai_lib (3D sahifa) da `ell` yo'q: raqam doirasi uchun pill(0,0,120,120,col,60) ishlating.
+31. (2026-11-28) Izoh javoblarida izoh matnini qo'shtirnoqda takrorlash faqat qisqa tanlov so'zlari uchun (1-2 so'z: Osh, Panda, Kosmos). Erkin gaplarni (masalan «Undan ko'ra o'laman») qaytarmang — umumiy shablon ishlating. Bugun 60 javob.
