@@ -8,8 +8,8 @@ Bitta jadval vazifasi — **"AI Creator kunlik videolar"** (Windsor ulanishi shu
 
 | SLOT | Nima qiladi |
 |---|---|
-| 5 … 16 | **Soatlik yuklash**: `automation/queue/<bugungi sana>.json` dan shu slot videosini `create_video_post` bilan yuklaydi (video ~HH:00 da chiqadi). Elementda `tg_after` bo'lsa, Telegram kanalga davom/so'rovnoma postini yuboradi. Muammo bo'lsagina botga ⚠️ xabar. |
-| 17 | **Kunlik ish** (RUNBOOK): tahlil, ERTANGI 12 ta videoni yasash, `media/` ga push (commit SHA URL), `automation/queue/<ertangi sana>.json` navbat fayli, kanal postlari, story, izohlarga javob, hisobot. |
+| 5 … 16 | **Soatlik yuklash**: `automation/queue/<bugungi sana>.json` dan shu slot videosini `create_video_post` bilan yuklaydi (video ~HH:00 da chiqadi). Elementda `tg_after` bo'lsa, Telegram kanalga davom/so'rovnoma postini yuboradi. Keyin **izohlarga javob**: eng yangi 15 ta javobsiz izoh (kuniga ~180), javob berilgan id'lar `automation/replied/<sana>_<soat>.txt` ga yoziladi. Muammo bo'lsagina botga ⚠️ xabar. |
+| 17 | **Kunlik ish** (RUNBOOK + O'SISH QOIDALARI): tahlil, ERTANGI 12 ta videoni yasash, `media/` ga push (commit SHA URL), `automation/queue/<ertangi sana>.json` navbat fayli, kanal postlari, story, hisobot. |
 
 Kunlik ish 17:00 da: Gemini TTS kunlik limiti 13:00 (Toshkent) da yangilanadi, shuning uchun bir kunda faqat bitta video to'plami yasaladi va u ertasi kuni ertalabdan yuklanadi.
 
@@ -28,5 +28,7 @@ Kunlik ish 17:00 da: Gemini TTS kunlik limiti 13:00 (Toshkent) da yangilanadi, s
 `yukla.py` — soatlik yuklovchi ishlatadigan skript (nusxasi vazifa matnida ham bor):
 - `python3 yukla.py item` — shu slot elementi (`NAVBAT_YOQ` / `SLOT_YOQ` / JSON + `url_ok`)
 - `python3 yukla.py tg` — `tg_after` postini kanalga yuborish
+- `python3 yukla.py pick <izohlar.json> 15` — eng yangi javobsiz izohlar
+- `python3 yukla.py save <idlar.txt>` — javob berilgan id'larni repoga saqlash
 - `python3 yukla.py alert "matn"` — egasiga qisqa ⚠️ xabar
 - Sinov: `YUKLA_DRY=1 YUKLA_QUEUE=fake.json YUKLA_HOUR=5 python3 yukla.py item`
