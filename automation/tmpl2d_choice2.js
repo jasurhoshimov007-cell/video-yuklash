@@ -75,7 +75,18 @@ function sceneToyUy(t,o={}){ctx.fillStyle=lgrad(0,-300,0,1300,[[0,'#3a0a3a'],[1,
  for(const x of[440,600]){rrect(x,600,50,50,6,'#8ad0ff');limb(x+25,600,x+25,650,3,'#fff');limb(x,625,x+50,625,3,'#fff')}rrect(600,470,26,60,4,'#8a5a3a');for(let i=0;i<3;i++){const ph=(t*.5+i/3)%1;ctx.globalAlpha=(1-ph)*.6;ell(613+Math.sin(t+i)*8,450-ph*80,10+ph*12,8+ph*8,'#fff')}ctx.globalAlpha=1;
  for(let i=0;i<3;i++){const x=400+i*120;limb(x,900,x,820,8,'#7a4a2a');ell(x,800,38,44,'#3a8a3a')}txt('🔑',600,950+Math.sin(t*3)*8,56);
  limb(360,-300,360,1900,8,'#fff');txt('TO‘Y',180,490,64,'#fff',8);txt('UY',540,380,64,'#2a4a1a',0);fade2(o)}
-const SC={vault:sceneVault,cityvil:sceneCityVil,sky:sceneSky,oceanspace:sceneOceanSpace,toyuy:sceneToyUy}[SPEC.scene]||scenePitch;
+function sceneChildMoney(t,o={}){ctx.fillStyle=lgrad(0,-300,0,1300,[[0,'#7ad0ff'],[1,'#d8f2ff']]);ctx.fillRect(-300,-300,660,2000);glow(90,170,110,'#ffe680',.7);ell(90,170,52,52,'#ffd23a');
+ ell(60,330,70,26,'#fff');ell(110,316,50,24,'#fff');ctx.fillStyle='#e8d2a8';ctx.fillRect(-300,820,660,1100);ctx.fillStyle='#d8c09a';for(let i=0;i<8;i++)ctx.fillRect(-300,840+i*60,660,6);
+ rrect(10,520,300,300,8,'#f0d8b0');poly([[0,530],[160,420],[320,530]],'#c0503a');rrect(130,690,70,130,8,'#2f5a8a');for(const x of[40,230])rrect(x,580,60,60,6,'#8ad0ff');
+ limb(310,820,310,600,10,'#7a4a2a');ell(310,570,70,60,'#3a9a3a');ell(270,610,50,40,'#4aaa4a');limb(250,640,250,760,3,'#555');limb(300,640,300,760,3,'#555');rrect(240,756,70,10,3,'#8a5a3a');
+ for(let k=0;k<3;k++){const x=70+k*90,b=Math.abs(Math.sin(t*6+k))*24;ell(x,872-b,24,24,'#f1c99a');ctx.fillStyle='#2a1a12';ctx.beginPath();ctx.ellipse(x,862-b,25,14,0,PI,0);ctx.fill();ell(x-8,874-b,3,3,'#111');ell(x+8,874-b,3,3,'#111');rrect(x-18,898-b,36,46,14,['#e84a4a','#2f7de1','#2fa36a'][k]);limb(x-10,940-b,x-14,975,8,'#2b2f3a');limb(x+10,940-b,x+14,975,8,'#2b2f3a')}
+ const bx=180+Math.sin(t*3)*110,by=900-Math.abs(Math.sin(t*6))*120;ell(bx,by,20,20,'#fff');ctx.fillStyle='#111';ctx.beginPath();ctx.arc(bx,by,7,0,7);ctx.fill();
+ ctx.fillStyle=lgrad(0,-300,0,1300,[[0,'#0a1a10'],[1,'#123a22']]);ctx.fillRect(360,-300,660,2000);glow(540,640,300,'#3aff8a',.25);
+ for(let i=0;i<18;i++){const ph=(t*.35+hash(i))%1;ctx.save();ctx.translate(380+hash(i+5)*320,-60+ph*1200);ctx.rotate(Math.sin(t*2+i)*.6);rrect(-34,-16,68,32,4,'#5ab86a');rrect(-28,-11,56,22,3,'#7ad48a');ell(0,0,8,8,'#3a8a4a');ctx.restore()}
+ ctx.save();ctx.translate(540,700);rrect(-140,-90,280,180,18,'#3a2418');rrect(-150,-100,300,30,10,'#5a3a24');rrect(-40,-130,80,40,12,'#2a1a10');for(let r=0;r<3;r++)for(let c=0;c<4;c++)rrect(-120+c*62,-60+r*48,56,40,4,'#6ac87a');ctx.restore();
+ txt('$100 000',540,880,58,'#7aff9a',10);
+ limb(360,-300,360,1900,8,'#fff');txt('BOLALIK',180,470,58,'#fff',8);txt('PUL',540,470,64,'#ffe14d',8);fade2(o)}
+const SC={childmoney:sceneChildMoney,vault:sceneVault,cityvil:sceneCityVil,sky:sceneSky,oceanspace:sceneOceanSpace,toyuy:sceneToyUy}[SPEC.scene]||scenePitch;
 const HJ=(t,m,x={})=>Object.assign({x:360,y:1385,s:1.3,upper:1,t,mouth:m,eye:'wide',brow:.8,mshape:'frown',aL:[.3,.1],aR:[.5,-.3]},x);
 function pill(txtS,emo,x,y,u,col='#fff'){const a=ease(ramp(u,0,.25));ctx.save();ctx.translate(x,y);ctx.globalAlpha=a;ctx.scale(.8+.2*a,.8+.2*a);ctx.font='900 36px Inter';let w=ctx.measureText(txtS).width+120;const sc=w>660?660/w:1;ctx.scale(sc,sc);rrect(-w/2,-38,w,76,38,col);txt(emo,-w/2+46,4,44,'#111',0);txt(txtS,26,3,36,'#111',0);ctx.restore()}
 const BIG=SPEC.big||{};

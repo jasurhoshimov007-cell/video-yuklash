@@ -1,0 +1,5 @@
+{"hook":["FAQAT AQLLI ODAMLAR","5 SONIYADA TOPADI!"],"who":{"e":"👩","label":"MALIKANING ONASI"},
+"slots":[{"e":"🌸","n":"BAHOR"},{"e":"☀️","n":"YOZ"},{"e":"🍂","n":"KUZ"},{"e":"❓","n":"?"}],
+"answer":{"e":"👧","n":"Malika"},"wrong":{"e":"❄️","n":"QISH"},"quoteQ":"MALIKANING onasining 4 ta qizi bor...","hl":"MALIKANING","tail":2.6,
+"roles":["hook","setup","fill","ask","count","wrong","answer","why","yesno","friend","cta"],
+"kw":["aqlli","besh","to'rtta","ismi","qish","malika","o'zida","izohda","belgila","obuna"]}

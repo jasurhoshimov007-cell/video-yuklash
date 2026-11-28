@@ -235,3 +235,49 @@ Faraz: tartib = 11-24 ro'yxati (horror 5 -> Claude 3 -> reklama 3 -> A/B 5 -> AI
 25. (2026-11-27) align.py faqat bitta ovozli videolarga; dialoglarda prep.py vaqti qoladi.
 26. (2026-11-27) Claude dialog matni <=80 so'z (91 so'z = 44 s). 
 27. (2026-11-27) Roblox 3D kamerasi qahramon/mehmon/eshik orqali o'tmasin: kontakt-varaqda bo'sh rangli blok ko'rinsa kamerani uzoqlashtiring (bugun 9 shot tuzatildi).
+
+## Instagram (2026-11-28 tayyorlandi -> 2026-11-29 05:00-16:00 soatlik navbat, automation/queue/2026-11-29.json)
+YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Instagram'ga Reels chiqmadi (normal).
+| slot | id | nom | tur | uslub | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | 7-PALATA (kasalxona, qo'ng'iroq paneli, bobomning ovozi) 1-qism A/B | horror | Roblox 3D kasalxona koridori (yangi hosp) | 35.5 s |
+| 06 | v09 | MALIKANING SINGLISI (Bahor/Yoz/Kuz -> Malika) | jumboq | YANGI tmpl2d_quiz.js (5 s taymer) | 30.5 s |
+| 07 | v02 | ORTIQCHA PIYOLA (buvi, bug'langan choy, derazada soya) 1-qism A/B | horror | Roblox 3D mehmonxona | 38.4 s |
+| 08 | v07 | UYDA ENG GAPDON KIM (Onam...Kenja) | jang | tmpl2d_battle (yangi rang SPEC.bg) | 30.7 s |
+| 09 | v03 | DADAMNING QOIDASI (chiroq o'chirib-yoqqan mashina, rulda dadamga o'xshagan) 1-qism A/B | horror | Roblox 3D tungi yo'l (yangi road/carOpen, ko'zgu, spidometr) | 35.3 s |
+| 10 | v08 | INSHO: MENING ONAM (o'quvchi + Claude, yozib bermaydi - savol beradi) | Claude | tmpl2d_claude desk, Telegram YO'Q | 36.1 s |
+| 11 | v11 | HAR BIR O'ZBEK: 7 ISH (non, piyola, paket ichida paket...) | Har bir o'zbek | YANGI tmpl2d_list.js | 34.7 s |
+| 12 | v04 | ONAMNING OVOZI (onam yonimda uxlayapti, oshxonadan chaqiradi) 1-qism A/B | horror | Roblox 3D yotoqxona+oshxona | 37.3 s |
+| 13 | v10 | BOLALIK YOKI $100 000 | kimni tanlaysiz | tmpl2d_choice2 + yangi sceneChildMoney | 33.9 s |
+| 14 | v05 | QO'SHNI KARIM AKA (darvoza 3 marta, CCTV, "men allaqachon hovlidaman") 1-qism — DAVOMI TELEGRAMDA (tg_after sendPhoto) | horror | Roblox 3D darvoza/hovli | 32.5 s |
+| 15 | v06 | YILNING ENG ZO'R KUNI (Navro'z...Mustaqillik) | jang | tmpl2d_battle + revealW | 32.9 s |
+| 16 | v12 | ONAMNING TUG'ILGAN KUNI (o'g'il + Claude, qovoq somsa) + oxirida Telegram | Claude | tmpl2d_claude kitchen | 38.6 s |
+- O'sish qoidalari (G1-G7) qo'llandi: keng mavzu (oila/ona/bolalik/bayram), Telegram faqat v05 va v12, har videoda ulashish sababi ("onangga/dadangga/do'stingga yubor", "do'stingni belgila"), Claude o'rtasidagi to'xtatish olib tashlandi.
+## Telegram kanal (2026-11-28, shanba)
+- t01: Sand.ai MAGI-2 Preview (ochiq, 114B MoE, 10 s video+ovoz, 8 GPU). t02: dars "Telefonda AI video 3 qadamda".
+- Shanba sovg'asi: "30 ta tayyor Reels hook" (5 bet PDF). Promo post: bugun Reels chiqmagani uchun o'tkazildi.
+- Story 2 ta: jumboq kartasi (Malika), Telegram bepul sovg'a.
+## Kunlik tahlil (2026-11-28 da o'lchangan: 2026-11-27 reellari ~32 soatdan keyin)
+| video | tur | ko'rish | o'rt. tomosha | skip | saqlash | ulashish | izoh |
+|---|---|---|---|---|---|---|---|
+| OKEAN YOKI KOSMOS | tanlov | 2606 | 13.7 s | 34% | 4 | 6 | 19 |
+| FINAL 0:2 (Claude) | claude | 2455 | 14.3 s | 30% | 0 | 4 | 1 |
+| IJARA KVARTIRA 1-qism | horror | 2236 | 12.3 s | 42% | 0 | 0 | 1 |
+| BOZOR 2 / MAHALLA 2 / SHKAF 2 / TO'Y 2 | horror | 1888/2137/2139/2035 | 9.5-12.4 s | 40-45% | 0-1 | 0-1 | 0-2 |
+| TO'Y YOKI UY | tanlov | 2114 | 12.0 s | 40% | 0 | 5 | 8 |
+| MULTFILM NATIJALAR | jang | 2094 | 10.7 s | 46% | 1 | 0 | 31 |
+| BUVIM SMARTFONI (Claude) | claude | 2006 | 12.8 s | 33% | 1 | 0 | 1 |
+| O'ZBEK TAOMI | jang | 594 | 8.7 s | 52% | 0 | 0 | 24 |
+| MAKTAB FANI | jang | 336 | (43.6 s xato qiymat) | 60% | 0 | 10 | 23 |
+- Jami 12 reel 22.6k (o'rtacha 1887; 11-26: 27.5k / 2291). Ulashish 26 (0.11%; 11-26: 53 = 0.19%). O'rtacha tomosha ~11.6 s (11-26: ~11.6 s). Nishon: ulashish >= 1%, tomosha >= 15 s — ikkalasi ham yetmadi.
+- Obunachi 4838 -> 4910 (+72).
+- Diagnoz: horror 2-qismlari 1-qismlardan past (skip 40-45%, ulashish ~0) -> 2-qism uchun yangi hook kerak; jang "1 izoh=1 ovoz" izoh beradi, lekin ko'rish past (594/336, skip 52-60%). Claude skip 30-33% eng yaxshi ushlab turish. Tanlov ulashishi eng yuqori (5-6).
+## Bugun nima o'zgardi (2026-11-28)
+- Yangi shablonlar: tmpl2d_quiz.js (jumboq, 5 s taymer, javob kartasi), tmpl2d_list.js ("Har bir o'zbek" 7 band, ✓ MEN HAM!). battle: SPEC.bg (rang), SPEC.revealW (ko'p so'zli nomlar sinxroni), SPEC.tail. choice2: sceneChildMoney.
+- Horror: 5 ta yangi 3D joy (kasalxona koridori + qo'ng'iroq paneli, mehmonxona dasturxoni, tungi yo'l + ko'zgu/spidometr, yotoqxona, darvoza + CCTV). sheetx.sh (R=render.js bilan 3D kontakt-varaq).
+- Jumboq: savoldan keyin 3 s "O'YLANG..." pauzasi ovozga qo'shildi (30 s ga yetkazish + tomoshabin o'ylaydi).
+- Git: ccr-be4dfb80-ltms6l tarmog'iga commit/push sessiya tomonidan rad etildi -> hammasi claude/sweet-babbage-a8zoo3 ga (media, queue, RUNBOOK). Navbat fayli ccr tarmog'ida YO'Q.
+## Qoidalar (o'rganilgan) — qo'shimcha
+28. (2026-11-28) qc LRA<3 (v11 ro'yxat videosi, 2.9): bir xil ohangli ro'yxatlarda dyn.py ni ikki marta (band -3/-4, hook +4, savol +5) qo'llang.
+29. (2026-11-28) 3D sahnada kamera qahramonga 5 birlikdan yaqin bo'lsa kadr bitta yuz/blok bilan to'ladi: yaqin kadr 6-7 birlik, fov 36-42.
+30. (2026-11-28) ai_lib (3D sahifa) da `ell` yo'q: raqam doirasi uchun pill(0,0,120,120,col,60) ishlating.

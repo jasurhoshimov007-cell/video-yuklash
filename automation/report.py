@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Kunlik hisobotni botga chiroyli, tartibli qilib yuboradi.
+"""(2026-11-28: report.json da "mode":"queue" (standart), "posted_today":"N/M", "queue_warn":"..." maydonlari)
+Kunlik hisobotni botga chiroyli, tartibli qilib yuboradi.
 Ishlatish: python3 report.py report.json   (yoki --preview bilan namuna)
 report.json:
 {"date":"24-noyabr",
@@ -10,13 +11,20 @@ report.json:
  "not_done":["..."]}            # bo'lmagan ishlar
 """
 import json,sys,os,urllib.request,urllib.parse
-ICON={"Horror":"😱","Claude suhbat":"🤖","Kanal reklamasi":"📢","A yoki B":"🅰️🅱️","AI yangilik":"📰","Jang (izoh=ovoz)":"🏆","Kimni tanlaysiz":"🤔","Boshqa":"🎬"}
+ICON={"Jumboq":"🧩","Har bir o'zbek":"🇺🇿","Horror":"😱","Claude suhbat":"🤖","Kanal reklamasi":"📢","A yoki B":"🅰️🅱️","AI yangilik":"📰","Jang (izoh=ovoz)":"🏆","Kimni tanlaysiz":"🤔","Boshqa":"🎬"}
 def build(r):
     ig=r.get("instagram",{});n=sum(len(v) for v in ig.values());plan=r.get("instagram_plan",12)
     probs=r.get("problems",[]);nd=r.get("not_done",[])
     ok=(n>=plan and not nd)
-    head=f"✅ Hammasi muvaffaqiyatli yuklandi! ({n}/{plan})" if ok else (f"⚠️ {n}/{plan} ta yuklandi" if n>0 else "❌ Yuklanmadi")
+    # 2026-11-28 (0.0 YUKLASH JADVALI): videolar kunlik ishda TAYYORLANADI, ertaga 05:00-16:00 soatlik navbat bilan chiqadi
+    if r.get("mode","queue")=="queue":
+        head=(f"✅ {n}/{plan} video tayyor — ertaga 05:00–16:00 har soatda 1 tadan yuklanadi" if n>=plan else (f"⚠️ {n}/{plan} tayyor — ertaga 05:00–16:00 navbat bilan yuklanadi" if n>0 else "❌ Video tayyor emas"))
+        if r.get("queue_warn"): head="⚠️ "+head.lstrip("✅⚠️ ")
+    else:
+        head=f"✅ Hammasi muvaffaqiyatli yuklandi! ({n}/{plan})" if ok else (f"⚠️ {n}/{plan} ta yuklandi" if n>0 else "❌ Yuklanmadi")
     out=[f"{head}\n📅 {r.get('date','')}".strip()]
+    if r.get("posted_today"): out.append(f"📤 Bugun Instagram'ga chiqdi: {r['posted_today']}")
+    if r.get("queue_warn"): out.append("⚠️ "+r["queue_warn"])
     if r.get("followers") is not None:
         d=r.get("followers_delta");out.append(f"👥 Obunachilar: {r['followers']}"+(f" ({'+' if d>=0 else ''}{d} kecha)" if d is not None else ""))
     b=["📱 Instagram (@jasur.ai_)"]

@@ -21,3 +21,4 @@
 - 2026-11-27 v06: balandlik -16.2 LUFS (-14 atrofida bo'lsin)
 - 2026-11-27 v11: balandlik -16.9 LUFS (-14 atrofida bo'lsin)
 - 2026-11-27 v12: balandlik -17.0 LUFS (-14 atrofida bo'lsin)
+- 2026-11-28 v11: ovoz bir tekis (LRA 2.9): matnda pauza '...', undov/so'roq, kulminatsiya oldidan jimlik qo'shing
