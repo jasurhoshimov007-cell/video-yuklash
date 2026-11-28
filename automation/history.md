@@ -1,0 +1,237 @@
+# Ishlatilgan mavzular (takrorlamang)
+
+## Instagram (2026-11-23)
+- OXIRGI QATOR (kino zali, orqa qatordagi qora odam, ekranda o'zini ko'rish) — horror
+- BUVIMNING SANDIG'I (sandiqdagi ko'zgu, buvi ko'zguda) — horror
+- QORLI DOVON (mashina qorda, "och, men dadangman", qo'l izlari) — horror
+- KAMERA 03:17 (ombor qorovuli, CCTV, 7-kamera) — horror
+- QUDUQ (quduq ismni chaqiradi, jilmaygan aks) — horror
+- SAYT YIQILDI (dasturchi + Claude, nuqtali vergul) — Claude suhbat
+- TO'Y NUTQI (tamada + Claude, yo'qolgan nutq) — Claude suhbat
+- MUSHUK POV (mushuk nigohida bir kun) — boshqacha
+- TELEFON NIGOHIDA (telefon POV, 24 soat) — boshqacha
+- 1 MLN YOKI 1 YIL TELEFONSIZ — qiziqarli g'oya
+- 1 KUNDA MILLIARDER (baxt emas) — qiziqarli g'oya
+- UMRNI SOTASIZMI (20/30/50/70 yosh) — qiziqarli g'oya
+- 1 SOAT KO'RINMAS (60 daqiqa) — qiziqarli g'oya
+- QOR ICHIDAGI QAHRAMON (askar Akmal do'stini ko'tarib bordi) — urush
+- GPT-6.2 Astra va Sol — AI yangilik
+- ANTHROPIC IPO (19-noyabr, Nasdaq, ANT) — AI yangilik
+- YER TO'XTASA + kanal reklamasi — reklama 1
+- VAQT TO'XTATUVCHI (1 kunlik) — reklama 2 (qisqa)
+
+## Instagram (2026-11-22)
+- 13-QAVAT (lift, kampir, eski rasm twist) — horror
+- MEHMON KELYAPTI (5 daqiqa, mehmon 3 soat) — qiziqarli
+- QOROVUL HUSHTAGI (yuzsiz qorovul, onaning ovozi) — horror
+- ONALAR GAPI (5 gap + bonus) — qiziqarli
+- BOZORDAGI QO'G'IRCHOQ (har kecha yaqinlashadi) — horror
+- QAYSI ESHIK? (olov/qaroqchi/sher jumboq) — qiziqarli
+- TUNGI YO'LOVCHI (taksi, ko'zgu, ko'prik) — horror
+- TO'YDAGI 5 ODAM — qiziqarli
+- TUNGI QO'NG'IROQ (maktab, abadiy navbatchi) — horror
+- ENG ZO'R BAHONALAR (o'qituvchi) — qiziqarli
+- (oldingi akkaunt postlari: o'zga sayyoraliklar 1-3 qism, ajdarho tuxumi, yuzsiz kuryer, obunachilar shahri, 77-marshrutka, to'yxonadagi stul, tungi nonvoy, 10-tugma lift)
+
+## Telegram kanal @aicreator_n1
+- 2026-11-22: Claude'dan to'g'ri foydalanishning 3 qoidasi + Claude Code avtomatlashtirish (t01)
+- 2026-11-23: GPT-6.2 Astra va Sol — qaysi biri sizga kerak (t02); 3D videolar 4 qadamda qanday yasaladi (t03)
+- 2026-11-23 story: "Telegram kanalimizda: 3D videolar qanday yasaladi?"
+
+## So'rovnomalar
+- 2026-11-22 (yakshanba): Qaysi AI darsini birinchi ko'rishni xohlaysiz? (video/rasm/pul ishlash/ChatGPT va Claude)
+
+## Bepul sovg'alar
+- 2026-11-22: AI bilan video yasash uchun 10 ta tayyor prompt (PDF)
+
+## Eslatmalar
+- 2026-11-23: Gemini TTS 429 ko'pincha DAQIQALIK limit (tts.py endi 65 s kutib qayta urinadi, faqat PerDay bo'lsa o'tkazadi). Kunlik limit ~8-9 so'rov/model; 08:00 UTC da tiklanadi.
+- curl'da chat_id=@kanal ni -F emas, --form-string bilan yuboring (-F @ ni fayl deb o'qiydi).
+
+## 2D horror (yangi uslub)
+- 2026-11-23: RAQAMIM (o'z raqamimdan xabar, uyda 'men' turibdi) — 2D horror namuna, botga yuborilgan (Instagramga joylanmagan)
+
+## Instagram (2026-11-24)
+- OXIRGI POG'ONA (zinapoya, 14-pog'ona, Telegram voronkasi) — horror
+- QARSHI DERAZA (derazadagi odam, aks) — horror
+- BEBI MONITOR (monitorda soya) — horror
+- BEKATDAGI ODAM (har kuni yaqinroq, yuzi o'zimniki) — horror
+- ESHIK TAGIDAGI XAT (onang eshik oldida) — horror
+- DIPLOM 04:00 (talaba + Claude), BEMORLAR JADVALI (shifokor + Claude), 20 TA POST (SMM + Claude) — Claude suhbat
+- 1 KUNLIK ROBOT / KOSMONAVT / FIKR O'QISH — reklama
+- O'TMISH YOKI KELAJAK, PALOV YOKI LAG'MON, UYQU YOKI VAQT, HAYVONLAR TILI YOKI BARCHA TILLAR, MASHHUR YOKI BOY (natija: Telegram so'rovnoma) — A yoki B
+- Kimi K3.1 Pro (Moonshot), SWE-2 Flash (Cognition) — AI yangilik
+## Telegram kanal (2026-11-24)
+- Meta Muse Spark 1.1 + Meta Model API; Claude 5 oilasi (4 model); horror davomi OXIRGI POG'ONA; so'rovnoma Mashhur/Boy; promo (v02); story
+## Eslatma (2026-11-24)
+- `git push -f origin HEAD:media` sessiya klassifikatori tomonidan rad etildi: videolar `ccr-be4dfb80-ltms6l` tarmog'ining `media/` papkasiga (siqilgan, crf27) qo'yildi; URL: raw.githubusercontent.com/.../ccr-be4dfb80-ltms6l/media/vNN.mp4
+- Yangi 2D sahnalar: extra2d.js (zinapoya, deraza, monitor, bekat, eshik), hlib.js yordamchilari, tmpl2d_ad.js (reklama), tmpl_news.js (AI yangilik). Namunalar: examples/2026-11-24/
+
+## Qoidalar (o'rganilgan) — har kuni o'qing, yangisini qo'shing
+1. (2026-11-24) A yoki B eng yaxshi ishlagan (izoh/ulashish), Claude va AI yangilik eng past. Yangi 12 talik tarkibda hook va ovoz sifatini oshirish bilan yechiladi.
+2. (2026-11-24) Past bitreyt (crf 27) tasvirni xiralashtirdi: crf <= 23.
+3. (2026-11-24) Qahramon ko'zi doim ko'rinsin; matn ekranga sig'sin; quloqchin/mikrofon yo'q.
+4. (2026-11-24) Video 30-40 s, 40 s dan oshmasin.
+5. (2026-11-24) Har reelda bitta aniq chaqiriq (izoh/ulashish/Telegram).
+## Kunlik tahlil jadvali (har kuni to'ldiring): sana | video | tur | uzunlik | ko'rish | ushlab turish % | skip % | saqlash | ulashish | izoh | xulosa
+
+## Instagram (2026-11-25) — 12/12 yuklandi (08:31-08:40 UTC)
+| # | nom | tur | uslub | uzunlik |
+|---|---|---|---|---|
+| v01 | QOR ODAM (har kecha 1 qadam, 0 iz, orqadan nafas) | horror | 2D qorli hovli (sceneSnowYard/sceneWinInside) | 37.7 s |
+| v06 | ENG ZO'R MASHINA (Gentra...Onix) | jang izoh=ovoz | tmpl2d_battle | 39.7 s |
+| v02 | METRO 00:47 (Qora bekat, onangning raqami) — DAVOMI TELEGRAMDA | horror | 2D metro + xarita + telefon | 39.4 s |
+| v09 | 300 KISHILIK OSH (oshpaz + Claude, tuz twist) | Claude suhbat | tmpl2d_claude scene=kitchen | 35.2 s |
+| v03 | TANDIR (yuzsiz buvi, issiq non) | horror | qishloq-horror-2d uslubi (qVillage/sceneTandir) | 37.5 s |
+| v04 | VIDEOQO'NG'IROQ 03:00 + kanal reklamasi | horror | 2D videoqo'ng'iroq (sceneVideoCall) | 38.0 s |
+| v05 | NAVIGATOR (chapda mozor, ko'zguda yo'lovchi) | horror | 2D mashina/navigator (sceneCar/sceneMap) | 38.7 s |
+| v11 | RONALDO YOKI MESSI (penalti) | kimni tanlaysiz | tmpl2d_choice2 scene=pitch | 39.5 s |
+| v07 | ENG ZO'R MULTFILM QAHRAMONI | jang izoh=ovoz | tmpl2d_battle | 30.2 s |
+| v10 | MAJLIS 20 DAQIQADA (o'qituvchi + Claude) | Claude suhbat | tmpl2d_claude scene=class | 33.8 s |
+| v12 | 1 MLN $ YOKI DO'ST (natija Telegram so'rovnomada) | kimni tanlaysiz | tmpl2d_choice2 scene=vault | 37.8 s |
+| v08 | CHOYGA ENG MAZALI SHIRINLIK | jang izoh=ovoz | tmpl2d_battle | 35.2 s |
+## Telegram kanal (2026-11-25)
+- Gemini 4 Neon (t01), Meta Muse Instagramda (t02); horror davomi METRO 00:47 (jeton 1987); so'rovnoma 1 mln $ / do'st; chorshanba so'rovnomasi "AI'dan nima uchun foydalanasiz?"; promo v11 Ronaldo/Messi
+- Story: 2 ta (v11 dan 15 s qirqim, Ronaldo/Messi savol kartasi + Telegram eslatma)
+
+## Kunlik tahlil (2026-11-25 da o'lchangan: 2026-11-24 reellari ~24 soatdan keyin)
+Faraz: tartib = 11-24 ro'yxati (horror 5 -> Claude 3 -> reklama 3 -> A/B 5 -> AI yangilik 2), yuklash vaqti bo'yicha.
+| video | tur | ko'rish | o'rt. tomosha | skip | saqlash | ulashish | izoh |
+|---|---|---|---|---|---|---|---|
+| OXIRGI POG'ONA | horror | 1972 | 11.3 s | 42% | 0 | 1 | 1 |
+| QARSHI DERAZA | horror | 3164 | 16.7 s | 37% | 2 | 6 | 0 |
+| BEBI MONITOR | horror | 2053 | 12.9 s | 39% | 0 | 1 | 1 |
+| BEKATDAGI ODAM | horror | 2486 | 17.5 s | 37% | 4 | 2 | 0 |
+| ESHIK TAGIDAGI XAT | horror | 1311 | 8.4 s | 44% | 1 | 1 | 0 |
+| Claude 3 + reklama 3 | claude/reklama | 1156/1092/255/447/1531/2344 | 3.6-15.8 s | 35-73% | 0-3 | 0-1 | 0 |
+| A/B 5 | A/B | 1615/1574/2009/2802/1997 | 9.7-11.9 s | 36-43% | 0-3 | 0-1 | 7/7/3/109/27 |
+| AI yangilik 2 | yangilik | 344/419 | 2.5-3.1 s | 73-80% | 0-1 | 0 | 0 |
+| 16:58 dagi 4 sinov reeli (faraz: jang/tanlov sinovi) | ? | 1947/1639/2591/426 | 7.6-12 s | 38-58% | - | 0/0/201/0 | 0/0/59/13 |
+- O'rtacha (18 reel) ~1590. Tur: horror ~2200, A/B ~2000 (izoh ko'p), Claude/reklama ~1080, AI yangilik ~380.
+- Eng yaxshi: QARSHI DERAZA 3164; A/B "natija Telegramda" 2802 (109 izoh); sinov reeli 2591 (201 ulashish). Eng yomon: 255/344/419 (AI yangilik/reklama, skip 73-80%).
+- Obunachi: 4542 (11-24 kunlik o'sish hali 0 ko'rsatilyapti; 11-23: +366).
+- 7 kunlik eng zo'rlar: 183k (interaktiv, 9.8k ulashish), 34.8k jumboq, 25.9k "onalar gapi" -> interaktiv mexanika + o'zbek hayotiga yaqin mavzu ishlaydi.
+## Bugun nima o'zgardi (2026-11-25)
+- Ovoz: "Read ... aloud as ..." yo'riq shakli; horror "steady medium pace" (sekin yo'riq 55-60 s berdi, 2 tasi qayta yozildi).
+- Musiqa: mix.py har video uchun boshqa tonallik/tempo, horror'ga soat tik-taki + kuchayuvchi puls, oxirida riser.
+- Yangi sahnalar (extra2d.js), tmpl2d_choice2.js (pitch/vault), Claude: kitchen/class + chips. Media crf 23.
+## Qoidalar (o'rganilgan) — qo'shimcha
+6. (2026-11-25) TTS style'da "slow" 3.8-flash ovozini 1.5x cho'zadi: horror uchun "steady medium pace".
+7. (2026-11-25) check.py (4 s) gallyutsinatsiya qilishi mumkin: shubhada fullcheck.py bilan butun audioni tekshiring.
+8. (2026-11-25) Windsor trial: force_refresh yo'q; timeout yuklashni boshqa maydonlar to'plami bilan tekshiring (bugun v02, v12 timeout - ikkalasi chiqqan, takror yuborilmadi).
+9. (2026-11-25) Faraz: "do'stingizni belgilang" ulashish mexanikasi 201 ulashish bergan - har jang/tanlovda bo'lsin.
+## Sifat auditi (2026-11-25, egasi so'rovi bilan, bugungi 12 reel)
+10. Birinchi kadr (0.0-0.3 s) xira: hook matni ramp bilan paydo bo'ladi, 0.1 s da deyarli ko'rinmaydi. QOIDA: hook matni 1-kadrdanoq 100% ko'rinsin (ramp yo'q, faqat kichik scale-pop).
+11. Musiqa ovozga juda yaqin: so'zlar orasidagi fon -22..-26 dB, ovoz -13..-15 dB (farq ~10 dB). QOIDA: ovoz paytida musiqa/drone kamida 16-18 dB past (sidechain ducking), horror drone'ning past chastotasini (<120 Hz) kesing: ovoz loyqalanmasin.
+12. Ovoz dinamikasi tekis (LRA 1.6-3.2 LU): emotsiya sezilmaydi. QOIDA: hook va kulminatsiya gaplarini balandroq/tezroq, sirli gaplarni pastroq (gap bo'yicha +-3 dB), kulminatsiyadan oldin 0.4-0.6 s pauza; LRA 4-7 LU nishon.
+13. Subtitr bo'laklari so'zni noto'g'ri bo'ladi ("QOR ODAM HAR", "TUNGI SOAT O'N"): QOIDA: bo'lak ma'no birligida (ism+fe'l, raqam butun: "TUNGI SOAT O'N IKKI"), 2-3 so'z.
+14. Jang (battle) videolari: boshlovchi juda kichik, @jasur va subtitr yuzini yopadi; karta nomlari va "0 ovoz" mayda. QOIDA: kartalar kattaroq (nom >= 34 px), boshlovchi yoki kattaroq yoki yo'q, subtitr kartalar ustiga tushmasin.
+15. Claude yaqin kadrlarida faqat katta to'q-sariq blok (3 kadr ketma-ket): zerikarli. QOIDA: Claude yaqin kadri 1.2x dan oshmasin, fonda harakat/ob'ekt, ko'zlar va qo'llar animatsiyasi; Claude kadrlari ketma-ket 2 tadan oshmasin.
+16. Horror TANDIR va METRO juda qorong'i, sahna bo'sh: QOIDA: asosiy ob'ekt kontrasti yuqori (rim-light/glow), kadr markazida aniq narsa bo'lsin.
+17. Ronaldo-Messi va 1 MLN: subtitr futbolchi/ism yozuvlari ustiga tushadi, "$1 000 000" chapda kesilgan; boshlovchi subtitr bilan ustma-ust. QOIDA: subtitr zonasi (y 1000-1100) bo'sh qoldirilsin, matn kadr chegarasidan 40 px ichkarida.
+18. Natija (bir necha soatlik, dastlabki): eng zo'r ENG ZO'R MULTFILM QAHRAMONI 12.8k ko'rish, 757 izoh, skip 29%. Eng past: Claude videolari (90, 150 ko'rish, skip 49-70%), 1 MLN (253), METRO (90). Horror o'rtacha 1.6-3.2k, skip 32-38%. Xulosa: bolalik/nostalgiya + izoh=ovoz eng kuchli; Claude formati hozircha zaif (hook va birinchi kadrni kuchaytirish kerak).
+
+## Instagram (2026-11-26) — 12/12 yuklandi (08:35-08:53 UTC), story 2 ta
+| # | nom | tur | uslub | uzunlik |
+|---|---|---|---|---|
+| v06 | 90-YILLAR HOVLI O'YINI (Berkinmachoq...Futbol) | jang izoh=ovoz | tmpl2d_battle | 33.4 s |
+| v01 | MAKTAB 23:00 (doskada ism, navbatdagi) 1-qism — DAVOMI TELEGRAMDA | horror | Roblox 3D (classroom+corridor) | 36.4 s |
+| v02 | TO'YDAN KEYIN (to'yxona, bir xil kulgan mehmonlar, tamada) 1-qism | horror | Roblox 3D (hall) | 39.0 s |
+| v03 | TUNGI BOZOR (narx = 1 yil, soch oqaradi) 1-qism | horror | Roblox 3D (bazaar, soatlar) | 35.4 s |
+| v04 | MAHALLADA 03:00 (derazalardagi qo'shnilar, yo'q yerto'la) 1-qism + Telegram | horror | Roblox 3D (yangi mahalla seti) | 38.5 s |
+| v05 | SHKAF (har kecha 1 sm, ichida egizak bola) 1-qism | horror | Roblox 3D (bedroom+shkaf) | 36.9 s |
+| v09 | KELIN MASHINADA (taksichi + Claude, tirbandlik) | Claude suhbat | tmpl2d_claude scene=car (yangi) | 38.4 s |
+| v07 | BIRINCHI TELEFONINGIZ (Nokia 3310...iPhone 4) | jang izoh=ovoz | tmpl2d_battle | 37.0 s |
+| v11 | SHAHAR YOKI QISHLOQ | kimni tanlaysiz | tmpl2d_choice2 scene=cityvil (yangi) | 36.3 s |
+| v08 | KOMPYUTER KLUB O'YINI (GTA...Minecraft) | jang izoh=ovoz | tmpl2d_battle | 30.5 s |
+| v10 | 1000 BUYURTMA (do'kon egasi + Claude, buvi qo'lqoplari) | Claude suhbat | tmpl2d_claude scene=shop (yangi) | 38.6 s |
+| v12 | UCHISH YOKI TELEPORT (natija Telegram so'rovnomada) | kimni tanlaysiz | tmpl2d_choice2 scene=sky (yangi) | 35.3 s |
+- Horror musiqasi: hammasida egasining treki `file:depreshot` (faqat shu kun). Horrorlar serial "1-QISM" belgisi, 8-12 s da "OXIRIGACHA KO'R" eslatma, A/B kartasi, oxirida OBUNA BO'LINDI + LIKE.
+## Telegram kanal (2026-11-26)
+- t01: AQSh AI chiplariga masofaviy kirishni chekladi (BIS, 19-noyabrdan; AI Diffusion bekor). t02: Tidal — to'liq AI qo'shiqlarga daromad yo'q, AI belgisi.
+- Horror davomi: MAKTAB 23:00 2-qism (1987-yil jurnali, ismni o'chirish, bo'r tutgan bola). So'rovnoma: Uchish / Teleport. Promo: v06 hovli o'yini.
+- Izohlarga javob: 150 ta (eng yangilaridan; asosan ENG ZO'R MULTFILM reeli, 1794 izoh). Yashirilgan: 0.
+
+## Kunlik tahlil (2026-11-26 da o'lchangan: 2026-11-25 reellari ~24 soatdan keyin)
+| video | tur | ko'rish | o'rt. tomosha | skip | saqlash | ulashish | izoh |
+|---|---|---|---|---|---|---|---|
+| ENG ZO'R MULTFILM QAHRAMONI | jang | 29730 | 14.1 s | 34% | 12 | 98 | 1794 |
+| ESHIKNI OCHMA (Roblox horror namuna, 15:43) | horror 3D | 7051 | 15.7 s | 34% | 8 | 8 | 123 |
+| TANDIR | horror 2D | 4324 | 17.4 s | 35% | 9 | 23 | 5 |
+| NAVIGATOR | horror 2D | 2349 | 14.8 s | 39% | 1 | 0 | 2 |
+| QOR ODAM | horror 2D | 2060 | 15.3 s | 34% | 1 | 2 | 0 |
+| ENG ZO'R MASHINA | jang | 2043 | 7.7 s | 54% | 0 | 2 | 56 |
+| VIDEOQO'NG'IROQ | horror 2D | 2008 | 14.4 s | 39% | 4 | 2 | 3 |
+| RONALDO YOKI MESSI | tanlov | 1622 | 6.8 s | 62% | 0 | 0 | 14 |
+| CHOYGA SHIRINLIK | jang | 1539 | 6.3 s | 60% | 0 | 0 | 16 |
+| 1 MLN YOKI DO'ST | tanlov | 427 | 3.8 s | 71% | 0 | 0 | 3 |
+| MAJLIS (Claude) | claude | 323 | 5.7 s | 58% | 0 | 0 | 0 |
+| 300 KISHILIK OSH (Claude) | claude | 211 | 5.4 s | 63% | 0 | 0 | 1 |
+| METRO 00:47 | horror 2D | 196 | 9.8 s | 61% | 0 | 0 | 0 |
+- Jami 13 reel ~53.9k ko'rish (o'rtacha ~4.1k; 11-25 da ~1.6k). Obunachi 4542 -> 4720 (+178), konversiya ~0.33%.
+- Tur o'rtachasi: jang ~11.1k (multfilm tufayli), horror ~3.0k, tanlov ~1.0k, Claude ~270.
+- Diagnoz (raqamlar): eng yaxshi 3 = MULTFILM (nostalgiya + 1 izoh=1 ovoz, skip 34%), ROBLOX HORROR (3D, A/B, 123 izoh), TANDIR (o'zbek qishlog'i, 23 ulashish). Eng yomon 3 = METRO (skip 61%, faraz: qorong'i 1-kadr), OSH (Claude, skip 63%), MAJLIS (Claude, skip 58%). Claude 2 kun ketma-ket o'rtachaning 40% idan past -> 0.2 qoidasi: Claude 2 ta qoldi (min), lekin hook kuchaytirildi (katta raqam + yangi sahna), ertaga ham past bo'lsa 1 taga tushiriladi va jang +1.
+## Bugun nima o'zgardi (2026-11-26)
+- Horror: 5 tasi ham Roblox-3D (lib.js) + yangi umumiy fayl `hcommon.js` (1-QISM belgisi, @jasur.ai_, A/B kartasi, OBUNA BO'LINDI+LIKE, Telegram yakuni, "OXIRIGACHA KO'R" pill). Yangi setlar: mahalla (derazalarda siluetlar), shkaf, bozor soatlari.
+- Jang: 3 tasi ham nostalgiya (90-yillar hovli o'yini, eski telefonlar, kompyuter klub) — multfilm natijasi asosida.
+- mix.py: np.convolve(ones) o'rniga cumsum (mix 3+ daqiqa -> 6 s); lofi musiqa uzunlik xatosi tuzatildi; LUFS -16 bo'lsa avtomatik dinamik loudnorm.
+- Ovoz yaxshilanishi: `dyn.py` — gap bo'yicha +-dB (hook/kulminatsiya +4..+6, sirli gaplar -5..-9): LRA 2.1-2.9 -> qc PASS (>=3). 
+- Media: har kuni yangi nom (`media/n26_*.mp4`) + commit SHA URL (raw CDN branch URL 404/eski kesh bergan).
+## Qoidalar (o'rganilgan) — qo'shimcha
+19. (2026-11-26) qc LRA<3 (7 video) va LUFS -16 (3 video) takrorlandi: har video uchun `prep.py` dan keyin `dyn.py vNN "<gap dB ro'yxati>"` MAJBURIY (hook +4, sirli -5..-7, kulminatsiya +4..+6). Linear loudnorm -16 bersa mix.py o'zi dinamikka o'tadi.
+20. (2026-11-26) Roblox 3D sahnada qahramon kameradan >=9 birlik uzoqda (to'liq tana), yaqin kadr 4.5-5.5; `projTxt` faqat `ov` ichida (draw ichida GL kadr ustidan bosiladi); o'z funksiyangizni `room` deb atamang (lib.js room() ni yopadi -> cheksiz rekursiya).
+21. (2026-11-26) langcheck brend nomlarida (GTA, Counter-Strike) "english" deb belgilaydi: transkript o'zbekcha bo'lsa yolg'on signal; iloji bo'lsa nomlarni kamaytiring.
+22. (2026-11-26) Windsor create_video_post 60 s timeout (3 ta) — hammasi chiqqan, get_data bilan tekshirildi; qayta yuborilmadi.
+
+## Instagram (2026-11-27) — 12/12 yuklandi (08:31-08:44 UTC), story 2 ta
+| # | nom | tur | uslub | uzunlik |
+|---|---|---|---|---|
+| v01 | TUNGI BOZOR 2-qism YAKUN (izohlarda B tanlandi -> savdo, soatlarda ismlar, sotuvchi = sen) | horror | Roblox 3D bazaar, music strings | 38.1 s |
+| v02 | MAHALLADA 03:00 2-qism (yerto'la, buvining ovozi, qo'shnilar uyga yuradi) + Telegram yakuni | horror | Roblox 3D mahalla, music horror | 36.6 s |
+| v03 | SHKAF 2-qism YAKUN (eski albom, egizak aka, "endi navbat senda, uka") | horror | Roblox 3D bedroom, music musicbox | 34.9 s |
+| v04 | TO'YDAN KEYIN 2-qism YAKUN (1996-yil to'y rasmi, sen ham stolda) | horror | Roblox 3D hall, music strings | 39.2 s |
+| v05 | IJARA KVARTIRA 1-qism (3-shkaf, "rahmat, ertaga men chiqaman", bugungi sanali surat) — DAVOMI TELEGRAMDA | horror | Roblox 3D yangi oshxona seti, music horror | 37.3 s |
+| v06 | MULTFILM JANGI NATIJALAR (haqiqiy 1269 izoh: Panda 428, Elza 337, Simba 143) | jang | tmpl2d_battle + tally/p3/p2/p1 (yangi) | 31.0 s |
+| v07 | FAQAT BITTA O'ZBEK TAOMI (Osh...Dimlama) | jang | tmpl2d_battle, music fun | 33.4 s |
+| v08 | MAKTABDAGI ENG SEVIMLI FAN | jang | tmpl2d_battle | 35.2 s |
+| v09 | FINAL 0:2 (murabbiy + Claude, darvozabon hujumchi) | Claude suhbat | tmpl2d_claude scene=stadium (yangi) | 38.4 s |
+| v10 | BUVIM SMARTFONI (nevara + Claude, 20 ta selfi) | Claude suhbat | tmpl2d_claude scene=home (yangi) | 38.3 s |
+| v11 | OKEAN TUBI YOKI KOSMOS | kimni tanlaysiz | tmpl2d_choice2 scene=oceanspace (yangi) | 34.4 s |
+| v12 | 1 MLRD: TO'Y YOKI UY (natija Telegram so'rovnomada) | kimni tanlaysiz | tmpl2d_choice2 scene=toyuy (yangi) | 30.9 s |
+## Telegram kanal (2026-11-27, juma)
+- t01: Anthropic Claude agentlari bilan Messages API'ni Rust'da qayta yozdi (CPU ~-70%). t02: SpaceX 1 mln AI hisoblash yo'ldoshiga shartli ruxsat.
+- Horror davomi: IJARA KVARTIRA 2-qism (matn + kadr). So'rovnoma: To'y / Uy. Promo: v06 multfilm natijalari.
+- Juma dayjesti (manba The Neuron 26-noyabr): SpaceX 1 mln yo'ldosh; Claude API Rust; Nyu-York AI chatbot o'yinchoqlar taqiqi; Amodei: AI jamiyatni boshqarmasin; OpenAI GPT-6.2 limit xatosi tuzatildi.
+- Izohlarga javob: 150 ta (eng yangilaridan). Yashirilgan: 0.
+
+## Kunlik tahlil (2026-11-27 da o'lchangan: 2026-11-26 reellari ~24 soatdan keyin)
+| video | tur | ko'rish | o'rt. tomosha | skip | saqlash | ulashish | izoh |
+|---|---|---|---|---|---|---|---|
+| MAKTAB 23:00 | horror | 4061 | 15.5 s | 34% | 1 | 2 | 16 |
+| TUNGI BOZOR | horror | 3941 | 15.9 s | 35% | 2 | 5 | 31 |
+| MAHALLADA 03:00 | horror | 3046 | 13.5 s | 36% | 4 | 2 | 9 |
+| UCHISH YOKI TELEPORT | tanlov | 2606 | 13.4 s | 38% | 1 | 1 | 15 |
+| SHKAF | horror | 2437 | 11.7 s | 38% | 3 | 2 | 8 |
+| KOMPYUTER KLUB | jang | 2180 | 9.7 s | 45% | 2 | 2 | 44 |
+| TO'YDAN KEYIN | horror | 2137 | 11.5 s | 39% | 1 | 0 | 3 |
+| 90-YILLAR HOVLI O'YINI | jang | 2111 | 10.8 s | 40% | 0 | 8 | 49 |
+| KELIN MASHINADA | claude | 2090 | 12.2 s | 33% | 1 | 1 | 1 |
+| SHAHAR YOKI QISHLOQ | tanlov | 968 | 12.7 s | 44% | 0 | 13 | 10 |
+| BIRINCHI TELEFONINGIZ | jang | 401 | 7.5 s | 57% | 0 | 0 | 6 |
+| 1000 BUYURTMA | claude | 217 | 5.8 s | 70% | 0 | 0 | 0 |
+- Jami 12 reel 26.2k (o'rtacha 2183). Tur: horror 3124, tanlov 1787, jang 1564, Claude 1153 (40% chegarasi 873 -> hech bir tur pasaytirilmadi). Obunachi 4720 -> 4838 (+118), konversiya ~0.45% (11-26: 0.33%).
+- ESHIKNI OCHMA (11-25 Roblox namuna) 13.5k / 305 izoh; ENG ZO'R MULTFILM 30.4k / 1958 izoh — hali o'syapti.
+- Diagnoz: eng yaxshi 3 = MAKTAB/BOZOR/MAHALLA (Roblox horror serial + qoida/vaqt hook, skip 34-36%). Eng yomon 3 = 1000 BUYURTMA (skip 70%: faraz — biznes mavzusi va raqam hook'i yolg'on tuyuldi), TELEFON (skip 57%: brend nomlari ro'yxati, faraz), SHAHAR/QISHLOQ (968, lekin 13 ulashish). Claude KELIN MASHINADA skip 33% — o'zbek hayotiga yaqin shoshilinch vaziyat ishlaydi.
+## Bugun nima o'zgardi (2026-11-27)
+- Horror: 4 ta kechagi serialning 2-qismi (A/B izohlardagi HAQIQIY tanlovga asoslangan: bozor B 16:6, shkaf A, mahalla B) + 1 yangi 1-qism. Yangi hcommon yordamchilari: cmtBubbles (ismsiz haqiqiy izoh pufaklari), photoCard, askCmt, PART belgisi.
+- Jang: MULTFILM natijalari haqiqiy izoh hisobidan (yangi rollar tally/p3/p2/p1, SPEC.votes, friendIdx, ctaTitle); hook'da kartalar emojisi 1-kadrdan aylanadi.
+- Subtitr sinxroni: `align.py` (nutq bo'laklarini gaplarga DP bilan taqsimlash). O'lchov: v12 "Uch, ikki, bir..." 0.28 s -> 1.2 s, v01 3-gap boshi 2 s ga to'g'rilandi. Dialoglarda (multi-speaker) ISHLATILMAYDI (v09 da buzdi).
+- lib2d `headline`: birinchi 2 qator 1-kadrdan >=85% ko'rinadi (qoida 10).
+- fin3.sh: mux'dan keyin LUFS < -15.3 bo'lsa avtomatik loud.sh.
+- Ovoz yaxshilanishi: dialoglarda TTS 400 (3.8-flash multi-speaker) -> 2.5-flash; v10 ovozi 44 s chiqdi -> matn qisqartirildi va atempo 1.07.
+## Qoidalar (o'rganilgan) — qo'shimcha
+23. (2026-11-27) Horror 2-qismda izohlardagi haqiqiy A/B tanlovni ko'rsating (cmtBubbles, ismsiz) — tomoshabin o'z ovozini ko'radi. Soxta foiz yo'q.
+24. (2026-11-27) LUFS -16..-17 3 kun ketma-ket (7 video bugun ham): fin3.sh avtomatik loudnorm qiladi; qc baribir ishga tushiriladi.
+25. (2026-11-27) align.py faqat bitta ovozli videolarga; dialoglarda prep.py vaqti qoladi.
+26. (2026-11-27) Claude dialog matni <=80 so'z (91 so'z = 44 s). 
+27. (2026-11-27) Roblox 3D kamerasi qahramon/mehmon/eshik orqali o'tmasin: kontakt-varaqda bo'sh rangli blok ko'rinsa kamerani uzoqlashtiring (bugun 9 shot tuzatildi).
