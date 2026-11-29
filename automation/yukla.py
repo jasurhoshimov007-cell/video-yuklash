@@ -63,5 +63,20 @@ elif cmd=="pick":
     top.sort(key=lambda r:r.get("comment_timestamp") or "",reverse=True)
     print(f"JAVOBSIZ {len(top)} ta (shu soat ulushi), bu safar {min(N,len(top))} ta:")
     for r in top[:N]: print(json.dumps({k:r.get(k) for k in ("comment_id","comment_username","comment_text","media_id")},ensure_ascii=False))
+elif cmd=="done":
+    # done <media get_data .json> <obunachilar> [--ok SLOT]: kun yakuni xabari (SLOT 16 da, yuklashdan keyin)
+    q=queue(); items=(q or {}).get("items",[])
+    rows=json.load(open(sys.argv[2])); rows=rows.get("data",rows) if isinstance(rows,dict) else rows
+    fol=f"{int(sys.argv[3]):,}".replace(","," ") if sys.argv[3].isdigit() else sys.argv[3]
+    ok={int(sys.argv[sys.argv.index("--ok")+1])} if "--ok" in sys.argv else set()
+    l1=lambda c:(c or "").strip().splitlines()[0].strip() if (c or "").strip() else ""
+    caps={l1(r.get("media_caption")) for r in rows}
+    up=[i for i in items if int(i["slot"]) in ok or l1(i.get("caption")) in caps]
+    miss=[i for i in items if i not in up]
+    OY=["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"]
+    y,m,d=D.split("-"); sana=f"{int(d)}-{OY[int(m)-1]} {y}"
+    if items and not miss: txt=f"✅ Hammasi yuklandi! {len(up)}/{len(items)} video Instagram'da\n📅 {sana}\n👥 Obunachilar: {fol}"
+    else: txt=f"⚠️ {len(up)}/{len(items)} video yuklandi\n📅 {sana}\n👥 Obunachilar: {fol}"+("\n🚫 Yuklanmadi: "+", ".join(f"{int(i['slot']):02d}:00 {i['name']}" for i in miss) if miss else "")
+    print(txt); sys.exit(0 if tg("sendMessage",{"chat_id":os.environ["TELEGRAM_CHAT_ID"],"text":txt}) else 1)
 elif cmd=="alert":
     sys.exit(0 if tg("sendMessage",{"chat_id":os.environ["TELEGRAM_CHAT_ID"],"text":" ".join(sys.argv[2:])}) else 1)

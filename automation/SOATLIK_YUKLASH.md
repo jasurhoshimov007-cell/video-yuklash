@@ -30,5 +30,6 @@ Kunlik ish sessiya ruxsat bergan tarmoqqa push qiladi (har kuni boshqacha bo'lis
 - `python3 yukla.py item` — shu slot elementi (`NAVBAT_YOQ` / `SLOT_YOQ` / JSON + `url_ok`)
 - `python3 yukla.py tg` — `tg_after` postini kanalga yuborish
 - `python3 yukla.py pick <izohlar.json> 15` — eng yangi javobsiz izohlar
+- `python3 yukla.py done <media.json> <obunachilar> --ok 16` — 16:00 dan keyin botga "✅ Hammasi yuklandi" (sana + obunachilar)
 - `python3 yukla.py alert "matn"` — egasiga qisqa ⚠️ xabar
 - Sinov: `YUKLA_DRY=1 YUKLA_QUEUE=fake.json YUKLA_HOUR=5 python3 yukla.py item`
