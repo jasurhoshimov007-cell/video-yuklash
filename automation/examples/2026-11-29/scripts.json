@@ -1,0 +1,300 @@
+{
+ "v01": {
+  "type": "horror",
+  "music": "strings",
+  "lines": [
+   "Izohlarda ko'pchilik B dedi. Men hamshirani chaqirdim!",
+   "Hamshira yugurib keldi. Yuzi oppoq edi.",
+   "U pichirladi: bu palataning kaliti faqat menda.",
+   "Like bos, eng qo'rqinchlisi hozir.",
+   "Biz eshikni birga ochdik. Ichkari bo'm-bo'sh.",
+   "Faqat karavotda bobomning ko'zoynagi yotardi. Hali iliq edi.",
+   "Shu payt qo'ng'iroq paneli yana chaqnadi.",
+   "Endi sakkizinchi palata chaqirardi... Bu mening xonam edi!",
+   "Ichkaridan kimdir mening ovozimda: hamshira, deb chaqirdi.",
+   "A: xonamga kiraman. B: hamshira bilan qochaman.",
+   "Izohda A yoki B yoz. Qo'rqoq do'stingga yubor!",
+   "Uchinchi qism ertaga, obuna bo'l!"
+  ]
+ },
+ "v02": {
+  "type": "horror",
+  "music": "horror",
+  "lines": [
+   "Izohlarda deyarli hamma: qoching, dedi. Biz qochdik!",
+   "Dadam gazni bosdi. U mashina orqada qoldi.",
+   "Uyga yetib keldik. Darvoza ochiq edi.",
+   "Obuna bo'l, oxirini ko'r.",
+   "Hovlida o'sha mashina turardi. Motori hali issiq.",
+   "Oshxonada onam kimgadir choy quyardi.",
+   "Onam kulib aytdi: dadang sizdan oldin keldi-ku!",
+   "Stolda... xuddi dadamga o'xshagan odam o'tirardi.",
+   "Haqiqiy dadam esa yonimda titrab turardi.",
+   "A: onamni olib qochaman. B: undan kimsan, deb so'rayman.",
+   "Izohda A yoki B yoz. Dadangga yubor!",
+   "Uchinchi qism ertaga, obuna bo'l!"
+  ]
+ },
+ "v03": {
+  "type": "horror",
+  "music": "musicbox",
+  "lines": [
+   "Izohlarda ko'pchilik aytdi: soyadan so'ra. Men so'radim.",
+   "Kimsan? dedim. Soya jim turdi.",
+   "Keyin derazaga barmog'i bilan yozdi: men bobongman.",
+   "Like bos, yakuni hozir.",
+   "Buvim yig'lab yubordi. Qirq yil bo'ldi, dedi.",
+   "Har kecha unga piyola qo'yardim. U uyga qaytsin, deb.",
+   "Men piyolani joyiga qaytardim. Choy quydim.",
+   "Soya sekin oqarib, g'oyib bo'ldi.",
+   "Ertalab piyola bo'm-bo'sh edi. Ostida eski xat bor edi.",
+   "Xatda faqat bitta gap: rahmat, nevaram.",
+   "Buvisini sog'ingan do'stingga yubor!",
+   "Siz yig'ladingizmi? Izohda yozing, obuna bo'ling!"
+  ]
+ },
+ "v04": {
+  "type": "horror",
+  "music": "strings",
+  "lines": [
+   "Izohlarda ko'pchilik B dedi. Men chiroqni yoqdim!",
+   "Eshik ochiq. Ostonada hech kim yo'q.",
+   "Onam esa hali ham ko'zini ochmay pichirlardi: borma.",
+   "Like bos, bu yerda to'xtama.",
+   "Oshxonadan yana ovoz keldi: bolam, choy soviyapti.",
+   "Men sekin oshxonaga qaradim.",
+   "Stolda ikkita piyola. Biri hali bug'lanib turardi.",
+   "Devordagi soat esa uchdan uch daqiqa o'tganini ko'rsatardi.",
+   "Va oshxonadagi onam... orqasini o'girdi.",
+   "Uning yuzi yo'q edi.",
+   "Onangga yubor, u nima qilardi?",
+   "Yakuni Telegram kanalimizda! Havola profilda, obuna bo'l!"
+  ]
+ },
+ "v05": {
+  "type": "horror",
+  "music": "horror",
+  "lines": [
+   "Oilaviy suratimizda biz to'rt kishi edik. Bugun beshtamiz!",
+   "Bu surat o'n yildan beri devorda osig'liq.",
+   "Kecha orqa qatorda bitta qora odam paydo bo'ldi.",
+   "Oxirigacha ko'r, like bos!",
+   "Bugun u bir qator oldinga o'tibdi.",
+   "Endi u xuddi dadamning yelkasida qo'l qo'yib turibdi.",
+   "Men suratni devordan oldim va shkafga yashirdim.",
+   "Ertalab surat yana devorda edi.",
+   "Va endi u odam kameraga emas... menga qarab turardi.",
+   "A: suratni yoqib yuboraman. B: oilamga ko'rsataman.",
+   "Izohda A yoki B yoz. Oilangga yubor!",
+   "Ikkinchi qism ertaga, obuna bo'l!"
+  ]
+ },
+ "v06": {
+  "type": "fun",
+  "music": "tense",
+  "lines": [
+   "To'qson to'qqiz foiz odam buni xato topadi!",
+   "Qorong'i uy. Qo'lingda bitta gugurt bor.",
+   "Shamchiroq, plita va pech.",
+   "Birinchi nimani yoqasan?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "Shamchiroq dedingizmi? Yo'q!",
+   "To'g'ri javob: gugurtni!",
+   "Avval gugurt yonmasa, hech narsa yonmaydi!",
+   "Topdingizmi? Izohda ha yoki yo'q yozing.",
+   "Do'stingni belgila, u topa oladimi?",
+   "Yana jumboqlar uchun obuna bo'l!"
+  ]
+ },
+ "v07": {
+  "type": "fun",
+  "music": "epic",
+  "lines": [
+   "Onang eng ko'p qaysi gapni aytadi? Faqat bittasi g'olib!",
+   "Jangda sakkizta mashhur ona gapi qatnashadi!",
+   "Kurtka kiy, ovqat yedingmi, telefonni qo'y, men aytgandim, mehmon keladi, qachon uylanasan, qayerdasan, dadangga aytaman!",
+   "Faqat bittasi o'zbek onasining eng zo'r gapi bo'ladi.",
+   "Qoida oddiy: gapni izohda yozing.",
+   "Bitta izoh, bitta ovoz!",
+   "Onangga yubor, u qaysi birini tan oladi?",
+   "Faqat uchtasi finalga chiqadi.",
+   "Sizning onangiz qaysi birini ko'p aytadi?",
+   "Natijalar ertaga. Obuna bo'ling!"
+  ]
+ },
+ "v08": {
+  "type": "fun",
+  "music": "lofi",
+  "lines": [
+   "Qaynonam yarim soatda keladi. Men birinchi marta osh damlayapman!",
+   "Xotirjam. Avval ayt: qozon qizidimi?",
+   "Qizidi! Yog' tutayapti! Endi nima qilay?",
+   "Go'shtni sol, keyin piyozni. Shoshma, oltin rang bo'lsin.",
+   "Sabzi qancha? Hammasini solaymi?",
+   "Yo'q, sabzi go'shtdan ko'p bo'lsin, lekin bir xil to'g'ra.",
+   "Guruch suvi qancha?! Qaynonam qaradi deguncha xato qilaman!",
+   "Guruchdan bir barmoq yuqori. Keyin qopqoqni yop va kut.",
+   "Qaynonam tatib ko'rdi... va retseptni so'radi!",
+   "Like bosing, obuna bo'ling va bu videoni kuyov do'stingizga yuboring!"
+  ],
+  "dialog": true,
+  "speakers": [
+   "Q",
+   "C",
+   "Q",
+   "C",
+   "Q",
+   "C",
+   "Q",
+   "C",
+   "Q",
+   "C"
+  ]
+ },
+ "v09": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "Har bir o'zbek mehmonga borganda shu yetti ishni qiladi!",
+   "Bir: eshik oldida, yo'q, kirmayman, deydi.",
+   "Ikki: keyin uch soat o'tiradi.",
+   "Uch: dasturxonga, bunchalik ovora bo'lmang, deydi.",
+   "To'rt: lekin hamma narsadan tatib ko'radi.",
+   "Besh: ketayotganda, endi siz bizga boring, deydi.",
+   "Olti: ostonada yana yarim soat gaplashadi.",
+   "Yetti: uyga kelib, juda yaxshi odamlar ekan, deydi.",
+   "Nechtasini qilasiz? Izohda raqam yozing!",
+   "Mehmondo'st do'stingga yubor, u ham shundaymi?",
+   "Obuna bo'l, ertaga yangisi!"
+  ]
+ },
+ "v10": {
+  "type": "fun",
+  "music": "tense",
+  "lines": [
+   "Tanlang: umrbod yoz yoki umrbod qish!",
+   "Chapda: abadiy yoz. Dengiz, tarvuz, uzun kunlar.",
+   "O'ngda: abadiy qish. Qor, sandal, issiq choy.",
+   "Yozda jazirama. Qishda esa sovuq.",
+   "Yozda tarvuz bor. Qishda esa Yangi yil bor.",
+   "Faqat bitta tanlov. Qaytarib bo'lmaydi!",
+   "Uch, ikki, bir...",
+   "Siz qaysi birini tanlaysiz?",
+   "Izohda yozing: yoz yoki qish.",
+   "Qishni yomon ko'radigan do'stingga yubor, obuna bo'l!"
+  ]
+ },
+ "v11": {
+  "type": "fun",
+  "music": "epic",
+  "lines": [
+   "Mahallangizdagi eng zo'r odam kim? Faqat bittasi g'olib!",
+   "Jangda sakkizta mahalla qahramoni bor!",
+   "Nonvoy, qassob, sartarosh, do'konchi, taksichi, oshpaz, qo'shni xola va mahalla bobosi!",
+   "Ular bo'lmasa, mahalla mahalla emas.",
+   "Qoida oddiy: izohda ularni yozing.",
+   "Bitta izoh, bitta ovoz!",
+   "Mahalladoshingni belgila, u kimga ovoz beradi?",
+   "Faqat uchtasi finalga chiqadi.",
+   "Sizniki kim? Izohda yozing!",
+   "Natijalar ertaga. Obuna bo'ling!"
+  ]
+ },
+ "v12": {
+  "type": "fun",
+  "music": "lofi",
+  "lines": [
+   "Dadam ota-ona majlisidan qaytdi. Kundaligimda uchta ikki bor!",
+   "Xotirjam. Yolg'on gapirma. Rostini aytamiz, lekin chiroyli.",
+   "Qanday qilib?! Dadam hozir eshikni ochadi!",
+   "Avval kechirim so'ra. Keyin reja ko'rsat: har kuni bir soat dars.",
+   "Dadajon, kechiring. Mana, bir haftalik rejam!",
+   "Endi so'ra: dada, siz maktabda qanday o'qigansiz?",
+   "Dada... siz maktabda qanday o'qigansiz?",
+   "Dadam kulib yubordi. Menda ham ikkita ikki bo'lgan, dedi!",
+   "Bir haftada hammasini to'g'irladim. Dadam esa maqtandi!",
+   "Like bosing, dadangizga yuboring! Shunday videolar Telegram kanalimizda, havola profilda!"
+  ],
+  "dialog": true,
+  "speakers": [
+   "Q",
+   "C",
+   "Q",
+   "C",
+   "Q",
+   "C",
+   "Q",
+   "Q",
+   "Q",
+   "C"
+  ]
+ },
+ "t01": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "Stol ustidagi kichik quti... ichida sun'iy intellekt!",
+   "Nvidia RTX Spark kompakt kompyuterlari sotuvga chiqdi.",
+   "Ularni ASUS, Dell va MSI ishlab chiqardi.",
+   "Ichida bir yuz yigirma sakkiz gigabaytgacha umumiy xotira bor.",
+   "Maqsad: AI agentlarni internetsiz, o'z uyingizda ishlatish.",
+   "Narxi esa arzon emas: taxminan to'rt ming to'rt yuz dollardan.",
+   "Siz shunday kompyuter olarmidingiz? Izohda yozing!",
+   "Har kuni AI yangiliklari shu kanalda, do'stlaringizga ulashing!"
+  ],
+  "tts_lines": [
+   "Stol ustidagi kichik quti... ichida sun'iy intellekt!",
+   "Envidia Er Ti Iks Spark kompakt kompyuterlari sotuvga chiqdi.",
+   "Ularni Asus, Dell va Em Es Ay ishlab chiqardi.",
+   "Ichida bir yuz yigirma sakkiz gigabaytgacha umumiy xotira bor.",
+   "Maqsad: sun'iy intellekt agentlarini internetsiz, o'z uyingizda ishlatish.",
+   "Narxi esa arzon emas: taxminan to'rt ming to'rt yuz dollardan.",
+   "Siz shunday kompyuter olarmidingiz? Izohda yozing!",
+   "Har kuni sun'iy intellekt yangiliklari shu kanalda, do'stlaringizga ulashing!"
+  ]
+ },
+ "t02": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "AI agentga pulingizni ishonasizmi? Avval shu uch qoidani biling!",
+   "Birinchi qoida: to'lovni har doim o'zingiz tasdiqlang.",
+   "Ikkinchi qoida: parol va karta kodini hech qachon chatga yozmang.",
+   "Uchinchi qoida: agent nima qilganini tarixdan tekshirib turing.",
+   "AI tez ishlaydi, lekin oxirgi qaror sizniki!",
+   "Qaysi qoida sizga yangilik bo'ldi? Izohda yozing!",
+   "Saqlab qo'ying va oilangizga yuboring!"
+  ],
+  "tts_lines": [
+   "Sun'iy intellekt agentiga pulingizni ishonasizmi? Avval shu uch qoidani biling!",
+   "Birinchi qoida: to'lovni har doim o'zingiz tasdiqlang.",
+   "Ikkinchi qoida: parol va karta kodini hech qachon chatga yozmang.",
+   "Uchinchi qoida: agent nima qilganini tarixdan tekshirib turing.",
+   "Sun'iy intellekt tez ishlaydi, lekin oxirgi qaror sizniki!",
+   "Qaysi qoida sizga yangilik bo'ldi? Izohda yozing!",
+   "Saqlab qo'ying va oilangizga yuboring!"
+  ]
+ },
+ "t03": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "Haftaning eng foydali AI vositasi: o'qishga vaqtingiz yo'qmi?",
+   "Bu Google NotebookLM. U bepul.",
+   "Kitob, PDF yoki darsligingizni yuklaysiz.",
+   "Keyin savol berasiz, u faqat sizning fayllaringizdan javob topadi.",
+   "Eng zo'ri: mavzuni ikki kishilik audio suhbatga aylantiradi.",
+   "Yo'lda ketayotib, darsni podkastdek tinglaysiz!",
+   "Talaba do'stingizga yuboring, saqlab qo'ying!"
+  ],
+  "tts_lines": [
+   "Haftaning eng foydali sun'iy intellekt vositasi: o'qishga vaqtingiz yo'qmi?",
+   "Bu Gugl Noutbuk El Em. U bepul.",
+   "Kitob, pe de ef yoki darsligingizni yuklaysiz.",
+   "Keyin savol berasiz, u faqat sizning fayllaringizdan javob topadi.",
+   "Eng zo'ri: mavzuni ikki kishilik audio suhbatga aylantiradi.",
+   "Yo'lda ketayotib, darsni podkastdek tinglaysiz!",
+   "Talaba do'stingizga yuboring, saqlab qo'ying!"
+  ]
+ }
+}

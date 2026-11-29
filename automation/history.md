@@ -282,3 +282,49 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 29. (2026-11-28) 3D sahnada kamera qahramonga 5 birlikdan yaqin bo'lsa kadr bitta yuz/blok bilan to'ladi: yaqin kadr 6-7 birlik, fov 36-42.
 30. (2026-11-28) ai_lib (3D sahifa) da `ell` yo'q: raqam doirasi uchun pill(0,0,120,120,col,60) ishlating.
 31. (2026-11-28) Izoh javoblarida izoh matnini qo'shtirnoqda takrorlash faqat qisqa tanlov so'zlari uchun (1-2 so'z: Osh, Panda, Kosmos). Erkin gaplarni (masalan «Undan ko'ra o'laman») qaytarmang — umumiy shablon ishlating. Bugun 60 javob.
+
+## Instagram (2026-11-29 tayyorlandi -> 2026-11-30 05:00-16:00 soatlik navbat, automation/queue/2026-11-30.json)
+| slot | id | nom | tur | uslub | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v05 | OILAVIY SURAT (4 kishi edik, bugun 5; qora odam har kuni yaqinlashadi) 1-qism A/B | horror | Roblox 3D mehmonxona + devordagi surat, 2D famPhoto overlay (yangi) | 37.8 s |
+| 06 | v06 | GUGURT JUMBOG'I (qorong'i uy, sham/plita/pech -> gugurt) "99% odam xato topadi" | jumboq | tmpl2d_quiz (SPEC.ask/who.sub/bg — endi umumiy) | 30.6 s |
+| 07 | v01 | 7-PALATA 2-qism (izohda 72% B -> hamshira; bobomning ko'zoynagi; 8-palata = mening xonam) A/B | horror | Roblox 3D kasalxona, cmtBubbles (haqiqiy izohlar) | 39.8 s |
+| 08 | v07 | ONANING ENG KO'P GAPI (Kurtka kiy!...Dadangga aytaman!) | jang | tmpl2d_battle | 36.6 s |
+| 09 | v02 | DADAMNING QOIDASI 2-qism (87% "qoching"; uyda "dadam" oldin kelgan) A/B | horror | Roblox 3D yo'l + hovli + oshxona | 36.6 s |
+| 10 | v08 | QAYNONAM KELADI (kuyov + Claude, birinchi osh) | Claude | tmpl2d_claude YANGI scene=hovli (qozon, o'choq, tok so'risi) | 34.9 s |
+| 11 | v09 | HAR BIR O'ZBEK MEHMONDA (7 ish) | Har bir o'zbek | tmpl2d_list (SPEC.countQ/friendT/friendQ) | 34.9 s |
+| 12 | v03 | ORTIQCHA PIYOLA YAKUN (67% "soyadan so'ra" -> bobom, "rahmat, nevaram") | horror | Roblox 3D mehmonxona, deraza yozuvi | 39.3 s |
+| 13 | v10 | UMRBOD YOZ YOKI UMRBOD QISH | kimni tanlaysiz | tmpl2d_choice2 YANGI scene=summerwinter | 31.0 s |
+| 14 | v04 | ONAMNING OVOZI 2-qism (B -> chiroq; yuzsiz "onam") — YAKUNI TELEGRAMDA (tg_after sendPhoto) | horror | Roblox 3D yotoqxona + oshxona | 35.7 s |
+| 15 | v11 | MAHALLADAGI ENG ZO'R ODAM (Nonvoy...Mahalla bobosi) | jang | tmpl2d_battle | 34.8 s |
+| 16 | v12 | UCHTA IKKI (o'g'il + Claude, dadamda ham 2 bo'lgan) + oxirida Telegram | Claude | tmpl2d_claude YANGI scene=kidroom | 39.5 s |
+## Telegram kanal (2026-11-29, yakshanba)
+- t01: Nvidia RTX Spark kompakt kompyuterlari sotuvda (ASUS/Dell/MSI, 128 GB, ~$4 400 dan). t02: dars "AI agentga pul ishonishdan oldin 3 qoida". t03 (Haftaning top AI vositasi): Google NotebookLM (bepul, manbadan javob, audio suhbat).
+- Yakshanba so'rovnomasi: "Kanalda qaysi kontent ko'proq bo'lsin?" (video darslar / yangiliklar / bepul vositalar / AI bilan kasb). Promo: jumboq MALIKA (143k).
+- Story 2 ta: 7-PALATA 1-qismdan 15 s qirqim; "Telegram kanalimizda: haftaning top AI vositasi" kartasi.
+- Izohlarga javob (A bo'limi, soatlik): bugun 75 ta (get_data, ~11:00 UTC gacha).
+## Kunlik tahlil (2026-11-29 navbati, yuklangandan 1-12 soat keyin, 17:00 da o'lchangan) — 12/12 chiqdi
+| slot | video | tur | ko'rish | o'rt. tomosha | skip | ulashish | izoh |
+|---|---|---|---|---|---|---|---|
+| 06 | MALIKANING SINGLISI | jumboq | 143 819 | 18.1 s | 33% | 2173 | 1221 |
+| 05 | 7-PALATA 1 | horror | 85 297 | 19.6 s | 26% | 229 | 1744 |
+| 09 | DADAMNING QOIDASI 1 | horror | 33 540 | 18.4 s | 29% | 41 | 714 |
+| 07 | ORTIQCHA PIYOLA 1 | horror | 6 163 | 16.7 s | 38% | 3 | 143 |
+| 14 | QO'SHNI KARIM AKA (Telegram) | horror | 5 052 | 15.2 s | 31% | 3 | 0 |
+| 12 | ONAMNING OVOZI 1 | horror | 5 001 | 14.3 s | 37% | 2 | 51 |
+| 11 | HAR BIR O'ZBEK: 7 ISH | ro'yxat | 3 318 | 11.7 s | 47% | 4 | 3 |
+| 13 | BOLALIK YOKI $100 000 | tanlov | 3 240 | 12.3 s | 37% | 1 | 33 |
+| 10 | INSHO: MENING ONAM | Claude | 3 216 | 11.3 s | 46% | 1 | 0 |
+| 08 | UYDA ENG GAPDON | jang | 1 684 | 9.0 s | 54% | 0 | 19 |
+| 16 | ONAMNING TUG'ILGAN KUNI | Claude | 1 361 | 11.3 s | 22% | 0 | 0 |
+| 15 | YILNING ENG ZO'R KUNI | jang | 811 | 11.9 s | 47% | 0 | 17 |
+- Jami 292.5k ko'rish (11-27: 22.6k — 13x). Ulashish 2457 = 0.84% (11-27: 0.11%). O'rtacha tomosha 14.1 s (oddiy o'rtacha; ko'rishga vaznlangan 18.1 s; 11-27: 11.6 s). Obunachi 4910 -> 5448 (+538).
+- Diagnoz: eng yaxshi 3 = JUMBOQ (G2 isbotlangan format, "do'stingni belgila" -> 2173 ulashish), 7-PALATA va DADAM (ertalabki slot 05/09, keng oilaviy mavzu, A/B, skip 26-29%). Eng yomon 3 = YILNING ENG ZO'R KUNI (811, kechki 15:00 slot + jang), UYDA ENG GAPDON (skip 54%: jang 1-kadri sust, faraz), ONAMNING TUG'ILGAN KUNI (1361, lekin skip 22% — eng yaxshi ushlab turish; 16:00 slotida kam ko'rsatildi, faraz). Jang turi 2 kun ketma-ket eng past (0.2 qoidasi: ertaga ham past bo'lsa 1 jang -> 1 jumboq).
+## Bugun nima o'zgardi (2026-11-29)
+- 4 ta horror 2-qismi haqiqiy izoh ovozlari asosida (72% / 87% / 67% / B ko'pchilik) + hook'da haqiqiy izoh pufaklari; 1 seriya YAKUN, 1 seriya yakuni Telegramda.
+- Yangi: famPhoto (2D oilaviy surat overlay, 3D devor surati), winTxt (derazaga yozuv), callPanel(LIT), Claude sahnalari hovli/kidroom, choice2 summerwinter; quiz/list shablonlaridagi qattiq matnlar SPEC ga ko'chirildi (G6: shablon matni takrorlanmasin).
+- Ish tarmog'i: claude/sweet-babbage-d62orv (BAZA claude/sweet-babbage-a8zoo3). pub5.sh: media joriy tarmoqqa push.
+## Qoidalar (o'rganilgan) — qo'shimcha
+32. (2026-11-29) 3D sahnada stol (y 3.4) orqasida o'tirgan qahramon ko'rinmaydi: stol ortida TIK turadi (sit yo'q) yoki stol oldida turadi; kamera hech qachon stol/mashina ichida bo'lmasin (z ni tekshiring).
+33. (2026-11-29) 1-qism A/B horrorlar ertalabki slotlarda portladi (05: 85k, 09: 33k): yangi 1-qism va eng kuchli 2-qismni 05-09 slotlarga qo'ying; jang/Claude kechki slotlarda past.
+34. (2026-11-29) Kanal yangiligi uchun faktlarni 2+ manbadan tekshiring (bugun 3 ta "yangilik" tasdiqlanmadi va tashlandi: OpenAI countersuit, Perplexity Time Machine, Sarvam narxi).

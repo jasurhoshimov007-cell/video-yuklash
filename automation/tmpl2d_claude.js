@@ -53,10 +53,30 @@ function homeBack(t){ctx.fillStyle=lgrad(0,-100,0,1100,[[0,'#f2d8b0'],[1,'#d8b08
  rrect(500,640,140,120,10,'#7a4a2a');txt('🫖',570,690,60);txt('🍞',620,740,40);
  ell(120,660,40,40,'#fff');ctx.strokeStyle='#222';ctx.lineWidth=4;ctx.beginPath();ctx.moveTo(120,660);ctx.lineTo(120,636);ctx.moveTo(120,660);ctx.lineTo(138,668);ctx.stroke();
  ctx.save();ctx.translate(560,380);ctx.rotate(Math.sin(t*2)*.15);rrect(-70,-120,140,240,22,'#111');rrect(-60,-108,120,200,14,'#e8f4ff');ell(0,-20,40,48,'#e9c7a4');ell(0,-70,46,24,'#f2f2f2');ell(-14,-26,5,5,'#111');ell(14,-26,5,5,'#111');rrect(-12,0,24,6,3,'#a0503a');txt('🎥 REC',0,70,18,'#d6202e',0);ctx.restore()}
-function deskScene(t,sp,mood,m,o={}){({space:spaceBack,kitchen:kitchenBack,class:classBack,car:carBack,shop:shopBack,stadium:stadiumBack,home:homeBack}[SPEC.scene]||deskBack)(t);
+
+// 2026-11-29: yangi sahnalar: hovli (qozonda osh, kechki hovli, tok so'risi) va kidroom (bola xonasi, kundalik, eshik ortida dadam)
+function hovliBack(t){ctx.fillStyle=lgrad(0,-100,0,900,[[0,'#1a2a5a'],[.6,'#e8805a'],[1,'#f0b070']]);ctx.fillRect(-300,-300,1320,1300);
+ ell(600,150,46,46,'#fff4d0');glow(600,150,140,'#ffe0a0',.35);
+ for(let i=0;i<9;i++)for(let j=0;j<5;j++)rrect(-30+i*92+(j%2)*46,360+j*56,86,50,4,j%2?'#b8643a':'#a8583a');
+ ctx.strokeStyle='#5a3a1a';ctx.lineWidth=12;ctx.beginPath();ctx.moveTo(-20,120);ctx.lineTo(740,120);ctx.stroke();
+ for(let i=0;i<14;i++){const x=i*55,y=130+Math.sin(i*1.7)*16;ell(x,y,34,22,i%2?'#3a8a3a':'#2a7a32');if(i%3==0){for(let k=0;k<5;k++)ell(x+8+(k%2)*10,y+26+k*9,7,7,'#7a3a8a')}}
+ for(let i=0;i<12;i++){const x=20+i*62,on=Math.sin(t*4+i)>-.3;glow(x,200+Math.sin(i)*8,22,'#ffd27a',on?.6:.2);ell(x,200+Math.sin(i)*8,7,9,on?'#ffe9a0':'#a08050')}
+ rrect(560,560,150,200,70,'#c8a070');ell(635,580,52,22,'#3a2a1a');glow(635,600,90,'#ff8a30',.3)}
+function hovliFront(t,o={}){rrect(-20,880,760,420,0,'#8a6a4a');rrect(-20,870,760,24,8,'#a8885a');
+ rrect(220,860,280,120,10,'#6a4a3a');for(let i=0;i<6;i++){const f=Math.sin(t*9+i)*10;poly([[250+i*44,870],[268+i*44,820+f],[286+i*44,870]],i%2?'#ff9a2a':'#ffd23a')}
+ ell(360,830,170,46,'#1a1a1a');rrect(196,770,328,70,34,'#2a2a2a');ell(360,772,164,32,'#3a3a3a');ell(360,772,142,24,'#e8b060');for(let i=0;i<16;i++)ell(240+hash(i)*240,766+hash(i+3)*14,7,4,i%3?'#e86a1a':'#f4e8c8');
+ for(let i=0;i<4;i++){const ph=(t*.5+i/4)%1;ctx.globalAlpha=(1-ph)*.4;ell(360+Math.sin(t+i)*30,720-ph*260,40+ph*50,26+ph*40,'#f4f4f4')}ctx.globalAlpha=1;
+ [['SABZI',70,'#ff8a2a'],['GURUCH',650,'#f4f0e0']].forEach(([l,x,c])=>{rrect(x-60,950,120,140,14,'#efe6d0');ell(x,985,34,22,c);txt(l,x,1050,22,'#5a3a20',0)})}
+function kidroomBack(t){ctx.fillStyle=lgrad(0,-100,0,1100,[[0,'#2a4a7a'],[1,'#1a2a4a']]);ctx.fillRect(-300,-300,1320,1500);
+ rrect(40,120,230,280,10,'#0a1430');for(let i=0;i<20;i++)ell(60+hash(i)*190,140+hash(i+4)*240,2,2,'#fff');ell(210,180,22,22,'#fff4c0');ctx.strokeStyle='#e8d8b0';ctx.lineWidth=10;ctx.strokeRect(40,120,230,280);limb(155,120,155,400,5,'#e8d8b0');
+ rrect(470,90,200,560,8,'#5a3a22');const op=.25+.15*Math.sin(t*.8);ctx.save();ctx.globalAlpha=1;rrect(470,90,200*op,560,4,'#ffe9a0');glow(470+100*op,370,180,'#ffd27a',.35);ctx.restore();
+ ell(475+200*op,330,34,40,'#1a1414');rrect(452+200*op,365,46,220,20,'#1a1414');
+ rrect(300,160,130,170,6,'#e8434f');txt('⚽',365,230,60);rrect(60,470,330,18,4,'#8a5a32');['#3a8ad6','#ffc21a','#2a9d5a','#a24aff','#e8434f'].forEach((c,i)=>rrect(80+i*44,400,34,70,4,c));
+ ctx.save();ctx.translate(360,600);ctx.rotate(-.06);rrect(-110,-70,220,140,8,'#f4f0e4');txt('KUNDALIK',0,-40,22,'#2a3a6a',0);txt('2  2  2',0,20,50,'#d6202e',0);ctx.restore()}
+function deskScene(t,sp,mood,m,o={}){({hovli:hovliBack,kidroom:kidroomBack,space:spaceBack,kitchen:kitchenBack,class:classBack,car:carBack,shop:shopBack,stadium:stadiumBack,home:homeBack}[SPEC.scene]||deskBack)(t);
  const hm=sp==='H'?mood:'calm',scared=(hm==='scared'||hm==='shock'||hm==='sad');
  drawHost({x:215,y:930,s:1.3,upper:1,t,pal:LOOK,mouth:MOUTH(sp,'H',m),eye:scared?'wide':(hm==='happy'?'open':'open'),brow:scared?1:(hm==='angry'?-1:0),mshape:hm==='happy'?'smile':(scared?'frown':'neutral'),sweat:hm==='scared',aL:[.2,.1],aR:hm==='shock'?[2.3,2.6]:[.35,-.2]});
- (SPEC.scene==='kitchen'?kitchenFront:SPEC.scene==='car'?carFront:SPEC.scene==='stadium'?stadiumFront:deskFront)(t,o);
+ (SPEC.scene==='hovli'?hovliFront:SPEC.scene==='kitchen'?kitchenFront:SPEC.scene==='car'?carFront:SPEC.scene==='stadium'?stadiumFront:deskFront)(t,o);
  drawClaude2d(520,880,1,sp==='C'?mood:'calm',sp==='C'&&m>.05,t)}
 const S=SPEC.speakers.map((sp,i)=>{const mood=SPEC.moods[i]||'calm',wide=(SPEC.wide||[]).includes(i)||i===0;
  const cam=wide?camsW:(sp==='H'?camsH:camsC);
