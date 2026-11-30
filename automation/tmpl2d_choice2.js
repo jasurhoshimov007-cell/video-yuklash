@@ -1,4 +1,5 @@
 // ===== "Kimni tanlaysiz" umumiy shablon (2D), sahna SPEC.scene: 'pitch' (futbolchilar) | 'vault' (pul yoki do'st). SPEC:
+// scene: ... | 'oshsomsa' | 'pulkun' (2026-11-30)
 // {scene, hook:[..2 qator], left:{label,emoji}, right:{label,emoji}, roles:[hook|left|right|tense|count|ask|comment|natija|cta], big:{idx:"MATN"}, kw:[..]}
 function player(x,y,s,k,t,o={}){ctx.save();ctx.translate(x,y);ctx.scale(s,s);const b=Math.sin(t*3+x)*3;
  rrect(-34,40,28,120,12,k.shorts);rrect(6,40,28,120,12,k.shorts);rrect(-40,150,40,22,10,'#111');rrect(0,150,40,22,10,'#111');
@@ -98,7 +99,28 @@ function sceneSummerWinter(t,o={}){ctx.fillStyle=lgrad(0,-300,0,1300,[[0,'#2a9ae
  rrect(560,860,150,60,10,'#a8262e');rrect(550,840,170,30,10,'#d84a3a');for(let i=0;i<4;i++)rrect(570+i*34,846,20,18,3,'#ffd23a');txt('🫖',640,800,56);glow(640,820,80,'#ffb060',.3);
  for(let i=0;i<40;i++){const x=360+hash(i)*360,y=((hash(i+7)*1300+t*(60+hash(i)*60))%1300)-100;ell(x+Math.sin(t+i)*10,y,4+hash(i+1)*4,4+hash(i+1)*4,'#fff')}
  txt('🎄',650,560,60);limb(360,-300,360,1900,8,'#fff');txt('YOZ',180,400,64,'#fff',8);txt('QISH',540,400,64,'#fff',8);fade2(o)}
-const SC={summerwinter:sceneSummerWinter,childmoney:sceneChildMoney,vault:sceneVault,cityvil:sceneCityVil,sky:sceneSky,oceanspace:sceneOceanSpace,toyuy:sceneToyUy}[SPEC.scene]||scenePitch;
+// 2026-11-30 (kech): osh yoki somsa; har kuni million yoki hozir milliard
+function emj(e,x,y,size,rot=0){ctx.save();ctx.translate(x,y);ctx.rotate(rot);ctx.font=size+'px "Noto Color Emoji"';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(e,0,0);ctx.restore()}
+function sceneOshSomsa(t,o={}){ctx.fillStyle=lgrad(0,-300,0,1300,[[0,'#7a2a0a'],[.6,'#d8742a'],[1,'#ffd08a']]);ctx.fillRect(-300,-300,660,2000);
+ glow(180,880,260,'#ffb040',.5);ell(180,1060,300,120,'#5a3a22');ell(180,930,230,70,'#2a2a2a');ell(180,915,215,60,'#3a3a3a');
+ ell(180,880,190,95,'#f0c050');for(let i=0;i<60;i++){const a=hash(i)*PI*2,r=hash(i+9)*170;ell(180+Math.cos(a)*r,880+Math.sin(a)*r*.45-hash(i+3)*30,7,4,i%3?'#ffe9a8':'#ff8a2a')}
+ for(let i=0;i<5;i++)ell(120+i*32,830+Math.sin(i)*14,18,13,'#7a3a1a');for(let i=0;i<4;i++){const y=((t*60+i*90)%360);ctx.globalAlpha=.25*(1-y/360);ell(140+i*30+Math.sin(t+i)*14,800-y,26,36,'#fff');ctx.globalAlpha=1}
+ emj('🍛',90,560+Math.sin(t*2)*10,70);emj('🧅',270,600,52);emj('🥕',250,520+Math.cos(t*2)*8,52,.4);
+ ctx.fillStyle=lgrad(360,-300,360,1300,[[0,'#2a1a3a'],[.6,'#8a4a2a'],[1,'#e8b070']]);ctx.fillRect(360,-300,660,2000);
+ ell(540,1060,300,120,'#6a4a2a');rrect(400,780,280,300,140,'#c8946a');ell(540,800,120,52,'#2a160a');glow(540,830,140,'#ff6a20',.6+.2*Math.sin(t*6));
+ for(let i=0;i<6;i++){const x=440+(i%3)*90,y=920+Math.floor(i/3)*70;ctx.save();ctx.translate(x,y);ctx.rotate(Math.sin(t*2+i)*.05);poly([[-38,24],[38,24],[0,-36]],'#e8a848');poly([[-30,20],[30,20],[0,-26]],'#f6c868');ell(-6,-2,3,3,'#3a2a1a');ell(8,6,3,3,'#3a2a1a');ctx.restore()}
+ emj('🥟',630,560+Math.cos(t*2)*10,70);emj('🫖',450,600,54);emj('🔥',540,700,50);
+ limb(360,-300,360,1900,8,'#fff');txt('OSH',180,400,72,'#fff',8);txt('SOMSA',540,400,66,'#fff',8);fade2(o)}
+function scenePulKun(t,o={}){ctx.fillStyle=lgrad(0,-300,0,1300,[[0,'#0a3a2a'],[.6,'#1a8a5a'],[1,'#8ae0b0']]);ctx.fillRect(-300,-300,660,2000);
+ rrect(50,700,260,300,30,'#ffffff');rrect(50,700,260,70,30,'#e8434f');txt('KUN',180,736,40,'#fff',0);const n=1+Math.floor(t*3)%30;txt(String(n),180,880,120,'#1a3a2a',0);
+ for(let i=0;i<7;i++){const y=((t*120+i*180)%1000);ctx.save();ctx.translate(40+hash(i)*300,y-100);ctx.rotate(Math.sin(t+i)*.4);rrect(-44,-22,88,44,8,'#5ab86a');rrect(-36,-15,72,30,6,'#7ad88a');txt('1M',0,2,22,'#0a3a1a',0);ctx.restore()}
+ emj('📅',90,560,64);emj('💵',270,580+Math.sin(t*3)*10,60);
+ ctx.fillStyle=lgrad(360,-300,360,1300,[[0,'#3a2a0a'],[.6,'#b8861a'],[1,'#ffe08a']]);ctx.fillRect(360,-300,660,2000);
+ glow(540,900,280,'#ffe060',.5+.15*Math.sin(t*4));ell(540,1000,170,70,'#7a5a1a');ell(540,900,160,150,'#c89a2a');ell(540,760,70,40,'#a87a1a');limb(480,760,600,760,14,'#7a4a1a');txt('1 MLRD',540,910,58,'#fff',8);
+ for(let i=0;i<14;i++){const a=i/14*PI*2+t;ell(540+Math.cos(a)*230,880+Math.sin(a)*120,16,16,'#ffd23a');ell(540+Math.cos(a)*230,880+Math.sin(a)*120,10,10,'#ffe98a')}
+ emj('💰',630,560+Math.cos(t*2)*10,64);emj('🏠',450,600,50);emj('🚗',560,650,46);
+ limb(360,-300,360,1900,8,'#fff');txt('MILLION',180,400,58,'#fff',8);txt('MILLIARD',540,400,54,'#fff',8);fade2(o)}
+const SC={oshsomsa:sceneOshSomsa,pulkun:scenePulKun,summerwinter:sceneSummerWinter,childmoney:sceneChildMoney,vault:sceneVault,cityvil:sceneCityVil,sky:sceneSky,oceanspace:sceneOceanSpace,toyuy:sceneToyUy}[SPEC.scene]||scenePitch;
 const HJ=(t,m,x={})=>Object.assign({x:360,y:1385,s:1.3,upper:1,t,mouth:m,eye:'wide',brow:.8,mshape:'frown',aL:[.3,.1],aR:[.5,-.3]},x);
 function pill(txtS,emo,x,y,u,col='#fff'){const a=ease(ramp(u,0,.25));ctx.save();ctx.translate(x,y);ctx.globalAlpha=a;ctx.scale(.8+.2*a,.8+.2*a);ctx.font='900 36px Inter';let w=ctx.measureText(txtS).width+120;const sc=w>660?660/w:1;ctx.scale(sc,sc);rrect(-w/2,-38,w,76,38,col);txt(emo,-w/2+46,4,44,'#111',0);txt(txtS,26,3,36,'#111',0);ctx.restore()}
 const BIG=SPEC.big||{};

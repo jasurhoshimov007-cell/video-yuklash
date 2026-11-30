@@ -328,3 +328,30 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 32. (2026-11-29) 3D sahnada stol (y 3.4) orqasida o'tirgan qahramon ko'rinmaydi: stol ortida TIK turadi (sit yo'q) yoki stol oldida turadi; kamera hech qachon stol/mashina ichida bo'lmasin (z ni tekshiring).
 33. (2026-11-29) 1-qism A/B horrorlar ertalabki slotlarda portladi (05: 85k, 09: 33k): yangi 1-qism va eng kuchli 2-qismni 05-09 slotlarga qo'ying; jang/Claude kechki slotlarda past.
 34. (2026-11-29) Kanal yangiligi uchun faktlarni 2+ manbadan tekshiring (bugun 3 ta "yangilik" tasdiqlanmadi va tashlandi: OpenAI countersuit, Perplexity Time Machine, Sarvam narxi).
+
+## Instagram (2026-11-30 tayyorlandi -> 2026-12-01 05:00-16:00 soatlik navbat, automation/queue/2026-12-01.json)
+- Eslatma: 17:00 dagi kunlik ish 12 videoni yasadi, lekin commit/push ruxsat tekshiruvida 2 marta to'sildi va hammasi yo'qoldi (navbat yo'q edi). Egasi so'rovi bilan qo'lda qayta yasaldi (ish tarmog'i ccr-58dd812a-u1p0cn). O'sha ishdagi kod tuzatishlari (dyn.py/fin.sh/padline.py va h.k.) ham yo'qolgan — kerak bo'lsa qayta qiling.
+| slot | id | nom | tur | uslub | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | QOROVUL: 3-B SINF (doskada bo'r ismimni yozdi, davomat) 1-qism A/B | horror | Roblox 3D koridor + sinf | ~38 s |
+| 06 | v02 | POYGA (2-o'rinni quvib o'tding -> 2-o'rin) | jumboq | tmpl2d_quiz | ~30 s |
+| 07 | v03 | OILAVIY SURAT 2-qism (izohda 74% B -> oilamga ko'rsatdim; u odam mening joyimda) A/B | horror | Roblox 3D mehmonxona, famPhoto swap | ~38 s |
+| 08 | v04 | UMRBOD OSH YOKI SOMSA | tanlov | tmpl2d_choice2 YANGI scene=oshsomsa | ~35 s |
+| 09 | v05 | 13-STOL (to'yxona, bo'sh stul surildi, choy kamayadi) 1-qism A/B | horror | Roblox 3D hall | 39.8 s |
+| 10 | v06 | 17 QO'Y (9 tasidan boshqasi qochdi -> 9) | jumboq | tmpl2d_quiz | ~32 s |
+| 11 | v07 | 1 OY TELEFONSIZ YOKI SHIRINLIKSIZ (TAJRIBA: A yoki B qaytdi) | A yoki B | tmpl2d_ab | ~34 s |
+| 12 | v08 | KO'ZGU (ismingni 3 marta aytma) — YAKUNI TELEGRAMDA (tg_after sendPhoto) | horror | Roblox 3D yotoqxona + mirrorMask | ~38 s |
+| 13 | v09 | HAR KUNI 1 MLN YOKI HOZIR 1 MLRD | tanlov | tmpl2d_choice2 YANGI scene=pulkun | 30.7 s |
+| 14 | v10 | 28 KUN (hamma 12 oyda) | jumboq | tmpl2d_quiz | ~31 s |
+| 15 | v11 | 5-SINF TESTI 2+2×2=6 (TAJRIBA: matematika testi) | jumboq/test | tmpl2d_quiz | ~37 s |
+| 16 | v12 | HAYDOVCHILIK IMTIHONI (Claude) + oxirida Telegram | Claude | tmpl2d_claude scene=car | ~39 s |
+## Kunlik tahlil (2026-11-30 navbati, 17:00 dan keyin o'lchangan, kesh) — 12/12 chiqdi
+- 29-noyabr reellari (~36 soat): JUMBOQ MALIKA 244k (3801 ulashish, 1.6%), 7-PALATA 1 111k (480), DADAM 1 54k (118), DARVOZA (Telegram) 16.5k. Jang 2.2k/2.2k, Claude 3.0k/4.1k — yana eng past.
+- 30-noyabr (yosh, 1-12 soat): YOZ YOKI QISH 5.0k (24 ulashish, skip 33%) — kunning eng yaxshisi; GUGURT jumboq 4.0k (15); DADAM 2 4.0k (175 izoh); OILAVIY SURAT 1 3.2k (63 izoh: B 74%); 2-qismlar 2.0-2.5k (1-qismlardan ancha past); HAR BIR O'ZBEK MEHMONDA 575 (skip 58%); ONANING GAPI jang 693.
+- Qaror: g'oliblar = jumboq (3 ta + 1 test TAJRIBA), qoida/ogohlantirish horror 1-qismlari ertalabki slotlarda (05, 09), tanlov 2 ta (YOZ/QISH formati). Jang va "Har bir o'zbek" ro'yxati 3 kun ketma-ket eng past -> bugun to'xtatildi (3 kun). Claude 1 ta (Telegram voronkasi, 16:00).
+## Bugun nima o'zgardi (2026-11-30, kech)
+- tmpl2d_choice2: yangi sahnalar oshsomsa, pulkun. speed.py (ovozni atempo bilan tezlashtirish + gapni kesish, timing.json ham moslanadi) — 40 s chegarasi uchun TTS'ni qayta so'ramasdan.
+- Horror: doskadagi yozuvlar projTxt bilan faqat `ov` ichida ko'rinadi (draw ichida chizilsa 3D ustidan o'chadi); ko'zgu ichi kadri: bola ko'zgudan ~11 birlik uzoqda, fov 44-50 (yaqin bo'lsa yuz butun oynani to'ldiradi).
+## Qoidalar (o'rganilgan) — qo'shimcha
+35. (2026-11-30) Kunlik ish natijasi faqat push qilingandan keyin saqlanadi: commit/push rad etilsa videolar konteyner bilan yo'qoladi. Push'ni ish o'rtasida (media tayyor bo'lishi bilan) qiling, oxiriga qoldirmang.
+36. (2026-11-30) 3D sahnada projTxt (yozuv) faqat `ov` da chizilsin.

@@ -1,0 +1,166 @@
+{
+ "date": "2026-12-01",
+ "items": [
+  {
+   "slot": 5,
+   "id": "v01",
+   "name": "QOROVUL: 3-B SINF",
+   "type": "Horror",
+   "format": "qoida/ogohlantirish 1-qism A/B",
+   "sec": 38.2,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v01.mp4",
+   "caption": "Qorovul bobo aytdi: kechqurun 3-B sinfga kirma! 🏫 1-qism\nA yoki B? Izohda yoz va sinfdoshingga yubor 👇\n#horror #qorqinchli #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 6,
+   "id": "v02",
+   "name": "POYGA JUMBOG‘I",
+   "type": "Jumboq",
+   "format": "jumboq (MALIKA g‘olibi)",
+   "sec": 31.0,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v02.mp4",
+   "caption": "10 kishidan 9 tasi bu savolga xato javob beradi! 🏃\nDo'stingni belgila — u topa oladimi? 👇\n#jumboq #test #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 7,
+   "id": "v03",
+   "name": "OILAVIY SURAT 2-QISM",
+   "type": "Horror",
+   "format": "2-qism (izohda 74% B)",
+   "sec": 38.3,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v03.mp4",
+   "caption": "Oilaviy surat 2-qism: izohlarda 74% B dedi — oilamga ko'rsatdim 🖼\nA yoki B? Izohda yoz va oilangga yubor 👇\n#horror #qorqinchli #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 8,
+   "id": "v04",
+   "name": "OSH YOKI SOMSA",
+   "type": "Kimni tanlaysiz",
+   "format": "tanlov (YOZ/QISH g‘olibi)",
+   "sec": 34.8,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v04.mp4",
+   "caption": "Umrbod faqat osh yoki umrbod faqat somsa? 🍛🥟\nIzohda yozing va somsani yaxshi ko'radigan do'stingga yuboring 👇\n#tanlov #osh #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 9,
+   "id": "v05",
+   "name": "13-STOL",
+   "type": "Horror",
+   "format": "qoida/ogohlantirish 1-qism A/B",
+   "sec": 39.8,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v05.mp4",
+   "caption": "Oshpaz aytdi: to'yda 13-stolga o'tirma! 🍽 1-qism\nA yoki B? Izohda yoz va to'yga boradigan do'stingga yubor 👇\n#horror #qorqinchli #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 10,
+   "id": "v06",
+   "name": "17 QO‘Y JUMBOG‘I",
+   "type": "Jumboq",
+   "format": "jumboq (MALIKA g‘olibi)",
+   "sec": 33.3,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v06.mp4",
+   "caption": "Oddiy savol, lekin deyarli hamma adashadi! 🐑\nDo'stingni belgila — u topa oladimi? 👇\n#jumboq #test #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 11,
+   "id": "v07",
+   "name": "TELEFON YOKI SHIRINLIK (TAJRIBA)",
+   "type": "A yoki B",
+   "format": "TAJRIBA: A yoki B qaytdi",
+   "sec": 34.1,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v07.mp4",
+   "caption": "1 oy telefonsiz yoki 1 oy shirinliksiz? 📵🍫\nIzohda A yoki B yoz va shirinxo'r do'stingga yubor 👇\n#tanlov #savol #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 12,
+   "id": "v08",
+   "name": "KO‘ZGU (YAKUNI TELEGRAMDA)",
+   "type": "Horror",
+   "format": "qoida/ogohlantirish + Telegram",
+   "sec": 38.0,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v08.mp4",
+   "caption": "Buvim aytardi: kechasi ko'zguga qarab ismingni 3 marta aytma! 🪞\nYakuni Telegramda, havola profilda 👆\n#horror #qorqinchli #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": {
+    "method": "sendPhoto",
+    "params": {
+     "chat_id": "@aicreator_n1",
+     "photo": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_tg_v08.jpg",
+     "caption": "😨 KO‘ZGU — YAKUNI\n\nOrqamga o‘girildim. Eshikda buvim turardi, qo‘lida eski ro‘mol.\n\nU ro‘molni ko‘zguga tashladi va pichirladi: «Endi ismingni ayt. Lekin teskari».\n\nMen ismimni teskari aytdim: «RUSAJ».\n\nKo‘zgudagi «men» qotib qoldi va tutun kabi so‘nib ketdi. Oynada faqat qo‘l izi qoldi — ichki tomonda.\n\nBuvim aytdi: «U ovozingni olib, o‘rningga chiqmoqchi edi. Uchinchi marta u aytdi, sen emas — shuning uchun ulgurdik».\n\nO‘sha kundan beri ko‘zgum ustida ro‘mol turadi. Kechalari esa ba’zan ichkaridan taqillatishadi...\n\nSizningcha, u qaytadimi? Izohda yozing 👇\n#horror #qorqinchli",
+     "reply_markup": {
+      "inline_keyboard": [
+       [
+        {
+         "text": "🎬 Video buyurtma qilish (faqat buyurtma uchun)",
+         "url": "https://t.me/Jjjjjasssu"
+        }
+       ]
+      ]
+     }
+    }
+   }
+  },
+  {
+   "slot": 13,
+   "id": "v09",
+   "name": "MILLION YOKI MILLIARD",
+   "type": "Kimni tanlaysiz",
+   "format": "tanlov (YOZ/QISH g‘olibi)",
+   "sec": 30.7,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v09.mp4",
+   "caption": "Har kuni 1 million so'm yoki hozir 1 milliard? 💰\nIzohda yozing va pulni tejay olmaydigan do'stingga yubor 👇\n#tanlov #pul #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 14,
+   "id": "v10",
+   "name": "28 KUN JUMBOG‘I",
+   "type": "Jumboq",
+   "format": "jumboq (MALIKA g‘olibi)",
+   "sec": 32.2,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v10.mp4",
+   "caption": "Faqat 1% odam buni birinchi urinishda topadi! 📅\nDo'stingni belgila — u topa oladimi? 👇\n#jumboq #test #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 15,
+   "id": "v11",
+   "name": "5-SINF TESTI (TAJRIBA)",
+   "type": "Jumboq",
+   "format": "TAJRIBA: maktab/matematika testi",
+   "sec": 37.8,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v11.mp4",
+   "caption": "5-sinf savoli: kattalarning 80% i xato qiladi! ✏️ 2 + 2 × 2 = ?\nJavobni izohda yoz va matematikachi do'stingni belgila 👇\n#test #matematika #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 16,
+   "id": "v12",
+   "name": "HAYDOVCHILIK IMTIHONI (CLAUDE)",
+   "type": "Claude",
+   "format": "Claude suhbat + Telegram",
+   "sec": 39.2,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/36773bb505f130b0db6d3a5cf8b004a34db36fd1/media/d01_v12.mp4",
+   "caption": "Haydovchilik imtihoni 10 daqiqadan keyin — orqaga turishni bilmayman! 🚗\nLike bosing! Shunday videolar Telegramda, havola profilda 👆\n#haydovchi #imtihon #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  }
+ ]
+}

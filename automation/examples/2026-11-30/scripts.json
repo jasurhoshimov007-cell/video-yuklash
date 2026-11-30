@@ -1,0 +1,216 @@
+{
+ "v01": {
+  "type": "horror",
+  "music": "strings",
+  "lines": [
+   "Qorovul bobo aytdi: soat oltidan keyin uch-B sinfga kirma!",
+   "Men esa telefonimni aynan o'sha sinfda unutib qo'ygan edim.",
+   "Koridor qorong'i edi. Faqat uch-B ning chirog'i yonib turardi.",
+   "Oxirigacha ko'r, like bos!",
+   "Eshikni ochdim. Partalar bo'm-bo'sh, lekin doskada bo'r yozardi.",
+   "Bo'r o'zi yozayotgan edi... mening ismimni!",
+   "Ostida esa: davomat. Bugun kelmaganlar.",
+   "Ro'yxatda faqat bitta ism bor edi. Meniki.",
+   "Orqamda eshik sekin yopildi...",
+   "A: doskadagi ismimni o'chiraman. B: derazadan qochaman.",
+   "Izohda A yoki B yoz. Sinfdoshingga yubor!",
+   "Ikkinchi qism ertaga, obuna bo'l!"
+  ]
+ },
+ "v02": {
+  "type": "fun",
+  "music": "tense",
+  "lines": [
+   "Bu savolga o'n kishidan to'qqiztasi xato javob beradi!",
+   "Sen poygada yugurayapsan.",
+   "Birinchi, ikkinchi va uchinchi o'rin.",
+   "Ikkinchi o'rindagini quvib o'tding. Endi nechanchisan?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "Birinchi dedingizmi? Yo'q!",
+   "To'g'ri javob: ikkinchi o'rin!",
+   "Ikkinchini quvib o'tding, demak endi uning joyidasan!",
+   "Topdingizmi? Izohda ha yoki yo'q yozing.",
+   "Do'stingni belgila, u topa oladimi?",
+   "Yana jumboqlar uchun obuna bo'l!"
+  ]
+ },
+ "v03": {
+  "type": "horror",
+  "music": "musicbox",
+  "lines": [
+   "Izohlarda yetmish to'rt foiz B dedi. Men suratni oilamga ko'rsatdim!",
+   "Dadam qaradi va kuldi: bu yerda to'rttamiz-ku!",
+   "Onam ham, singlim ham beshinchi odamni ko'rmadi.",
+   "Like bos, eng qo'rqinchlisi hozir.",
+   "Faqat buvim suratga qaradi... va rangi oqarib ketdi.",
+   "U pichirladi: bu suratni kim olgan edi?",
+   "Hech kim eslay olmadi. O'sha kuni uyda faqat biz edik.",
+   "Kechasi surat yana o'zgardi.",
+   "Endi u odam mening joyimda turardi. Men esa suratda yo'q edim!",
+   "A: suratni buvimga beraman. B: suratdagi odamga gapiraman.",
+   "Izohda A yoki B yoz. Oilangga yubor!",
+   "Uchinchi qism ertaga, obuna bo'l!"
+  ]
+ },
+ "v04": {
+  "type": "fun",
+  "music": "tense",
+  "lines": [
+   "Tanlang: umrbod faqat osh yoki umrbod faqat somsa!",
+   "Chapda: osh. Nonushtada ham, kechki ovqatda ham.",
+   "O'ngda: somsa. Tandirdan issiq, har kuni, har mahal.",
+   "Osh bo'lsa, har kuni to'y. Somsa bo'lsa, har kuni choy.",
+   "Lekin boshqa hech narsa yo'q. Na lag'mon, na shashlik!",
+   "Faqat bitta tanlov. Qaytarib bo'lmaydi!",
+   "Uch, ikki, bir...",
+   "Siz qaysi birini tanlaysiz?",
+   "Izohda yozing: osh yoki somsa.",
+   "Somsani yaxshi ko'radigan do'stingga yubor, obuna bo'l!"
+  ]
+ },
+ "v05": {
+  "type": "horror",
+  "music": "horror",
+  "lines": [
+   "Oshpaz aytdi: to'yda o'n uchinchi stolga o'tirma!",
+   "Lekin menga aynan shu stol berildi.",
+   "Stolda hamma narsa bor edi. Faqat odamlar yo'q edi.",
+   "Oxirigacha ko'r, like bos!",
+   "Birdan musiqa to'xtadi. Butun to'yxona menga qaradi.",
+   "Ro'paramdagi bo'sh stul o'zi orqaga surildi.",
+   "Piyoladagi choy esa sekin-sekin kamayib borardi.",
+   "Telefonimga xabar keldi: mehmon ketguncha o'rningdan turma.",
+   "Men esa allaqachon o'rnimdan turgan edim...",
+   "A: qaytib o'tiraman. B: oshpazni qidiraman.",
+   "Izohda A yoki B yoz. To'yga boradigan do'stingga yubor!",
+   "Ikkinchi qism ertaga, obuna bo'l!"
+  ]
+ },
+ "v06": {
+  "type": "fun",
+  "music": "tense",
+  "lines": [
+   "Oddiy savol, lekin deyarli hamma adashadi!",
+   "Cho'ponning o'n yettita qo'yi bor edi.",
+   "Bo'ri keldi va to'qqiztasidan boshqa hammasi qochib ketdi.",
+   "Cho'ponda nechta qo'y qoldi?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "Sakkizta dedingizmi? Yo'q!",
+   "To'g'ri javob: to'qqizta!",
+   "To'qqiztasidan boshqasi qochdi, demak to'qqiztasi qoldi!",
+   "Topdingizmi? Izohda ha yoki yo'q yozing.",
+   "Do'stingni belgila, u topa oladimi?",
+   "Yana jumboqlar uchun obuna bo'l!"
+  ]
+ },
+ "v07": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "A yoki B? Faqat bittasini tanlaysan!",
+   "Bir oy telefonsiz yashaysanmi... yoki bir oy shirinliksiz?",
+   "A: bir oy telefon yo'q. Na o'yin, na xabar, na video.",
+   "Do'stlaring nima qilayotganini bilmaysan!",
+   "B: bir oy shirinlik yo'q. Na tort, na shokolad, na muzqaymoq.",
+   "Hatto to'yda ham faqat choy ichasan!",
+   "O'ylab ko'r... besh soniya.",
+   "Qaysi biri qiyinroq?",
+   "Izohda A yoki B yoz.",
+   "Shirinlikni yaxshi ko'radigan do'stingga yubor!",
+   "Obuna bo'l, ertaga yangi savol!"
+  ]
+ },
+ "v08": {
+  "type": "horror",
+  "music": "strings",
+  "lines": [
+   "Buvim aytardi: kechasi ko'zguga qarab ismingni uch marta aytma!",
+   "Kecha sinfdoshlarim meni qo'rqoq deb masxara qilishdi.",
+   "Soat o'n ikkida chiroqni o'chirdim va ko'zgu oldida turdim.",
+   "Oxirigacha ko'r, obuna bo'l!",
+   "Birinchi marta aytdim. Hech narsa bo'lmadi.",
+   "Ikkinchi marta... Ko'zgudagi men bir soniya kech jilmaydi.",
+   "Uchinchi marta aytish uchun og'iz ochdim...",
+   "Lekin ko'zgudagi men birinchi bo'lib aytdi!",
+   "Va qo'lini oynaga qo'ydi. Ichkaridan.",
+   "Shu payt orqamdan buvimning ovozi keldi: qarama!",
+   "Davomi Telegram kanalimizda, havola profilda!",
+   "Qo'rqoq do'stingga yubor!"
+  ]
+ },
+ "v09": {
+  "type": "fun",
+  "music": "epic",
+  "lines": [
+   "Tanlang: har kuni bir million so'm yoki hozir bir milliard!",
+   "Chapda: umrbod har kuni bir million. Ertalab cho'ntagingda.",
+   "O'ngda: bir milliard. Hozir, bir martada, hammasi seniki.",
+   "Har kuni million: uch yilda milliarddan oshadi.",
+   "Milliard esa bugunoq: uy, mashina, to'y!",
+   "Faqat bitta tanlov. Qaytarib bo'lmaydi!",
+   "Uch, ikki, bir...",
+   "Siz qaysi birini tanlaysiz?",
+   "Izohda yozing: million yoki milliard.",
+   "Pulni tejay olmaydigan do'stingga yubor, obuna bo'l!"
+  ]
+ },
+ "v10": {
+  "type": "fun",
+  "music": "tense",
+  "lines": [
+   "Faqat bir foiz odam buni birinchi urinishda topadi!",
+   "Bir yilda o'n ikki oy bor.",
+   "Yanvar, fevral va mart...",
+   "Nechta oyda yigirma sakkiz kun bor?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "Faqat fevral dedingizmi? Yo'q!",
+   "To'g'ri javob: hamma o'n ikki oyda!",
+   "Har bir oyda kamida yigirma sakkiz kun bor!",
+   "Topdingizmi? Izohda ha yoki yo'q yozing.",
+   "Do'stingni belgila, u topa oladimi?",
+   "Yana jumboqlar uchun obuna bo'l!"
+  ]
+ },
+ "v11": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "Beshinchi sinf savoli: kattalarning sakson foizi xato qiladi!",
+   "Ikki qo'shuv ikki karra ikki.",
+   "Sakkiz, to'rt yoki olti?",
+   "Sizning javobingiz qaysi?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "Sakkiz dedingizmi? Yo'q!",
+   "To'g'ri javob: olti!",
+   "Avval ko'paytiramiz: ikki karra ikki to'rt. Keyin ikki qo'shuv to'rt, olti!",
+   "Topdingizmi? Izohda ha yoki yo'q yozing.",
+   "Matematikachi do'stingni belgila, u topa oladimi?",
+   "Yana testlar uchun obuna bo'l!"
+  ]
+ },
+ "v12": {
+  "type": "fun",
+  "music": "lofi",
+  "dialog": true,
+  "speakers": [
+   "Q",
+   "C",
+   "Q",
+   "C",
+   "Q",
+   "C",
+   "Q",
+   "C"
+  ],
+  "lines": [
+   "Haydovchilik imtihoni o'n daqiqadan keyin. Men orqaga turishni bilmayman!",
+   "Xotirjam. Avval chuqur nafas ol. Ko'zgularni sozladingmi?",
+   "Ko'rinyapti! Endi joyga qanday kiraman?",
+   "Sekin orqaga yur. Chiziqqa qara, keyin rulni to'liq bur.",
+   "Inspektor kelyapti! Qo'llarim titrayapti!",
+   "Shoshma. Kamar, signal, keyin yur. Sen eplaysan!",
+   "Bir urinishda kirdim! Inspektor: o'tdingiz, dedi!",
+   "Like bosing, haydovchi do'stingizga yuboring! Shunday videolar Telegram kanalimizda, havola profilda!"
+  ]
+ }
+}
