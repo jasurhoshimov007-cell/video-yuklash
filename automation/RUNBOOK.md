@@ -1,5 +1,12 @@
 # Kunlik avtomatik ish (har kuni ~17:00, Toshkent; Instagram yuklash ERTASI kuni 05:00–16:00 har soatda)
 
+## 0.00 BOTGA XABAR — QISQA VA ANIQ (egasi 2026-11-30, QAT'IY — HAMMA bo'limlardan ustun)
+- Botga (TELEGRAM_CHAT_ID) ketadigan HAR xabar qisqa va aniq: ko'pi bilan 7 qator, har qatorda bitta fakt + raqam. Tahlil, tushuntirish, "nima qildim", video nomlari/soniyalari ro'yxati, kanal postlari ro'yxati YO'Q.
+- Kunlik hisobot FAQAT `report.py` bilan (u o'zi qisqartiradi). Shakl:
+  `✅ 12/12 video tayyor — ertaga 05:00–16:00` / `📅 sana` / `📤 Bugun chiqdi: N/M` / `👥 Obunachilar: N (+d)` / `🏆 Eng yaxshi: NOM — 188k ko'rish` / `💬 Izohlarga javob: N ta` / `⚠️ muammo (bo'lsa, 1 ibora)`.
+- Muammo xabari (alert) 1 qator: `⚠️ <nima bo'ldi> — <oqibati>`. Muammo bo'lmasa alert yo'q.
+- RUNBOOK'ning boshqa joylarida "hisobotga yozing" deyilgan tahlil va tafsilotlar (nima o'zgardi, kechagi natija, xulosa, story, obuna %, tur o'zgarishi, YouTube va h.k.) botga EMAS, `history.md` ga yoziladi. Botga faqat yuqoridagi qatorlar.
+
 ## 0.0 YUKLASH JADVALI (egasi 2026-11-28, QAT'IY — boshqa bo'limlardan ustun)
 - Instagram'ga har kuni 05:00 dan 16:00 gacha (Toshkent) HAR SOATDA 1 TA Reels (kuniga 12 ta). Yuklashni rejali vazifaning soatlik qismi (`yukla.py`, HH:58 da) bajaradi.
 - Kunlik ish (~17:00) Reels'ni YUKLAMAYDI va `create_video_post` ni CHAQIRMAYDI: 12 ta video tayyorlanadi, ular ERTAGA chiqadi.
@@ -10,7 +17,7 @@
 - ISH TARMOG'I HAR KUNI O'ZGARISHI MUMKIN: har kungi sessiya o'ziga ruxsat berilgan boshqa tarmoqqa push qiladi. Shuning uchun ish ENG YANGI tarmoqdan (qaysi tarmoqda `automation/history.md` bor va oxirgi commit eng yangi bo'lsa — BAZA) boshlanadi: `git fetch origin <BAZA>` + `git checkout -B <sessiya tarmog'i> FETCH_HEAD`. Push faqat sessiya ruxsat bergan tarmoqqa (`ccr-be4dfb80-ltms6l` shart emas). Media ham shu tarmoqning `media/` papkasiga (`pub5.sh`, joriy tarmoqqa push qiladi).
 - Navbat fayli python bilan tekshiriladi (JSON, slotlar 5..16 takrorsiz, har video/rasm URL 200, caption bo'sh emas), sessiya tarmog'iga push qilinadi va `YUKLA_DATE=<ertangi sana> YUKLA_HOUR=5 python3 -I yukla.py item` bilan tasdiqlanadi: JSON, `url_ok: true` va `branch` = push qilingan tarmoq chiqishi SHART (`yukla.py` navbatni hamma tarmoqlardan eng yangisini topadi). 4 urinish; o'tmasa hisobotda ⚠️ (ertangi yuklash ishlamaydi).
 - Bugungi natija: `automation/queue/<BUGUN>.json` dagi videolardan nechtasi Instagram'ga chiqqanini Windsor get_data bilan sanang.
-- Hisobot sarlavhasi: "✅ 12/12 video tayyor — ertaga 05:00–16:00 har soatda 1 tadan yuklanadi" (kam bo'lsa "⚠️ N/12 tayyor ..."), alohida qator "📤 Bugun Instagram'ga chiqdi: N/M" (bugungi navbat bo'lmasa yozilmaydi). Tahlilda reel turini navbat faylidan (slot) toping.
+- Hisobot shakli 0.00 bo'yicha (`report.py`): sarlavha "✅ 12/12 video tayyor — ertaga 05:00–16:00" (kam bo'lsa "⚠️ N/12 ..."), "📤 Bugun chiqdi: N/M" (`posted_today`; bugungi navbat bo'lmasa yozilmaydi). Tahlilda reel turini navbat faylidan (slot) toping.
 
 ## 0.0b O'SISH QOIDALARI (egasi 2026-11-28, QAT'IY — boshqa bo'limlardan ustun)
 Asos — 26–27-noyabr: hech bir video 5 mingdan oshmadi, ulashish 0–16, o'rtacha tomosha 10–14 s. Portlaganlar keng mavzu va ko'p ulashish bilan: o'zga sayyoraliklar challenge 190k (10 277 ulashish), jumboq 36k (437), "o'zbek onasi gaplari" 26k, multfilm jangi 30k.
@@ -45,7 +52,7 @@ Egasi hech narsa qilmaydi. Savol bermang, oxirigacha o'zingiz bajaring. Egasiga 
 - **(0.0b G3 bo'yicha ESKIRDI: endi faqat 1 horror "davomi Telegramda")** ~~Horror videolardan 2 tasi~~ oxirida Telegram kanalni reklama qilib tugasin ("Shunday hikoyalar va AI yangiliklari uchun profildagi havola orqali Telegram kanalimizga o'ting!" + `endCard`/`subscribeBtn`). Qolgan 3 tasi odatiy cliffhanger/savol bilan tugaydi. Bu 1.1-bo'limdagi "davomi Telegramda" videosidan alohida emas: bittasi shu ikkisining ichida bo'lishi mumkin.
 - **Qahramonda ko'k quloqchin/mikrofon YO'Q** (hamma videoda). `drawHost` da faqat `headset:true` berilsa chiziladi; hech qachon bermang.
 - **Horror uchun yuklangan skillarni ishlating**: `anthropic-skills:qishloq-horror-2d` (2D tungi qishloq, 40-55 s -> 45 s ga qisqartiring), `anthropic-skills:3d-horror-videolar` (hikoya tuzilmasi, yovuz/joy/syujet g'oyalari). Skilldagi blokli/Roblox vizualni ISHLATILMAYDI, faqat ssenariy, struktura va g'oyalar. 5 horrordan kamida 1 tasi `qishloq-horror-2d` uslubida bo'lsin.
-- **Hisobot**: Instagramga hammasi yuklangach botga QISQA matn: "✅ 12/12 video tayyor — ertaga 05:00–16:00 har soatda 1 tadan yuklanadi" (0.0-bo'lim), yo'nalish bo'yicha videolar nomi va soniyasi (`report.py` shu shaklda). Uzun matn yozmang.
+- **Hisobot**: faqat 0.00 bo'yicha qisqa `report.py` xabari (video nomlari va soniyalari botga YOZILMAYDI). Uzun matn yozmang.
 
 ## 0.4 STRATEG TSIKLI (egasi 2026-11-24, QAT'IY; 0.2 ning o'rniga ham shu amal qiladi)
 Siz 10 yillik tajribali Instagram Reels strateg, tahlilchi va prodyuserisiz. Maqsad: 30 kunda 50 000+ obunachi, har video o'rtacha 100 000 ko'rish. Har video va har kun oldingisidan yaxshi bo'lsin. Format 9:16, 30-40 s, kuniga 12 ta, o'zbekcha.
@@ -58,14 +65,14 @@ Siz 10 yillik tajribali Instagram Reels strateg, tahlilchi va prodyuserisiz. Maq
 7. **YUKLASH**: Windsor, qisqa sarlavha (1.-bo'lim qoidasi) + 3-5 ta mavzuga mos heshteg.
 8. **JURNAL**: `history.md` ga sana, har video (mavzu/tur/uslub/uzunlik), nimani o'zgartirdingiz, faraz, KECHAGI videolarning 24 soatdan keyingi natijasi, xulosa va yangi qoida ("Qoidalar (o'rganilgan)" ga) yozing. Xato qilsangiz, sababini va qoidasini qo'shing. Commit va push.
 - Qoidalar: begona musiqa/tasvir yo'q, grafik zo'ravonlik yo'q, imlo/talaffuz xatosi yo'q, natijani kafolatlamang, faqat ma'lumotga tayaning.
-- **Hisobot (botga, 5 qator + raqamlar, bir marta o'qib tushunarli)**: sana; Instagram obunachilari soni (`followers_count`) va kechagi o'sish; nechta video yuklandi (soni/12); yo'nalishlar bo'yicha nomlar va soniyalar; keyin 5 qator: 1) Bugun nima qildim 2) Nima o'zgardi 3) Kechagi natija (ko'rish, ushlab turish, eng yaxshi/yomon video) 4) Xulosa 5) Ertaga nimani sinayman. `report.py` da `followers`, `followers_delta`, `lines` (5 ta) maydonlari bor. Oxirida "Hammasi tayyor, ertangi kunga tayyorman."
+- **Hisobot**: 0.00 bo'yicha qisqa (`report.py`: `followers`, `followers_delta`, `posted_today`, `top`, `replies`, `problems`). 5 qatorlik tahlil (nima qildim, nima o'zgardi, kechagi natija, xulosa, ertaga) botga EMAS, `history.md` ga yoziladi.
 - **Ovoz (egasi: bugungi ovoz yaxshi, lekin har kuni oldingisidan yaxshiroq bo'lsin):** botga qo'shimcha video YUBORMANG. Ovozni o'zingiz tahlil qiling (ohang, tempo, pauza, urg'u, emotsiya, talaffuz) va har kuni bitta aniq yaxshilanish qo'llang; jurnalga yozing.
 - Ovoz: har videoda emotsiya (horror: past, sekin, taranglik; jang/kimni tanlaysiz: baland energiya, tez tempo; Claude: odam hayajonli, Claude iliq). Ovoz sifati pastligi (robotlik, noto'g'ri urg'u) bo'lsa, `tts_lines` da imlo/urg'uni tuzatib qayta yarating yoki boshqa modelni sinang.
 
 ## 0.5 Instagram Story (har kuni, egasi 2026-11-24)
 - Har kuni **2 ta story** (Windsor `create_story`): (1) kunning eng yaxshi/yangi Reels'idan 15-30 s qirqim (`ffmpeg -t`, 9:16, 3-60 s, MP4) yoki hook kadri + "Yangi video chiqdi, profilga kiring" matni; (2) savol/ovoz kartasi (rasm JPEG, 9:16): "A yoki B?", "Qaysi horror yoqdi?" va h.k., oxirida @jasur.ai_ va Telegram kanal havolasi eslatmasi. Har kuni story mavzusi boshqa bo'lsin.
 - Story ochiq URL'dan (media papka) yuklanadi, xuddi Reels kabi. Highlights'ga qo'shishni API qilolmaydi: egasi Instagram ilovasida qo'lda qo'shadi. Story'ni O'CHIRMANG.
-- Hisobotga bitta qator: "Story: 2 ta yuklandi".
+- Story natijasi botga yozilmaydi (0.00), faqat `history.md` ga.
 
 ## 0.6 Musiqa va sound effect (egasi 2026-11-24)
 - Har videoga tur va kayfiyatga mos ORIGINAL musiqa va SFX (`mix.py`, numpy bilan o'zimiz sintez qilamiz: mualliflik huquqi muammosi yo'q). Horror: past drone, tik-tak, shitirlash, zarba; jang/kimni tanlaysiz: tez ritmik beat, "ding", tovush zarbalari; Claude: yengil, quvnoq melodiya, "pop" va "click".
@@ -180,11 +187,11 @@ Siz 10 yillik tajribali Instagram Reels strateg, tahlilchi va prodyuserisiz. Maq
 - Kanalga `sendVideo` (`chat_id=@aicreator_n1`), ostida qisqa, maksimal tushunarli matn: 3-5 qator + savol + obuna chaqirig'i + 3-4 heshteg.
 - Promo post: bugungi 18 Instagram videodan eng qiziqarlisini kanalga `sendVideo` qiling. Matn: "🔥 Bugungi yangi video! Instagramga kirib like bosing va obuna bo'lib qo'ying 👍❤️🔔" + Reels havolasi (`media_permalink`) + 😍🔥👇.
 
-## 3. Hisobot (botga, TELEGRAM_CHAT_ID) — QAT'IY SHAKL
+## 3. Hisobot (botga, TELEGRAM_CHAT_ID) — QAT'IY SHAKL (0.00: qisqa va aniq)
 - Hisobotni FAQAT `report.py` bilan yuboring (matnni qo'lda yozib curl bilan yubormang): ish oxirida `report.json` yarating va `python3 report.py report.json` ni ishga tushiring. Shakl namunasi: `python3 report.py --preview --print`.
-- Tuzilma: sarlavha (✅/⚠️/❌) -> 📱 Instagram (soni, tur bo'yicha raqamlangan ro'yxat: NOM — soniya) -> 📢 Telegram kanal (raqamlangan) -> 🚫 bajarilmagan ishlar -> ⚠️ muammolar va qanday hal qilingani -> yakuniy gap. Har blok bo'sh qatordan ajratilgan, matn tiqilib qolmasin.
-- Instagram ro'yxatida har videoning nomi va uzunligi (soniya) bo'lsin; nomlar qisqa va BOSH HARFDA.
-- Ish davomida jiddiy muammo bo'lib hal bo'lmasa (masalan Instagram uzildi, limit tugadi), darhol botga shu uslubda qisqa xabar yuboring (⚠️ sarlavha, nima bo'ldi, nima qilinmadi).
+- `report.json`: `date`, `instagram` (faqat soni olinadi), `instagram_plan`, `posted_today`, `followers`, `followers_delta`, `top` (bitta qisqa ibora: "NOM — 188k ko'rish"), `replies`, `queue_warn`, `not_done`, `problems` (har biri 1 qisqa ibora, 60 belgigacha). Boshqa maydonlar (`lines`, `channel`) botga chiqmaydi.
+- Xabar ko'pi bilan 7 qator. Video ro'yxati, kanal ro'yxati, tahlil va yakuniy gaplar YO'Q.
+- Ish davomida jiddiy muammo bo'lib hal bo'lmasa (masalan Instagram uzildi, limit tugadi), darhol botga 1 qatorlik xabar: `⚠️ <nima bo'ldi> — <oqibati>`.
 - Muammo bo'lsa (limit, xato), o'zingiz hal qilishga urining. Hal bo'lmasa, botga yozing.
 
 ## 4. Yakshanba qo'shimchasi: "Haftaning top AI vositasi"
