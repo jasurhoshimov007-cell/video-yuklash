@@ -355,3 +355,48 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 ## Qoidalar (o'rganilgan) — qo'shimcha
 35. (2026-11-30) Kunlik ish natijasi faqat push qilingandan keyin saqlanadi: commit/push rad etilsa videolar konteyner bilan yo'qoladi. Push'ni ish o'rtasida (media tayyor bo'lishi bilan) qiling, oxiriga qoldirmang.
 36. (2026-11-30) 3D sahnada projTxt (yozuv) faqat `ov` da chizilsin.
+
+## Instagram (2026-12-01 tayyorlandi -> 2026-12-02 05:00-16:00 soatlik navbat, automation/queue/2026-12-02.json)
+| slot | id | nom | tur | format | uslub |
+|---|---|---|---|---|---|
+| 05 | v01 | TIRNOQ (buvim: kechasi tirnoq olma; deraza tagidagi qog'oz, karavot chetidagi soya) 1-qism A/B | horror | g'olib: qoida/ogohlantirish 1-qism | Roblox 3D mehmonxona+yotoqxona |
+| 06 | v02 | ELEKTR POYEZD (tutun qayoqqa? -> tutun yo'q) | jumboq | g'olib: jumboq (MALIKA) | tmpl2d_quiz |
+| 07 | v03 | QOROVUL: 3-B 2-qism (73% B -> derazadan qochdim; 30 yillik jurnal, 3-B chirog'i yana yondi) A/B | horror | 2-qism (S3: kunning eng yaxshi horrori) | Roblox 3D YANGI maktab tashqarisi + tarnov |
+| 08 | v04 | ONANGNING OSHI YOKI ENG ZO'R RESTORANLAR | A yoki B | A/B (TELEFON/SHIRINLIK 99 izoh) | tmpl2d_ab |
+| 09 | v05 | ARIQ BO'YI (bobom: ismingni chaqirishsa javob berma; onamning ovozi, suvdagi aks) 1-qism A/B | horror | g'olib: qoida/ogohlantirish 1-qism | Roblox 3D YANGI qishloq hovlisi + ariq |
+| 10 | v06 | 3 QIZ, HAR BIRIDA 1 AKA (-> 4 farzand) | jumboq | g'olib: jumboq | tmpl2d_quiz |
+| 11 | v07 | BUVIMNING TOPISHMOG'I (bir qozonda ikki xil osh -> tuxum) | TAJRIBA | TAJRIBA: xalq topishmog'i | tmpl2d_quiz |
+| 12 | v08 | 03:33 (dadam: ko'tarma; "Dadam" qo'ng'irog'i, xurrak to'xtadi) — DAVOMI TELEGRAMDA | horror | g'olib: qoida/ogohlantirish + Telegram | Roblox 3D mehmonxona+yotoqxona+telefon |
+| 13 | v09 | 3 TABLETKA HAR 30 DAQIQADA (-> 60 daqiqa) | jumboq | g'olib: jumboq | tmpl2d_quiz |
+| 14 | v10 | EMOJIDAN MULTFILMNI TOP (🐼🥋🍜 -> Kung-fu Panda) | TAJRIBA | TAJRIBA: emoji topishmoq (multfilm 31k asosida) | tmpl2d_quiz |
+| 15 | v11 | UMRBOD KUNDUZ YOKI UMRBOD TUN | A yoki B | A/B (YOZ/QISH formatiga yaqin) | tmpl2d_ab |
+| 16 | v12 | 20 DAQIQADA MEHMON (Claude) + oxirida Telegram | Claude | Claude suhbat (Telegram voronkasi) | tmpl2d_claude scene=home |
+- G'olib formulasi variantlari: 7 ta (horror 1-qism 3, jumboq 3, + 2-qism 1). Format chegarasi: horror 1-qism 3, jumboq 3, A/B 2, TAJRIBA 2, 2-qism 1, Claude 1. Telegram chaqirig'i faqat v08 va v12.
+- choice2 "kimni tanlaysiz" (OSH/SOMSA 156, MILLION/MILLIARD 265, skip 56%) 3 kunga to'xtatildi (12-02..12-04); "Har bir o'zbek" va jang to'xtatish davom etadi (12-02 oxirgi kun).
+
+## STRATEG TAHLILI (2026-12-01, 17:00; Windsor kesh ~4-5 soat kechikadi)
+- 01-dekabr navbati: 12/12 chiqdi. Yosh (1-12 soat) natijalar: QOROVUL 3-B 1-qism 4.9k (skip 30%, 49 izoh, A/B: B 73%), 17 QO'Y jumboq 3.7k (14 ulashish), TELEFON/SHIRINLIK A/B 3.0k (99 izoh), 13-STOL 2.0k, KO'ZGU 2.2k (tomosha 16.7 s), POYGA 2.2k, 28 KUN 1.8k. Yutqazganlar: OSH/SOMSA 156 (skip 56%), MILLION/MILLIARD 265 (56%), 5-SINF TESTI 362 (57%), OILAVIY SURAT 2-qism 516 (49%), HAYDOVCHI (Claude) 531 (skip 24% — ushlab turadi, lekin tarqalmaydi).
+- 29-noyabr (2 kun): JUMBOQ MALIKA 255k (4013 ulashish, 1.6%), 7-PALATA 113k (484), DADAM 55k (127), DARVOZA 17k. 30-noyabr: YOZ/QISH 5.5k (24 ulashish), DADAM 2 4.7k (241 izoh), GUGURT jumboq 4.3k, OILAVIY SURAT 1 3.4k.
+- Mediana (7 kun, 74 reel) ~2.3k. G'oliblar (>=2x mediana yoki ulashish >=1%): MALIKA, 7-PALATA, DADAM 1, DARVOZA, ESHIKNI OCHMA, MULTFILM jangi (11-25), BOLALIK/$100k 5.2k, YOZ/QISH 5.5k, ONAMNING OVOZI 1 9.6k, ORTIQCHA PIYOLA 1 7.6k.
+- S5 sabablari: choice2 ovqat/pul tanlovlari skip 56% -> hook zaif (birinchi kadr "Tanlang:" + ikki taom — savol shaxsiy emas). Tuzatish: tanlov endi A/B kartasi bilan, savol hissiy/shaxsiy ("onangning oshi", "kunduz/tun"), birinchi gap undov hook. 2-qismlar 1-qismdan 5-10x past (OILAVIY SURAT 2: 516) -> 2-qism faqat kunning eng yaxshi horrori uchun (QOROVUL), hook'da haqiqiy izoh pufaklari + yangi joy (maktab tashqarisi). 5-SINF matematika testi skip 57% -> "test/matematika" tor, to'xtatildi; o'rniga oila/buvi/multfilm jumboqlari.
+- Ulashish: 01-12 jami ~45 (0.2%), o'rtacha tomosha ~12.5 s; 30-11: ~90 (0.2%), ~12.9 s. Nishon (>=1%, >=15 s) yetmadi; har jumboqda "do'stingni belgila", A/B da "onangga yubor".
+- S7 soatlar (3 kun): 05-07 va 09 slotlari eng kuchli (7-PALATA 05, MALIKA 06, DADAM 09, QOROVUL 05); 13-16 eng past -> eng kuchli horror 1-qism 05 va 09 ga, jumboq 06/10 ga.
+- Obunachi: 5790 (11-29 17:00 da 5448 -> 2 kunda +342; 30-11 o'lchanmagan).
+- Izohlarga javob (A bo'limi): bugun 83 ta.
+## G'oliblar (formula jadvali)
+| reel | format | hook (1-gap/1-kadr) | mavzu | chaqiriq | uzunlik | soat |
+|---|---|---|---|---|---|---|
+| MALIKA 255k | jumboq quiz | "Faqat aqlli odamlar 5 soniyada topadi!" + 5 s taymer | oila (onaning qizlari) | do'stingni belgila | 30.5 s | 06 |
+| 7-PALATA 113k | horror 1-qism A/B | "Hamshira aytdi: tunda 7-palataga kirma!" | kasalxona/bobo | A yoki B + qo'rqoq do'stingga yubor | 35.5 s | 05 |
+| DADAM 55k | horror 1-qism A/B | "Dadam aytardi: ... to'xtama!" | oila/yo'l | A/B + dadangga yubor | 35.3 s | 09 |
+| QOROVUL 3-B 4.9k (yosh) | horror 1-qism A/B | "Qorovul bobo aytdi: ... kirma!" | maktab | A/B + sinfdoshingga yubor | 38.2 s | 05 |
+| YOZ/QISH 5.5k | tanlov | "Umrbod yoz yoki umrbod qish?" | hayotiy | do'stingga yubor | 31 s | 13 |
+## Telegram kanal (2026-12-01, seshanba)
+- t01: ChatGPT 4 yoshda — Altman: kuchli AI uchun inson nazorati (BusinessToday). t02: Anthropic keyingi modelni yanvarga surdi, 100+ xodim xavfsizlikka (bir nechta dayjest; "xabarlarga ko'ra" deb berildi).
+- Promo: QOROVUL 3-B (bugungi eng yaxshi). Story: "Telegram kanalimizda: KO'ZGU — yakuni".
+## Xatolar kitobi (sana | xato | sabab | tuzatish | qanday tekshiriladi)
+| 2026-11-30 | kunlik ish push qilinmay yo'qoldi | commit/push ruxsat tekshiruvida to'sildi | media tayyor bo'lishi bilan darhol push (qoida 35) | navbat B5 da yukla.py item bilan tekshiriladi |
+| 2026-12-01 | jumboq/Claude ovozi 26-28 s (30 s dan qisqa) | qisqa TTS matni | `pad.py vNN i S` (savoldan keyin o'ylash pauzasi), TTS qayta so'ralmaydi | qc.py uzunlik 30-40 s |
+| 2026-12-01 | 3D kontakt-varaqda kamera daraxt/qahramon ichida (yashil yoki to'q blok kadr) | kamera pozitsiyasi ob'ekt ichida | kamera uzoqlashtirildi (8 shot) | sheetx.sh kontakt-varaq, bir rangli kadr bo'lsa tuzatish |
+| 2026-12-01 | horror ovozi 42-45 s | 85-90 so'zli matn | speed.py (<=1.08) + subPill gapini kesish | qc uzunlik |
+- Ish tarmog'i: claude/sweet-babbage-iyhdfe (BAZA ccr-58dd812a-u1p0cn).
