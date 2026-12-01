@@ -8,7 +8,7 @@ description: Har qanday Instagram/Shorts video (horror, jumboq, 2D/3D, stick fig
 ## 1. Yasashdan OLDIN
 1. `XATOLAR.md` ni to'liq o'qi. X-ro'yxatdagi birorta xato bo'lsa — video yasalmaydi.
 2. Mavzu "Ishlatilgan mavzular" ro'yxatida bo'lmasin.
-3. Format tanlash: 60% Y1 (horror taqiq), 20% Y2 (jumboq), 20% yangi tajriba.
+3. Format (aralash): kuniga 12 ta = 7 horror (Y1), 3 jumboq (Y2), 2 yangi sinov.
 
 ## 2. Majburiy qoidalar
 - **0–1s:** eng kuchli kadr + katta hook matn (≤7 so'z, aniq joy/vaqt/raqam). Intro, logo, qora ekran YO'Q.
@@ -18,7 +18,8 @@ description: Har qanday Instagram/Shorts video (horror, jumboq, 2D/3D, stick fig
 - **Reklama YO'Q** (xizmat, Telegram, AI pul). Telegram faqat caption oxirida, bitta qator.
 - **Oxiri:** "Obuna bo'ling" yoki "Like bosing" chaqirig'i. "A yoki B" YO'Q (foydalanuvchi qarori).
 - **Caption:** hook + "Obuna bo'ling / Like bosing" + "…ga yubor 👇" + 3 hashtag. "A yoki B" YO'Q. Bo'sh caption YO'Q.
-- **Kuniga 3–5 ta.** Ko'p emas.
+- **Kuniga 12 ta** (foydalanuvchi qarori). Har biri tekshiruvdan o'tadi — soni uchun sifat pasaymaydi.
+- **Ovoz:** AI o'zbekcha diktor. Talaffuz aniq, temp tabiiy, musiqa ovozdan past. Ism/joy nomlari to'g'ri o'qilganini tekshir.
 - "1 izoh = 1 ovoz" — kuniga maks 1 ta, faqat keng nostalgiya mavzusi.
 
 ## 3. Chiqarishdan oldin tekshiruv
@@ -28,6 +29,7 @@ description: Har qanday Instagram/Shorts video (horror, jumboq, 2D/3D, stick fig
 - [ ] Reklama yo'q
 - [ ] Mavzu takror emas
 - [ ] Oxirida obuna/like chaqirig'i, "A yoki B" yo'q
+- [ ] AI ovoz aniq, talaffuz xatosiz
 - [ ] Caption to'liq
 Birortasi ❌ bo'lsa — tuzat, keyin chiqar.
 
