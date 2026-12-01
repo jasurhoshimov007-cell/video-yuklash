@@ -16,8 +16,8 @@ description: Har qanday Instagram/Shorts video (horror, jumboq, 2D/3D, stick fig
 - **25–40s**, har 2–3s yangi kadr/harakat. O'rtacha tomosha ≥16s maqsad.
 - **Mustaqil hikoya.** "2-qism", "davomi", "yakuni Telegramda" — YO'Q.
 - **Reklama YO'Q** (xizmat, Telegram, AI pul). Telegram faqat caption oxirida, bitta qator.
-- **Oxiri — tanlov = obuna yoki like:** "A yoki B" o'rniga variantlar like/obuna bilan bog'lanadi. Misol: "Eshikni ochardim — LIKE ❤️ / Ochmasdim — OBUNA ➕". Ekranda ikkala variant katta, belgisi bilan. (Foydalanuvchi qarori.)
-- **Caption:** hook + "[variant 1] — LIKE ❤️ / [variant 2] — OBUNA ➕" + "…ga yubor 👇" + 3 hashtag. Bo'sh caption YO'Q.
+- **Horror oxiri:** ekranda faqat **"Obuna bo'ling yoki like bosing ❤️"** chiqadi. "A yoki B" savoli YO'Q. (Foydalanuvchi qarori.)
+- **Caption:** hook + "Obuna bo'ling yoki like bosing ❤️" + 3 hashtag. "A yoki B" YO'Q. Bo'sh caption YO'Q.
 - **Kuniga 12 ta** (foydalanuvchi qarori). Har biri tekshiruvdan o'tadi — soni uchun sifat pasaymaydi.
 - **Ovoz:** AI o'zbekcha diktor. Talaffuz aniq, temp tabiiy, musiqa ovozdan past. Ism/joy nomlari to'g'ri o'qilganini tekshir.
 - "1 izoh = 1 ovoz" — kuniga maks 1 ta, faqat keng nostalgiya mavzusi.
@@ -28,7 +28,7 @@ description: Har qanday Instagram/Shorts video (horror, jumboq, 2D/3D, stick fig
 - [ ] Mustaqil, "davomi" yo'q
 - [ ] Reklama yo'q
 - [ ] Mavzu takror emas
-- [ ] Oxirida tanlov: 1-variant = LIKE, 2-variant = OBUNA ("A yoki B" yo'q)
+- [ ] Horror oxirida "Obuna bo'ling yoki like bosing" bor, "A yoki B" yo'q
 - [ ] AI ovoz aniq, talaffuz xatosiz
 - [ ] Caption to'liq
 Birortasi ❌ bo'lsa — tuzat, keyin chiqar.
