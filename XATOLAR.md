@@ -23,10 +23,13 @@ Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–
 - **X8. AI/Claude mini-drama + Telegram.** Kelin, final, buvim smartfon — 2–3k, ulashish 0–4.
 
 ## ✅ YUTUQLAR — takrorla (yangi mavzu bilan)
-- **Y1. Horror "taqiq" hook:** "[Buvim/Dadam/Onam/Hamshira/Qorovul] aytdi: [joy]da [X] qilma!" + "A yoki B?" → 112k, 55k, 51k, 17k. Skip 27–34%.
+- **Y1. Horror "taqiq" hook:** "[Buvim/Dadam/Onam/Hamshira/Qorovul] aytdi: [joy]da [X] qilma!" → 112k, 55k, 51k, 17k. Skip 27–34%.
 - **Y2. Jumboq:** "Faqat aqlli odamlar 5 soniyada topadi 🧠" + 3 ta ko'rinadigan variant + "do'stingni belgila" → **253k (4001 ulashish)**, 37k.
 - **Y3. Oila/nostalgiya:** "Har bir o'zbek onasi aytadigan gaplar" → 26k.
 - **Y4. "[Kimga]ga yubor" CTA** (onangga, dadangga, qo'rqoq do'stingga) — ulashishni oshiradi.
+
+## ⚙️ Foydalanuvchi qarorlari
+- **2026-12-01:** video oxirida "A yoki B" EMAS — faqat "Obuna bo'ling" yoki "Like bosing".
 
 ## 🚫 Ishlatilgan mavzular (qaytarma)
 7-palata, chiroq o'chirgan mashina, oshxonadan onam chaqirdi, ortiqcha piyola, 3-B sinf, 13-stol, 3-shkaf, shkaf 1 sm, tandir, tungi bozor, doska 23:00, darvoza soat 3, eshikni ochma (onam), oilaviy surat 5-kishi, ko'zgu ismni 3 marta, ko'zgudagi bola, yerto'la chirog'i, to'yxona bo'sh stul, to'yxonadan hech kim chiqmadi, lift 10/13-qavat, marshrutka 13-pul, 77-marshrutka, nonvoy, qo'g'irchoq, hushtak, maktab qo'ng'irog'i, taksi ko'zgu, qor odam, navigator mozor, poyezd 00:47, quti/kuryer, polizdagi qo'riqchi, zombi qishloq, mahalla chiroqlari, uchta eshik jumbog'i.
