@@ -29,7 +29,8 @@ Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–
 - **Y4. "[Kimga]ga yubor" CTA** (onangga, dadangga, qo'rqoq do'stingga) — ulashishni oshiradi.
 
 ## ⚙️ Foydalanuvchi qarorlari
-- **2026-12-01:** horror oxiridagi tanlov "A yoki B" EMAS — "Agar [X] qilmoqchi bo'lsangiz — OBUNA ➕ / boshqa ish qilmoqchi bo'lsangiz — LIKE ❤️". Namuna video tasdiqlangach yakuniy.
+- **2026-12-01:** horror oxiridagi tanlov "A yoki B" EMAS — "Agar [X] qilmoqchi bo'lsangiz — OBUNA ➕ / boshqa ish qilmoqchi bo'lsangiz — LIKE ❤️". ✅ Namuna tasdiqlandi.
+- **2026-12-01:** ✅ "Tomdagi qadamlar" namunasi ETALON — 02.12 dan barcha horror shu ko'rinishda (SKILL.md 2.1, `namuna/`). Tayyor video Telegram botga yuboriladi.
 - **2026-12-01:** ovoz — AI diktor (o'zbekcha).
 - **2026-12-01:** format — aralash: 7 horror + 3 jumboq + 2 yangi sinov.
 - **2026-12-01:** kuniga 12 ta video. Kunlik tahlil soni sifatga ta'sir qilayotganini kuzatadi.

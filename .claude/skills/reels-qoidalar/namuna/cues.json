@@ -1,0 +1,4 @@
+{"duration": 34.9, "bed": "village",
+ "cues": [[0.0, "hit", -4], [3.7, "whoosh", -6], [8.0, "crickets_stop"], [9.2, "steps"], [11.2, "heartbeat", -3],
+          [13.4, "scrape", -4], [16.7, "whoosh", -8], [20.8, "silence"], [21.35, "stinger"], [23.6, "creak", -6],
+          [24.0, "riser", -10], [25.6, "hit"], [26.5, "silence"]]}
