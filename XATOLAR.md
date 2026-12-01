@@ -29,7 +29,7 @@ Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–
 - **Y4. "[Kimga]ga yubor" CTA** (onangga, dadangga, qo'rqoq do'stingga) — ulashishni oshiradi.
 
 ## ⚙️ Foydalanuvchi qarorlari
-- **2026-12-01:** video oxirida "A yoki B" EMAS — faqat "Obuna bo'ling" yoki "Like bosing".
+- **2026-12-01:** video oxiridagi tanlov "A yoki B" EMAS — "[variant 1] — LIKE ❤️ / [variant 2] — OBUNA ➕".
 - **2026-12-01:** ovoz — AI diktor (o'zbekcha).
 - **2026-12-01:** format — aralash: 7 horror + 3 jumboq + 2 yangi sinov.
 - **2026-12-01:** kuniga 12 ta video. Kunlik tahlil soni sifatga ta'sir qilayotganini kuzatadi.
