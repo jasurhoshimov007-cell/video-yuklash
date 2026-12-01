@@ -29,13 +29,13 @@ Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–
 - **Y4. "[Kimga]ga yubor" CTA** (onangga, dadangga, qo'rqoq do'stingga) — ulashishni oshiradi.
 
 ## ⚙️ Foydalanuvchi qarorlari
-- **2026-12-01:** horror video oxirida "A yoki B" EMAS — ekranda "Obuna bo'ling yoki like bosing ❤️" chiqadi.
+- **2026-12-01:** horror oxiridagi tanlov "A yoki B" EMAS — "Agar [X] qilmoqchi bo'lsangiz — OBUNA ➕ / boshqa ish qilmoqchi bo'lsangiz — LIKE ❤️". Namuna video tasdiqlangach yakuniy.
 - **2026-12-01:** ovoz — AI diktor (o'zbekcha).
 - **2026-12-01:** format — aralash: 7 horror + 3 jumboq + 2 yangi sinov.
 - **2026-12-01:** kuniga 12 ta video. Kunlik tahlil soni sifatga ta'sir qilayotganini kuzatadi.
 
 ## 🚫 Ishlatilgan mavzular (qaytarma)
-7-palata, chiroq o'chirgan mashina, oshxonadan onam chaqirdi, ortiqcha piyola, 3-B sinf, 13-stol, 3-shkaf, shkaf 1 sm, tandir, tungi bozor, doska 23:00, darvoza soat 3, eshikni ochma (onam), oilaviy surat 5-kishi, ko'zgu ismni 3 marta, ko'zgudagi bola, yerto'la chirog'i, to'yxona bo'sh stul, to'yxonadan hech kim chiqmadi, lift 10/13-qavat, marshrutka 13-pul, 77-marshrutka, nonvoy, qo'g'irchoq, hushtak, maktab qo'ng'irog'i, taksi ko'zgu, qor odam, navigator mozor, poyezd 00:47, quti/kuryer, polizdagi qo'riqchi, zombi qishloq, mahalla chiroqlari, uchta eshik jumbog'i.
+7-palata, chiroq o'chirgan mashina, oshxonadan onam chaqirdi, ortiqcha piyola, 3-B sinf, 13-stol, 3-shkaf, shkaf 1 sm, tandir, tungi bozor, doska 23:00, darvoza soat 3, eshikni ochma (onam), oilaviy surat 5-kishi, ko'zgu ismni 3 marta, ko'zgudagi bola, yerto'la chirog'i, to'yxona bo'sh stul, to'yxonadan hech kim chiqmadi, lift 10/13-qavat, marshrutka 13-pul, 77-marshrutka, nonvoy, qo'g'irchoq, hushtak, maktab qo'ng'irog'i, taksi ko'zgu, qor odam, navigator mozor, poyezd 00:47, quti/kuryer, polizdagi qo'riqchi, zombi qishloq, mahalla chiroqlari, uchta eshik jumbog'i, tomdagi qadamlar / shiftdagi oyoq izlari (namuna, 01.12).
 
 ## Jurnal
 | Sana | Reel | Eng yaxshi | Eng yomon | Yangi xulosa |
