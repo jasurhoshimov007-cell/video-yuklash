@@ -1,0 +1,266 @@
+{
+ "v01": {
+  "type": "horror",
+  "music": "musicbox",
+  "lines": [
+   "Buvim aytardi: kechasi tirnoq olma!",
+   "Men esa kulib qo'ydim. Soat o'n ikkida qaychini oldim.",
+   "Hamma tirnoqni qog'ozga yig'ib, deraza tagiga qo'ydim.",
+   "Oxirigacha ko'r, like bos!",
+   "Ertalab uyg'ondim. Qog'oz bo'm-bo'sh edi.",
+   "Keyingi kecha deraza ortidan qaychi ovozi keldi... chiq... chiq...",
+   "Ovoz har kecha yaqinlashardi.",
+   "Uchinchi kecha ko'zimni ochdim. Karavotim chetida kimdir o'tirardi.",
+   "Qo'lida qaychi... va mening tirnoqlarim!",
+   "A: buvimni chaqiraman. B: ko'zimni yumib, uxlagandek yotaman.",
+   "Izohda A yoki B yoz. Tunda tirnoq oladigan do'stingga yubor!",
+   "Ikkinchi qism ertaga. Obuna bo'l!"
+  ]
+ },
+ "v02": {
+  "type": "fun",
+  "music": "tense",
+  "lines": [
+   "Bu savolni faqat diqqatli odam topadi!",
+   "Elektr poyezd shimolga ketyapti.",
+   "Shamol esa janubdan kuchli esyapti.",
+   "Poyezdning tutuni qaysi tomonga ketadi?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "Shimolga dedingizmi? Yo'q!",
+   "To'g'ri javob: hech qaysi tomonga!",
+   "Elektr poyezdda tutun bo'lmaydi!",
+   "Birinchi urinishda topdingmi? Izohda yoz.",
+   "Aqlli do'stingni belgila, u ham topsin-chi!",
+   "Har kuni yangi jumboq, obuna bo'l!"
+  ]
+ },
+ "v03": {
+  "type": "horror",
+  "music": "strings",
+  "lines": [
+   "Izohlarda yetmish uch foiz B dedi. Men derazadan qochdim!",
+   "Ikkinchi qavat edi. Tarnovni ushlab pastga tushdim.",
+   "Hovlida qorovul bobo fonar bilan turardi.",
+   "Like bos, eng qo'rqinchlisi hozir!",
+   "U so'radi: doskada ismingni ko'rdingmi?",
+   "Men bosh irg'adim. Bobo eski jurnalni ochdi.",
+   "Bu jurnal o'ttiz yillik. Har yili unga bitta ism yoziladi.",
+   "Oxirgi sahifada mening ismim turardi... va bugungi sana.",
+   "Bobo pichirladi: endi u seni maktabdan tashqarida ham qidiradi.",
+   "Derazaga qaradim. Uch-B ning chirog'i yana yondi!",
+   "A: jurnaldan ismimni o'chiraman. B: ertaga maktabga bormayman.",
+   "Izohda A yoki B yoz. Sinfdoshingga yubor, obuna bo'l!"
+  ]
+ },
+ "v04": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "Qiyin tanlov! Faqat bittasi qoladi!",
+   "Umrbod faqat onangning oshi... yoki dunyoning eng zo'r restoranlari?",
+   "A: onangning oshi. Har juma, o'sha ta'm, o'sha mehr.",
+   "Lekin boshqa hech qanday restoran yo'q!",
+   "B: dunyoning eng qimmat restoranlari. Parij, Dubay, Tokio, hammasi bepul.",
+   "Lekin onangning oshini boshqa hech qachon yemaysan!",
+   "O'ylab ko'r... besh soniya.",
+   "Qaysi biri qimmatroq?",
+   "Izohda A yoki B yoz.",
+   "Bu videoni onangga yubor!",
+   "Obuna bo'l, ertaga yangi savol!"
+  ]
+ },
+ "v05": {
+  "type": "horror",
+  "music": "horror",
+  "lines": [
+   "Bobom aytardi: tunda ariq bo'yida ismingni chaqirishsa, javob berma!",
+   "Yozgi ta'til edi. Qishloqda, bobomnikida edim.",
+   "Kechasi suv ichgani hovliga chiqdim.",
+   "Oxirigacha ko'r, obuna bo'l!",
+   "Ariq tomondan ovoz keldi: Jasur... Jasur...",
+   "Bu onamning ovozi edi. Lekin onam shaharda qolgan edi.",
+   "Ovoz yana chaqirdi: bolam, bu yoqqa kel, sovqotyapman.",
+   "Suvda kimningdir aksi turardi. Lekin ariq bo'yida hech kim yo'q edi.",
+   "Shu payt orqamdan kimdir qo'limni mahkam ushladi!",
+   "A: ovozga javob beraman. B: orqamga qarayman.",
+   "Izohda A yoki B yoz. Qishloqdagi do'stingga yubor!",
+   "Ikkinchi qism ertaga. Obuna bo'l!"
+  ]
+ },
+ "v06": {
+  "type": "fun",
+  "music": "tense",
+  "lines": [
+   "Oddiy oila savoli, lekin ko'pchilik xato qiladi!",
+   "Onaning uchta qizi bor.",
+   "Har bir qizning bitta akasi bor.",
+   "Oilada jami nechta farzand bor?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "Olti dedingizmi? Yo'q!",
+   "To'g'ri javob: to'rtta!",
+   "Uchala qizning akasi bitta. O'sha bitta o'g'il!",
+   "Sen nechta deding? Izohda raqamni yoz.",
+   "Opa-singlingga yubor, u topa oladimi?",
+   "Ertaga yana oila jumbog'i, obuna bo'l!"
+  ]
+ },
+ "v07": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "Buvimning topishmog'i: faqat o'n foiz odam topadi!",
+   "Bir qozonda ikki xil osh.",
+   "Qozonni sindirmasang, oshni yeya olmaysan.",
+   "Bu nima?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "Qovun dedingizmi? Yo'q!",
+   "To'g'ri javob: tuxum!",
+   "Oqi va sarig'i: bitta qobiqda ikki xil osh!",
+   "Buvingdan eshitganmiding? Izohda yoz.",
+   "Buvingga yubor, u darhol topadi!",
+   "Yana topishmoqlar uchun obuna bo'l!"
+  ]
+ },
+ "v08": {
+  "type": "horror",
+  "music": "strings",
+  "lines": [
+   "Dadam aytdi: telefoning tunda uch-u o'ttiz uchda jiringlasa, ko'tarma!",
+   "Men bunga ishonmasdim.",
+   "O'sha kecha telefonim aynan uch-u o'ttiz uchda jiringladi.",
+   "Oxirigacha ko'r, like bos!",
+   "Ekranda yozuv: Dadam.",
+   "Lekin dadam qo'shni xonada xurrak otib uxlab yotardi.",
+   "Qo'ng'iroq to'xtadi. Keyin xabar keldi.",
+   "Eshikni och, men tashqarida qoldim.",
+   "Shu payt qo'shni xonadagi xurrak birdan to'xtadi...",
+   "Va yo'lakdan dadamning ovozi keldi: o'g'lim, telefonni ko'tar.",
+   "Davomi Telegram kanalimizda, havola profilda!",
+   "Dadangga yubor, u nima derdi? Obuna bo'l!"
+  ]
+ },
+ "v09": {
+  "type": "fun",
+  "music": "epic",
+  "lines": [
+   "Shifokorlar ham bu savolda o'ylanib qoladi!",
+   "Doktor senga uchta tabletka berdi.",
+   "Har yarim soatda bittadan ichish kerak.",
+   "Hammasi necha daqiqada tugaydi?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "To'qson daqiqa dedingizmi? Yo'q!",
+   "To'g'ri javob: oltmish daqiqa!",
+   "Birinchisi hozir, ikkinchisi o'ttizinchi, uchinchisi oltmishinchi daqiqada!",
+   "Topdingmi? Izohda rostini yoz.",
+   "Shifokor do'stingni belgila, u topa oladimi?",
+   "Yangi jumboqlar uchun obuna bo'l!"
+  ]
+ },
+ "v10": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "Faqat bolaligi zo'r o'tganlar topadi!",
+   "Emojilarga diqqat bilan qara.",
+   "Panda, kurash kiyimi va ugra.",
+   "Bu qaysi multfilm?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "Shunchaki panda dedingizmi? Yo'q!",
+   "To'g'ri javob: Kung-fu Panda!",
+   "Ugrani yaxshi ko'radigan kurash ustasi panda!",
+   "Bolaligingda ko'rganmiding? Izohda yoz.",
+   "Multfilm ko'rib katta bo'lgan do'stingga yubor!",
+   "Ertaga yangi emoji topishmoq, obuna bo'l!"
+  ]
+ },
+ "v11": {
+  "type": "fun",
+  "music": "tense",
+  "lines": [
+   "Bitta tanlov, butun umrga!",
+   "Umrbod faqat kunduz... yoki umrbod faqat tun?",
+   "A: doim quyosh. Hech qachon qorong'i bo'lmaydi.",
+   "Lekin yulduzlarni boshqa hech qachon ko'rmaysan!",
+   "B: doim tun. Oy, yulduzlar, salqin havo.",
+   "Lekin quyosh nurini boshqa hech qachon sezmaysan!",
+   "O'ylab ko'r... besh soniya.",
+   "Qaysi biri qiyinroq?",
+   "Izohda A yoki B yoz.",
+   "Tunda uxlamaydigan do'stingga yubor!",
+   "Obuna bo'l, ertaga yangi tanlov!"
+  ]
+ },
+ "v12": {
+  "type": "fun",
+  "music": "lofi",
+  "dialog": true,
+  "speakers": [
+   "Q",
+   "C",
+   "Q",
+   "C",
+   "Q",
+   "C",
+   "Q",
+   "C"
+  ],
+  "lines": [
+   "Mehmonlar yigirma daqiqada keladi, uy esa ostin-ustun!",
+   "Xotirjam. Avval hamma narsani bitta xonaga yig'amiz.",
+   "Dasturxon-chi? Hech narsa tayyor emas!",
+   "Non, choy va mevani qo'y. Uch daqiqa yetadi.",
+   "Qo'ng'iroq! Ular erta kelishdi!",
+   "Eshikni och va jilmay. Qolganini men aytaman.",
+   "Ayam: uying juda toza ekan, dedilar!",
+   "Like bosing, mehmondo'st do'stingizga yuboring! Shunday videolar Telegram kanalimizda, havola profilda!"
+  ]
+ },
+ "t01": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "To'rt yil oldin hammasi bitta chat oynasidan boshlangan edi!",
+   "ChatGPT bugun to'rt yoshga to'ldi.",
+   "OpenAI rahbari Sem Altman shu kuni muhim gap aytdi.",
+   "AI qanchalik kuchli bo'lsa, shunchalik himoya kerak.",
+   "Uning fikricha, nazorat doim inson qo'lida qolishi shart.",
+   "To'rt yilda AI suhbatdoshdan ishchi agentga aylandi.",
+   "Siz AI'dan birinchi marta qachon foydalangansiz? Izohda yozing!",
+   "Har kuni AI yangiliklari shu kanalda, do'stlaringizga ulashing!"
+  ],
+  "tts_lines": [
+   "To'rt yil oldin hammasi bitta chat oynasidan boshlangan edi!",
+   "Chat Ji Pi Ti bugun to'rt yoshga to'ldi.",
+   "Open Ey Ay rahbari Sem Altman shu kuni muhim gap aytdi.",
+   "Sun'iy intellekt qanchalik kuchli bo'lsa, shunchalik himoya kerak.",
+   "Uning fikricha, nazorat doim inson qo'lida qolishi shart.",
+   "To'rt yilda sun'iy intellekt suhbatdoshdan ishchi agentga aylandi.",
+   "Siz sun'iy intellektdan birinchi marta qachon foydalangansiz? Izohda yozing!",
+   "Har kuni sun'iy intellekt yangiliklari shu kanalda, do'stlaringizga ulashing!"
+  ]
+ },
+ "t02": {
+  "type": "fun",
+  "music": "tense",
+  "lines": [
+   "Yangi AI modeli tayyor... lekin chiqarilmadi!",
+   "Xabarlarga ko'ra, Anthropic keyingi modelini yanvarga surdi.",
+   "Sabab: xavfsizlik tekshiruvlari uchun qo'shimcha vaqt.",
+   "Yuzdan ortiq xodim xavfsizlik ishiga o'tkazildi.",
+   "Ya'ni avval ishonchli, keyin tez.",
+   "Biz uchun xulosa: kuchli AI shoshilmasdan chiqadi.",
+   "Siz tezlikni tanlaysizmi yoki xavfsizlikni? Izohda yozing!",
+   "AI yangiliklarini o'tkazib yubormang, kanalga obuna bo'ling!"
+  ],
+  "tts_lines": [
+   "Yangi sun'iy intellekt modeli tayyor... lekin chiqarilmadi!",
+   "Xabarlarga ko'ra, Antropik keyingi modelini yanvarga surdi.",
+   "Sabab: xavfsizlik tekshiruvlari uchun qo'shimcha vaqt.",
+   "Yuzdan ortiq xodim xavfsizlik ishiga o'tkazildi.",
+   "Ya'ni avval ishonchli, keyin tez.",
+   "Biz uchun xulosa: kuchli sun'iy intellekt shoshilmasdan chiqadi.",
+   "Siz tezlikni tanlaysizmi yoki xavfsizlikni? Izohda yozing!",
+   "Sun'iy intellekt yangiliklarini o'tkazib yubormang, kanalga obuna bo'ling!"
+  ]
+ }
+}
