@@ -44,7 +44,8 @@ function ctaBlock(t, a0, y, small, big, kind) {
 }
 function OVERLAY(t) {
   const h1 = cutT(1);
-  if (t < h1) bigText(HOOK, 380, 94, ['#ffffff', '#ff3b4a'], 1 - prog(t, h1 - .25, h1), 1 + .06 * (1 - easeOut(prog(t, 0, .4))));
+  if (t < h1) { const pz = .5 + .5 * Math.sin(t * 7); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = `rgba(160,10,20,${.10 + .14 * pz * (1 - prog(t, 1.6, 2.4))})`; ctx.fillRect(0, 0, W, H);
+    bigText(HOOK, 380, 94, ['#ffffff', '#ff3b4a'], 1 - prog(t, h1 - .25, h1), 1 + .06 * (1 - easeOut(prog(t, 0, .4))) + .05 * pz); }
   if (t >= h1 && t < ENDT) sub(t);
   if (t >= ENDT) {
     bigText(["SIZ NIMA QILARDINGIZ?"], 520, 64, ['#ffd166'], easeOut(prog(t, ENDT + .1, ENDT + .5)));
