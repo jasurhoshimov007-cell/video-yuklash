@@ -400,3 +400,19 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 | 2026-12-01 | 3D kontakt-varaqda kamera daraxt/qahramon ichida (yashil yoki to'q blok kadr) | kamera pozitsiyasi ob'ekt ichida | kamera uzoqlashtirildi (8 shot) | sheetx.sh kontakt-varaq, bir rangli kadr bo'lsa tuzatish |
 | 2026-12-01 | horror ovozi 42-45 s | 85-90 so'zli matn | speed.py (<=1.08) + subPill gapini kesish | qc uzunlik |
 - Ish tarmog'i: claude/sweet-babbage-iyhdfe (BAZA ccr-58dd812a-u1p0cn).
+
+## STRATEG TAHLILI (2026-12-02, 17:00; Windsor kesh) — 02.12 navbati 12/12 chiqdi
+- 02-dekabr (yosh, 1-12 soat): TIRNOQ 1-qism 3.9k (o'rt. tomosha 22.6 s — rekord, skip 35%), ARIQ BO'YI 2.5k (14.3 s), QOROVUL 2-qism 2.4k (skip 46%), 3 QIZ jumboq 2.3k (19 ulashish), EMOJI MULTFILM (TAJRIBA) 2.1k — 26 ulashish = 1.2% (G'OLIB), 03:33 2.0k (skip 49%).
+- Yutqazganlar: BUVIM TOPISHMOG'I 99 (skip 59% — "topishmoq" so'zi va savol aniq emas), CLAUDE MEHMON 191 (skip 54%, 0 ulashish — Claude/xizmat formati X8), KUNDUZ/TUN 195 va ONA OSHI/RESTORAN 308 (A/B tanlov skip 48-49%: kechki slot + savol shaxsiy emas), ELEKTR POYEZD 343 (skip 55% — "hiyla" savol, matematik tuyuladi), 3 TABLETKA 455.
+- 01-dekabr (2 kun): 17 QO'Y jumboq 4.9k (17 ulashish), TELEFON/SHIRINLIK A/B 4.7k (219 izoh), QOROVUL 1 6.4k, TOMDAGI QADAMLAR (ETALON, qo'lda) 3.1k.
+- 29-noyabr: MALIKA 268k (4199 ulashish), 7-PALATA 114k, DADAM 56k, DARVOZA 17k.
+- Mediana (7 kun, 74 reel) ~2.4k. Ulashish 02.12: ~52 / ~16.5k ko'rish = 0.3%; o'rt. tomosha ~12.4 s (01.12: ~12.5 s). Nishon (>=1%, >=15 s) yetmadi.
+- Obunachi: 5846 (01.12: 5790, +56).
+- Qaror (0.Y YANGI QOIDALAR, egasi 01.12): 7 horror ETALON (2D tungi, Sardor ovozi, "[X] qilsangiz OBUNA / boshqa ish — LIKE"), 3 jumboq (MALIKA/3 QIZ formulasi: oila savoli + 4 karta + taymer + "do'stingni belgila"), 2 TAJRIBA (emoji maqol — EMOJI MULTFILM g'olibining varianti; "kim aybdor" mantiq jumbog'i). A/B tanlov, Claude, 2-qism, Telegram chaqirig'i to'xtatildi.
+- S5 tuzatishlar: (1) skip >45% jumboqlarda hook savoli aniq emas edi -> 1-kadrda katta 2 qatorli hook + 5 s taymer; "topishmoq"/"hiyla" o'rniga oila/buvi/mahalla. (2) horrorlarda 2-qism va "davomi Telegramda" (skip 46-49%) -> har video mustaqil, twist bilan tugaydi. (3) horror o'rt. tomosha: kadr har 2-3 s, twistda qizil chaqnash.
+- S7 soatlar: 05, 07, 09 slotlari eng kuchli -> SOAT (05), QO'YLAR (07), BESHIK (09); jumboq 06/10/14.
+## G'oliblar (qo'shimcha, 2026-12-02)
+| reel | format | hook | mavzu | chaqiriq | uzunlik | soat |
+|---|---|---|---|---|---|---|
+| EMOJI MULTFILM 2.1k (1.2% ulashish) | emoji topishmoq (quiz) | "Emojidan multfilmni top" | bolalik/multfilm | do'stingga yubor | 31 s | 14 |
+| TIRNOQ 3.9k (22.6 s tomosha) | horror qoida 1-qism | "Buvim aytardi: kechasi tirnoq olma!" | buvi/uy | A/B | 39 s | 05 |

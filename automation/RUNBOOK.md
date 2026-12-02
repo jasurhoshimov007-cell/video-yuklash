@@ -7,6 +7,15 @@
 - Muammo xabari (alert) 1 qator: `⚠️ <nima bo'ldi> — <oqibati>`. Muammo bo'lmasa alert yo'q.
 - RUNBOOK'ning boshqa joylarida "hisobotga yozing" deyilgan tahlil va tafsilotlar (nima o'zgardi, kechagi natija, xulosa, story, obuna %, tur o'zgarishi, YouTube va h.k.) botga EMAS, `history.md` ga yoziladi. Botga faqat yuqoridagi qatorlar.
 
+## 0.Y YANGI QOIDALAR (egasi 2026-12-01, QAT'IY — 0.0a/0.0b/1.x dagi zid joylardan USTUN; 03.12 videolaridan boshlab)
+- Video yasashdan OLDIN o'qiladi: `.claude/skills/reels-qoidalar/SKILL.md` (2.1 HORROR ETALON, 3-bo'lim tekshiruv), `.claude/skills/reels-qoidalar/namuna/`, `XATOLAR.md` (X1–X8, ishlatilgan mavzular, foydalanuvchi qarorlari).
+- HORROR = ETALON: 2D tungi uslub (`namuna/lib.js` + `automation/hkit.js` rekvizitlar + `automation/hrun.js` runtime), 1-kadrda katta 2 qatorli hook (oq savol / qizil "…MA!"), AI ovoz `uz-UZ-SardorNeural` (edge-tts, `make_voice.py`), oq subtitr. Oxiri: "SIZ NIMA QILARDINGIZ?" + "Agar [X] qilmoqchi bo'lsangiz — OBUNA ➕" / "Agar boshqa ish qilmoqchi bo'lsangiz — LIKE ❤️" (ekranda va diktorda). "A yoki B" YO'Q. Caption 2-qatori ham shu mazmunda.
+- Yasash: `hbuild.sh vNN prev` (kontakt-varaq) -> `hbuild.sh vNN full` (render + `hmix.sh`: `volvar.py` ovoz dinamikasi, SFX -13 dB, loudnorm -14). vNN/ da: `lines.txt`, `scenes.js` (HOOK, HL, CTAX, LINES_FIX, SC), `cues.txt`.
+- Har video mustaqil: "1-qism/2-qism", "davomi", "yakuni Telegramda" YO'Q (A/B ovozini sanash ham bekor). Reels va caption'da Telegram/reklama YO'Q, Claude/AI xizmat videolari YO'Q; `tg_after` = null.
+- Tarkib (kuniga 12): 7 horror + 3 jumboq + 2 TAJRIBA. "1 izoh = 1 ovoz" kuniga ko'pi bilan 1 ta. (0.0a S3 2-qism talabi, S4 "format ko'pi bilan 4" va "Claude kamida 1", 0.0b G3 Telegram voronkasi BEKOR.)
+- Jumboq: `tmpl2d_quiz.js` + Sardor ovozi (`qvoice.py`, kerak bo'lsa `pad.py` bilan 30 s), `fin.sh`.
+- Har video navbatga qo'yilishidan oldin SKILL.md 3-bo'lim tekshiruvi + qc.py; `history.md` da "YANGI QOIDA" deb belgilanadi.
+
 ## 0.0 YUKLASH JADVALI (egasi 2026-11-28, QAT'IY — boshqa bo'limlardan ustun)
 - Instagram'ga har kuni 05:00 dan 16:00 gacha (Toshkent) HAR SOATDA 1 TA Reels (kuniga 12 ta). Yuklashni rejali vazifaning soatlik qismi (`yukla.py`, HH:58 da) bajaradi.
 - Kunlik ish (~17:00) Reels'ni YUKLAMAYDI va `create_video_post` ni CHAQIRMAYDI: 12 ta video tayyorlanadi, ular ERTAGA chiqadi.
@@ -23,8 +32,8 @@
 ## 0.0a STRATEG TAHLILI (egasi 2026-11-29, QAT'IY — video yasashdan OLDIN, har kuni)
 - S1. Windsor get_data (`instagram`, last_7dT): timestamp, media_caption, media_views, media_reel_avg_watch_time, media_reel_skip_rate, media_shares, media_saved, media_comments_count, media_like_count + `followers_count`. Har reelni navbat fayllaridagi (`automation/queue/*.json`, caption 1-qatori) tur/format/slot/uzunlik bilan bog'lang. Bugungi yosh reellar "soatiga ko'rish" bilan solishtiriladi.
 - S2. Har video: ko'rish, ulashish % (shares/views), ushlab turish % (o'rt. tomosha/uzunlik), skip %. G'OLIB = ko'rish kunlik medianadan >= 2x yoki ulashish >= 1%. YUTQAZGAN = ko'rish < medianining yarmi yoki skip > 45%.
-- S3. G'oliblar formulasi (format, hook turi, mavzu, chaqiriq, uzunlik, soat) `history.md` "G'oliblar" jadvaliga. Ertangi 12 tadan kamida 6 tasi g'olib formulalarining YANGI variantlari (yangi mavzu va hook matni; nusxa/qayta joylash TAQIQ). Katta ko'rish olgan horror 1-qismining 2-qismi (izohdagi A/B ovozi bilan) ertasi kuni yaxshi slotda.
-- S4. Jami 12; bitta format ko'pi bilan 4 ta; Claude kamida 1 ta (Telegram voronkasi); 2 ta slot TAJRIBA (navbatdagi `name` da "TAJRIBA"). Yutqazgan format kamayadi yoki 3 kunga to'xtaydi.
+- S3. G'oliblar formulasi (format, hook turi, mavzu, chaqiriq, uzunlik, soat) `history.md` "G'oliblar" jadvaliga. Ertangi 12 tadan kamida 6 tasi g'olib formulalarining YANGI variantlari (yangi mavzu va hook matni; nusxa/qayta joylash TAQIQ). (2-qism talabi 0.Y bo'yicha BEKOR — har video mustaqil.)
+- S4. (0.Y bo'yicha: 7 horror + 3 jumboq + 2 TAJRIBA; format chegarasi va Claude talabi BEKOR.) Jami 12; 2 ta slot TAJRIBA (navbatdagi `name` da "TAJRIBA"). Yutqazgan format kamayadi yoki 3 kunga to'xtaydi.
 - S5. Yutqazgan sababi raqam bilan (skip > 45% -> hook zaif; o'rt. tomosha < 10 s -> ritm sekin; ulashish 0 -> ulashishga sabab yo'q; izoh ko'p/ko'rish kam -> mavzu tor) va ertangi videolarda tuzatilgani kontakt-varaq va qc bilan tekshiriladi.
 - S6. Texnik xatolar (A bo'limi alertlari, qc_log, langcheck, ovoz/subtitr) ildizi KODDA tuzatiladi va `history.md` "Xatolar kitobi" ga yoziladi (sana | xato | sabab | tuzatish | qanday tekshiriladi); iloji bo'lsa qc.py ga avtomatik tekshiruv. Har kuni ish boshida shu kitob o'qiladi.
 - S7. 3+ kunlik ma'lumotdan qaysi soatlar yaxshi ishlashini hisoblab, eng kuchli videolar o'sha soatlarga qo'yiladi.
@@ -34,7 +43,7 @@
 Asos — 26–27-noyabr: hech bir video 5 mingdan oshmadi, ulashish 0–16, o'rtacha tomosha 10–14 s. Portlaganlar keng mavzu va ko'p ulashish bilan: o'zga sayyoraliklar challenge 190k (10 277 ulashish), jumboq 36k (437), "o'zbek onasi gaplari" 26k, multfilm jangi 30k.
 - G1. Mavzu keng, hammaga tanish: oila, ona, maktab, bolalik, to'y, mahalla, hayotiy vaziyat, jumboq. Tor mavzular (telefon/brend nomlari, biznes, AI texnikasi) YO'Q.
 - G2. Isbotlangan formatlar (jumboq/test, "Har bir o'zbek ...", horror "qoida/ogohlantirish" seriyasi) 0.0a S3–S4 bo'yicha ko'paytiriladi; qolgan turlar natijaga qarab. (Eski qat'iy tarkib "horror 5, jang 2..." ESKIRDI — tarkibni har kuni strateg tahlili belgilaydi.)
-- G3. Reklama kam: Telegram chaqirig'i kuniga FAQAT 2 ta videoda — 1 horror ("davomi Telegramda") va 1 Claude (faqat oxirida; Claude videosi o'rtasidagi to'xtatish olib tashlanadi). Qolgan videolar va caption'larda faqat like/obuna/ulashish. Reels'da "pul ishlash", "xizmat", "buyurtma" so'zlari yo'q.
+- G3. (2026-12-01 dan BEKOR — 0.Y: Reels va caption'da Telegram chaqirig'i umuman yo'q.) ~~Reklama kam: Telegram chaqirig'i kuniga FAQAT 2 ta videoda — 1 horror ("davomi Telegramda") va 1 Claude (faqat oxirida; Claude videosi o'rtasidagi to'xtatish olib tashlanadi). Qolgan videolar va caption'larda faqat like/obuna/ulashish. Reels'da "pul ishlash", "xizmat", "buyurtma" so'zlari yo'q.
 - G4. Har videoda ulashishga aniq sabab: "buni onangga/sinfdoshingga/do'stingga yubor", "do'stingni belgila — u topa oladimi?".
 - G5. Birinchi 1 soniya: katta yozuvli savol yoki raqam + harakat; kadr har 2–3 s da almashadi; uzunlik ko'proq 30–33 s.
 - G6. Bir xil shablon yoki hook 2 kun ketma-ket takrorlanmasin.
