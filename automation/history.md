@@ -416,3 +416,33 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 |---|---|---|---|---|---|---|
 | EMOJI MULTFILM 2.1k (1.2% ulashish) | emoji topishmoq (quiz) | "Emojidan multfilmni top" | bolalik/multfilm | do'stingga yubor | 31 s | 14 |
 | TIRNOQ 3.9k (22.6 s tomosha) | horror qoida 1-qism | "Buvim aytardi: kechasi tirnoq olma!" | buvi/uy | A/B | 39 s | 05 |
+## Instagram (2026-12-02 tayyorlandi -> 2026-12-03 05:00-16:00, automation/queue/2026-12-03.json) — YANGI QOIDA (0.Y, egasi 01.12)
+| slot | id | nom | tur | format | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | SOAT 02:17 (bobom: to'xtagan soatni orqaga burama; vaqt halqasi, "Nega yana qaytding?") | horror | ETALON | 33.8 s |
+| 06 | v02 | AHMADNING DADASI (Qish, Bahor, Yoz -> Ahmad) | jumboq | MALIKA formulasi | 32.5 s |
+| 07 | v03 | TUMANDAGI QO'YLAR (cho'pon bobo: sanama; 41-qo'y, it endi menga vovullaydi) | horror | ETALON | 32.1 s |
+| 08 | v04 | EMOJI MAQOL (Bir bolaga yetti qo'shni ota-ona) | TAJRIBA | emoji maqol | 32.5 s |
+| 09 | v05 | BO'SH BESHIK (buvim: tebratma; ko'rpachada chuqurcha) | horror | ETALON | 32.0 s |
+| 10 | v06 | 5 SHAM (2 tasi o'chdi -> 2 qoladi) | jumboq | MALIKA formulasi | 32.5 s |
+| 11 | v07 | YOMG'IRDAGI MUSHUK (qo'shni buvi: kiritma; kursida katta odam izi) | horror | ETALON | 31.3 s |
+| 12 | v08 | KIM SINDIRDI (Ali/Vali/Sora, 1 tasi rost -> Sora) | TAJRIBA | mantiq jumbog'i | 33.9 s |
+| 13 | v09 | KECHASI SUPURMA (onam; axlat yana uy ichida) | horror | ETALON | 32.7 s |
+| 14 | v10 | BUVIMNING 3 OLMASI (2 tasini olding -> 2) | jumboq | MALIKA formulasi | 32.5 s |
+| 15 | v11 | TUT TAGIDA UXLAMA (dadam; ko'rpa daraxt uchida, ichida nafas) | horror | ETALON | 31.5 s |
+| 16 | v12 | QORA KITOB (kutubxonachi; kitobda mening kunim, sumkada qaytib chiqdi) | horror | ETALON | 33.7 s |
+- Hammasi SKILL.md 3-bo'lim + qc.py (12/12 PASS) + langcheck (12/12 OK) dan o'tdi; Telegram/2-qism/A-B yo'q, tg_after=null. Ovoz: edge-tts uz-UZ-SardorNeural (horror -4%/-6Hz, jumboq -3..+6%).
+- Yangi kod: automation/hkit.js (rekvizitlar: person, beshik, qo'y, it, tut, so'ri, soat, kitob/javon, mushuk, kursi, supurgi), hrun.js (ETALON runtime: sahna vaqti ovozdan, hook pulsi, oq subtitr, OBUNA/LIKE oxiri), hbuild.sh, hmix.sh + volvar.py (ovoz dinamikasi), mkcues.py, qvoice.py (jumboq ovozi Sardor).
+- Botga 12 video alohida yuborilmadi (0.00: bot xabarlari qisqa) — SKILL.md "botga yuborildi" bandi o'rniga kontakt-varaq + qc.
+## Telegram kanal (2026-12-02, chorshanba)
+- Promo: TIRNOQ (bugungi eng yaxshi, 3.9k) sendVideo + buyurtma tugmasi. Chorshanba so'rovnomasi: "Qaysi AI yordamchidan eng ko'p foydalanasiz?" (ChatGPT/Gemini/Claude/Hali ishlatmaganman).
+- Story: "Telegram kanalimizda: so'rovnoma" (create_story OK).
+- AI yangilik videolari (2 ta) QILINMADI: WebSearch 02.12 uchun tasdiqlangan yangilik bermadi (qoida 34: 2+ manba).
+- Izohlarga javob (A bo'limi): bugun ~41 ta (Windsor kesh, ~12:00 UTC gacha).
+## Xatolar kitobi (davomi)
+| 2026-12-02 | ETALON horror qc FAIL: musiqa ovozga yaqin (12-15 dB), LRA 1.9-2.7 | sfx.py music_db -4, TTS ovozi bir tekis | hmix.sh: music_db -13 + volvar.py (gap bo'yicha +3/-7 dB) | qc.py (7/7 PASS) |
+| 2026-12-02 | hookcheck: 0.4-0.8 s da kadr o'zgarmaydi (v07, v12) | hook sahnasi statik | hrun.js: hook paytida qizil puls + matn pulsi | hookcheck.py |
+| 2026-12-02 | jumboq ovozi 24-27 s | edge-tts tez | QR=-3% + pad.py (savoldan keyin) | qc uzunlik 30-40 s |
+| 2026-12-02 | langcheck v08 boshi mos 0.53 | qisqa undov "Deraza sindi!" noaniq o'qilgan | 1-gap aniqroq qayta yozildi | langcheck OK |
+| 2026-12-02 | `pgrep -f "hbuild.sh"` kutish sikli o'zini topib abadiy kutdi | pgrep -f o'z buyruq qatorini ham ko'radi | naqsh `^/bin/bash \./hbuild` | — |
+- Ish tarmog'i: claude/sweet-babbage-melv1j (BAZA claude/sweet-babbage-iyhdfe). Media SHA 76e94204.

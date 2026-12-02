@@ -36,9 +36,10 @@ Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–
 - **2026-12-01:** kuniga 12 ta video. Kunlik tahlil soni sifatga ta'sir qilayotganini kuzatadi.
 
 ## 🚫 Ishlatilgan mavzular (qaytarma)
-7-palata, chiroq o'chirgan mashina, oshxonadan onam chaqirdi, ortiqcha piyola, 3-B sinf, 13-stol, 3-shkaf, shkaf 1 sm, tandir, tungi bozor, doska 23:00, darvoza soat 3, eshikni ochma (onam), oilaviy surat 5-kishi, ko'zgu ismni 3 marta, ko'zgudagi bola, yerto'la chirog'i, to'yxona bo'sh stul, to'yxonadan hech kim chiqmadi, lift 10/13-qavat, marshrutka 13-pul, 77-marshrutka, nonvoy, qo'g'irchoq, hushtak, maktab qo'ng'irog'i, taksi ko'zgu, qor odam, navigator mozor, poyezd 00:47, quti/kuryer, polizdagi qo'riqchi, zombi qishloq, mahalla chiroqlari, uchta eshik jumbog'i, tomdagi qadamlar / shiftdagi oyoq izlari (namuna, 01.12).
+7-palata, chiroq o'chirgan mashina, oshxonadan onam chaqirdi, ortiqcha piyola, 3-B sinf, 13-stol, 3-shkaf, shkaf 1 sm, tandir, tungi bozor, doska 23:00, darvoza soat 3, eshikni ochma (onam), oilaviy surat 5-kishi, ko'zgu ismni 3 marta, ko'zgudagi bola, yerto'la chirog'i, to'yxona bo'sh stul, to'yxonadan hech kim chiqmadi, lift 10/13-qavat, marshrutka 13-pul, 77-marshrutka, nonvoy, qo'g'irchoq, hushtak, maktab qo'ng'irog'i, taksi ko'zgu, qor odam, navigator mozor, poyezd 00:47, quti/kuryer, polizdagi qo'riqchi, zombi qishloq, mahalla chiroqlari, uchta eshik jumbog'i, tomdagi qadamlar / shiftdagi oyoq izlari (namuna, 01.12), to'xtagan soat 02:17, tumandagi qo'ylar, bo'sh beshik, yomg'irdagi mushuk, kechasi supurma, tut tagida uxlama, qora kitob (03.12).
 
 ## Jurnal
 | Sana | Reel | Eng yaxshi | Eng yomon | Yangi xulosa |
 |---|---|---|---|---|
+| 2026-12-02 | 74 (7 kun) | TIRNOQ 3.9k (22.6 s), EMOJI MULTFILM 1.2% ulashish | BUVIM TOPISHMOG'I 99 (59% skip), Claude 191 | A/B, Claude, 2-qism to'xtatildi |
 | 2026-12-01 | 190 | Jumboq 253k, Hamshira 112k | Reklama 623 (92% skip) | X1–X8, Y1–Y4 |
