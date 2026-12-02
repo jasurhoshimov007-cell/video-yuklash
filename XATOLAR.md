@@ -21,6 +21,12 @@ Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–
 - **X6. Bo'sh caption.** ~60 ta captionsiz yoki "Obuna bo'ling!", "Har kecha....." — hook yo'q.
 - **X7. Interaktiv "qurilish" seriyalari.** Obunachilar shahri, O'zga sayyoraliklar, Ajdarho tuxumi — tomosha 6–8s, 1–4k.
 - **X8. AI/Claude mini-drama + Telegram.** Kelin, final, buvim smartfon — 2–3k, ulashish 0–4.
+- **X9. 2D tekis horror (ETALON).** "Tomdagi qadamlar" — 3,2k, o'rtacha tomosha 12,1 s. 3D blokli horror: 7-PALATA 114k (19,3 s), DADAM 56k (18,6 s), TIRNOQ 22,6 s. **Horror faqat 3D** (`automation/h3d.js`, `mk3d.sh`).
+- **X10. Oxirida 7–8 s qora ekran (OBUNA/LIKE kartasi).** Videoning ~25% i bo'sh — odam shu yerda ketadi, tomosha vaqti tushadi. Oxiri ≤4,5 s, tugmalar SAHNA USTIDA (`ctaEnd`).
+- **X11. Mayda subtitr** (oq, 58px). Hitlarda katta ko'k karaoke (76px, markazdan pastda).
+- **X12. 1–3 s kadr qimirlamaydi.** Hook kadrida kamera harakati + qahramon + katta 2 qatorli sarlavha bo'lsin.
+- **X13. Hit jumboqning nusxasi.** "AHMADNING DADASI" = MALIKA savoli, faqat ism almashgan; "Faqat diqqatli/aqlli odamlar 5 soniyada topadi" hook'i qayta-qayta — 396, 522, 163 ko'rish. Har jumboq: YANGI savol + YANGI hook matni.
+- **X14. Profil kontentga mos emas.** Ism "AI Creator", bio AI haqida, kontent esa horror/jumboq → 29.11: 288k ko'rish → atigi 509 obunachi (0,18%). Profil: "Qo'rqinchli hikoyalar | Jumboqlar" (egasi Instagram ilovasida o'zgartiradi).
 
 ## ✅ YUTUQLAR — takrorla (yangi mavzu bilan)
 - **Y1. Horror "taqiq" hook:** "[Buvim/Dadam/Onam/Hamshira/Qorovul] aytdi: [joy]da [X] qilma!" → 112k, 55k, 51k, 17k. Skip 27–34%.
@@ -34,6 +40,7 @@ Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–
 - **2026-12-01:** ovoz — AI diktor (o'zbekcha).
 - **2026-12-01:** format — aralash: 7 horror + 3 jumboq + 2 yangi sinov.
 - **2026-12-01:** kuniga 12 ta video. Kunlik tahlil soni sifatga ta'sir qilayotganini kuzatadi.
+- **2026-12-02:** ✅ horror 2D ETALON o'rniga **3D blokli** (hitlar uslubi) — statistikaga ko'ra (X9). OBUNA/LIKE oxiri qoladi, lekin ≤4,5 s va sahna ustida (X10). 03.12 dagi 7 horror shu uslubda qayta yasaldi.
 
 ## 🚫 Ishlatilgan mavzular (qaytarma)
 7-palata, chiroq o'chirgan mashina, oshxonadan onam chaqirdi, ortiqcha piyola, 3-B sinf, 13-stol, 3-shkaf, shkaf 1 sm, tandir, tungi bozor, doska 23:00, darvoza soat 3, eshikni ochma (onam), oilaviy surat 5-kishi, ko'zgu ismni 3 marta, ko'zgudagi bola, yerto'la chirog'i, to'yxona bo'sh stul, to'yxonadan hech kim chiqmadi, lift 10/13-qavat, marshrutka 13-pul, 77-marshrutka, nonvoy, qo'g'irchoq, hushtak, maktab qo'ng'irog'i, taksi ko'zgu, qor odam, navigator mozor, poyezd 00:47, quti/kuryer, polizdagi qo'riqchi, zombi qishloq, mahalla chiroqlari, uchta eshik jumbog'i, tomdagi qadamlar / shiftdagi oyoq izlari (namuna, 01.12), to'xtagan soat 02:17, tumandagi qo'ylar, bo'sh beshik, yomg'irdagi mushuk, kechasi supurma, tut tagida uxlama, qora kitob (03.12).
@@ -41,5 +48,6 @@ Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–
 ## Jurnal
 | Sana | Reel | Eng yaxshi | Eng yomon | Yangi xulosa |
 |---|---|---|---|---|
+| 2026-12-02 (kech) | 50 (5 kun) | Jumboq 273k, 7-PALATA 115k (3D) | Ertangi 2D horror: 12 s tomosha, 8 s qora oxir | X9–X14; 03.12: 7 horror 3D, v02 yangi jumboq |
 | 2026-12-02 | 74 (7 kun) | TIRNOQ 3.9k (22.6 s), EMOJI MULTFILM 1.2% ulashish | BUVIM TOPISHMOG'I 99 (59% skip), Claude 191 | A/B, Claude, 2-qism to'xtatildi |
 | 2026-12-01 | 190 | Jumboq 253k, Hamshira 112k | Reklama 623 (92% skip) | X1–X8, Y1–Y4 |

@@ -22,33 +22,22 @@ description: Har qanday Instagram/Shorts video (horror, jumboq, 2D/3D, stick fig
 - **Ovoz:** AI o'zbekcha diktor. Talaffuz aniq, temp tabiiy, musiqa ovozdan past. Ism/joy nomlari to'g'ri o'qilganini tekshir.
 - "1 izoh = 1 ovoz" — kuniga maks 1 ta, faqat keng nostalgiya mavzusi.
 
-## 2.1 Horror ETALON — tasdiqlangan (2026-12-01), har horror shunday bo'ladi
-Namuna: "Tomdagi qadamlar", 35 s. Kadrlar: `namuna/namuna_kadrlar.jpg`. Fayllar: `namuna/`.
-- **Uslub:** 2D flat tungi horror (qishloq-horror-2d dvigateli: `lib.js`, `sfx.py`), 1080x1920, 30 fps.
-- **0–4s:** shift/joy + qo'rqqan katta yuz + tepada 2 qatorli hook: oq "SAVOL?" / qizil "…QILMA!" (94px, Inter 900). Qora fade YO'Q — 1-kadr darhol.
-- **Hikoya:** 1-shaxs, 9 ta qisqa gap, har 2–4s yangi kadr, oxirida twist (sariq subtitr).
-- **Subtitr:** pastda y≈1440, oq Inter 800 58px, qora kontur.
-- **Oxiri (26s+):** qora fon + qizil nur. "SIZ NIMA QILARDINGIZ?" (sariq), so'ng:
-  - "Agar [X] qilmoqchi bo'lsangiz" → qizil tugma **➕ OBUNA BOʻLING**
-  - "Agar boshqa ish qilmoqchi bo'lsangiz" → oq tugma **❤ LIKE BOSING**
-  Har tugma diktor o'qiganda chiqadi va pulslanadi.
-- **Ovoz:** edge-tts `uz-UZ-SardorNeural`, rate -4%, pitch -6Hz. TTS matnida "layk" deb yoz.
-- **Yuborish:** Telegram bot (`TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`) + SendUserFile.
+## 2.1 Horror = 3D blokli (2026-12-02 dan; 2D ETALON BEKOR — XATOLAR X9–X12)
+Hitlar: 7-PALATA 114k, DADAM 56k, TIRNOQ (22,6 s tomosha) — hammasi 3D blokli. 2D ETALON: 12 s tomosha.
+- **Dvigatel:** `automation/lib.js` + `hcommon.js` + `h3d.js` (rekvizitlar: soat, beshik, qo'y, it, tut+so'ri, supurgi, kursi, qora mushuk, kutubxona, kitob; `ctaEnd`, `hookPulse`, `wm`). Namunalar: `automation/examples/2026-12-03/h01..h07_src.js`.
+- **0–1 s:** qahramon(lar) + joy, kamera harakatda, tepada 2 qatorli `hookTitle` (oq "X AYTDI:" / qizil "…MA!"). Qora fade yo'q.
+- **Subtitr:** katta ko'k karaoke (`boot({horror:1,global:wm,subY:.72})`). Har 2–3 s yangi kadr, `bigTxt` sarlavhalar, 4-gapda "Oxirigacha ko'ring!" (`subPill`).
+- **Oxiri (≤4,5 s):** `ctaEnd(T,u,0|1,'[X] qilmoqchi bo'lsangiz','[X]masangiz')` — OBUNA (qizil) / LIKE (oq) tugmalari OXIRGI SAHNA USTIDA, qora ekran YO'Q. Diktor: "[X]moqchi bo'lsangiz, obuna bo'ling! [X]masangiz, layk bosing!"
+- **Ovoz:** `tts.py` (Gemini, Algenib — hitlardagi ovoz); qisqa bo'lsa `vNN/tempo.txt` (0.93–0.97). Dinamika: `vdyn.py` (qc LRA ≥3).
+- **Uzunlik:** 30–33 s (11 gap, ~60 so'z).
 
 ### Yasash tartibi
 ```bash
-pip install -q edge-tts scipy          # host speech.platform.bing.com ruxsat etilgan bo'lishi kerak
-N=/home/user/video-yuklash/.claude/skills/reels-qoidalar/namuna; W=<scratchpad>/video1; mkdir -p $W && cd $W
-cp $N/story.js $N/cues.json $N/lines.txt .            # keyin yangi hikoyaga moslab tahrirla
-python3 $N/make_voice.py lines.txt                     # voice.wav + timing.json (SEG, DURATION)
-# story.js: SEG, DURATION, sahnalar, hook matni, sub() qatorlari, CTA [X] matni; cues.json: duration + effektlar
-node $N/render.js . prev --preview 0 2 8 14 20 24 30   # rasmlarni ko'r, tuzat
-python3 $N/sfx.py cues.json mix.wav --voice voice.wav
-node $N/render.js . silent.mp4
-ffmpeg -v error -y -i silent.mp4 -i mix.wav -c:v libx264 -preset medium -b:v 7M -maxrate 8M -bufsize 16M \
-  -pix_fmt yuv420p -c:a aac -b:a 192k -shortest -movflags +faststart final.mp4      # ≤50 MB (Telegram)
-curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendVideo" --form-string "chat_id=${TELEGRAM_CHAT_ID}" \
-  --form-string "caption=<caption>" --form-string supports_streaming=true -F "video=@final.mp4"
+cd automation   # scripts.json: vNN {type:horror, music, lines[11]}
+python3 tts.py vNN && python3 prep.py vNN          # voice.wav + timing.json
+# vNN_src.js yoz (namuna: examples/2026-12-03/h01_src.js)
+cat hcommon.js h3d.js vNN_src.js > vNN.js && node render.js vNN sheet   # kontakt-varaqni KO'R: qahramon ko'rinadimi, kamera devor/ob'ekt ichida emasmi
+python3 vdyn.py vNN && ./mk3d.sh vNN && bash loud.sh vNN && python3 qc.py vNN   # PASS bo'lishi shart
 ```
 
 ## 3. Chiqarishdan oldin tekshiruv
@@ -59,8 +48,9 @@ curl -s "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendVideo" --form-str
 - [ ] Mavzu takror emas
 - [ ] Horror oxirida "[X] qilsangiz — OBUNA / boshqa ish — LIKE" bor, "A yoki B" yo'q
 - [ ] AI ovoz aniq, talaffuz xatosiz ("layk" yozilgan)
-- [ ] Horror ETALON ko'rinishiga mos (2.1)
-- [ ] Fayl ≤50 MB, Telegram botga yuborildi
+- [ ] Horror 3D blokli (2.1), oxirgi CTA ≤4,5 s sahna ustida, qora ekran yo'q
+- [ ] Jumboq savoli va hook matni oldingi videolarda bo'lmagan (X13)
+- [ ] Fayl ≤50 MB, qc.py PASS
 - [ ] Caption to'liq
 Birortasi ❌ bo'lsa — tuzat, keyin chiqar.
 

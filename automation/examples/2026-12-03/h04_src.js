@@ -1,0 +1,21 @@
+// YOMG'IRDAGI MUSHUK — qo'shni buvi: kiritma; kursida katta odam izi
+const NB=(T,o={})=>E('night',Object.assign({fog:'#101830',fogD:.018,amb:'#5a6494',sun:'#7a88b8',lamp:'#ffd890',lampPos:[2,8.5,0]},o));
+const WM=(T)=>E('warm',{fog:'#e8dcc8',fogD:.012,amb:'#b8b0a0',sun:'#fff4dc',lamp:'#fff0c0',lampPos:[0,9,0]});
+const RED=(T)=>E('red',{fog:'#14060a',fogD:.02,amb:'#6a2a32',sun:'#8a3a40',lampPos:[2,7,2],lamp:noise1(T*8)>-.3?'#c02828':'#401010'});
+const DX=12.7,DZ=4,CHX=-6,CHZ=-6;
+function lr(T,o={}){livingRoom({night:o.night,door:o.door||0,table:false},T);chair(CHX,CHZ,.5,{prints:o.prints});if(o.door){B(12.42,0,DZ,.12,6.5,3,'#05070c');if(o.rain)for(let i=0;i<26;i++){const z=DZ-1.3+hash(i)*2.6,y=6-((T*14+hash(i+9)*6)%6);B(12.3,y,z,.04,.7,.04,'#9fb8ff',.8)}}}
+function outside(T,o={}){B(20,-.5,4,16,.5,20,'#3a3a40');rainDrops(T,18,4);B(26,0,4,.5,8,20,'#2a3040')}
+const S=[
+ [{noSplit:1,cam:[[[2.5,4.8,9.5],[11,2.6,3.6],48],[[4,4.4,8],[11.5,2.4,3.8],42]],env:NB,draw:(T,u)=>{lr(T,{night:1,door:.001,rain:1});blackCat(DX-.9,DZ,-PI/2,T);C(BUVI,{x:8.6,z:.8,yaw:-.9,scale:.9,face:'angry',aR:-1.7},T)},ov:(T,u)=>{hookTitle(['QO‘SHNI BUVI AYTDI:','MUSHUKNI KIRITMA!'],u*.5+.35);hookPulse(T)},sfx:[[0,'hit'],[.1,'whoosh']]}],
+ [{noSplit:1,cam:[[[-3,6,9],[-8,3,-5],48],[[-2,5.5,7],[-9,3,-5],44]],env:NB,draw:(T,u)=>{lr(T,{night:1});C(KID,{x:-6,z:-1,yaw:.6,scale:.65,face:'calm',sit:1},T)},ov:(T,u)=>{bigTxt('YOMG‘IRLI KECHA. YOLG‘IZMAN',230,'#ffffff',u,62)},sfx:[[0,'whoosh'],[.2,'thud']]}],
+ [{noSplit:1,cam:[[[4,5,6],[DX,3,DZ],44],[[7,4.6,5],[DX,2.5,DZ],38]],env:NB,shake:.03,draw:(T,u)=>lr(T,{night:1}),ov:(T,u)=>bigTxt('TIRR... TIRR...',230,'#ff2a2a',u,96),sfx:[[0,'knock'],[.35,'click'],[.6,'click'],[.85,'click']]}],
+ [{noSplit:1,cam:[[[0,5.6,8],[DX,3,DZ],48],[[2,5.2,7],[DX,3,DZ],44]],env:NB,draw:(T,u)=>{lr(T,{night:1});C(KID,{x:6,z:4,yaw:PI/2,scale:.65,face:'scared'},T)},ov:(T,u)=>subPill(T,u),sfx:[[0,'whoosh'],[.4,'heart']]}],
+ [{cam:[[[3.6,3.4,11],[10,1.4,4.4],42],[[4.4,3.1,10],[10,1.2,4.4],38]],env:NB,draw:(T,u)=>{lr(T,{night:1,door:.001,rain:1});blackCat(lerp(DX-1.2,DX-4,ramp(u,.5,1)),DZ,-PI/2,T);C(KID,{x:7,z:7.2,yaw:PI/2+.4,scale:.65,face:u<.5?'shock':'calm'},T)},ov:(T,u)=>bigTxt(u<.5?'HO‘L, QOP-QORA MUSHUK':'RAHMIM KELDI — KIRITDIM',230,'#ffffff',(u*2)%1,60),sfx:[[0,'door'],[.5,'step']]}],
+ [{noSplit:1,cam:[[[-1,4.6,1],[CHX,2.4,CHZ],46],[[-1.8,4.2,-.5],[CHX,2.6,CHZ],40]],env:NB,draw:(T,u)=>{lr(T,{night:1});blackCat(CHX,CHZ,.5,T,{y:2.25,s:.9})},ov:(T,u)=>bigTxt('BUTUN TUN ONAMNING KURSISIDA',230,'#ffe14d',u,56),sfx:[[0,'drone'],[.5,'heart']]}],
+ [{noSplit:1,cam:[[[-1,5,2],[CHX,2.4,CHZ],46],[[-2,4.6,1],[CHX,2.4,CHZ],42]],env:WM,draw:(T,u)=>{lr(T,{});C(KID,{x:-2.5,z:-2.5,yaw:-PI/2-.6,scale:.65,face:'scared'},T)},ov:(T,u)=>bigTxt('ERTALAB MUSHUK G‘OYIB!',230,'#ffffff',u,66),sfx:[[0,'whoosh']]}],
+ [{noSplit:1,cam:[[[CHX+2.2,5,CHZ+3.4],[CHX,2.2,CHZ],44],[[CHX+1.7,4.6,CHZ+2.8],[CHX,2.2,CHZ],40]],env:WM,draw:(T,u)=>lr(T,{prints:1}),ov:(T,u)=>bigTxt('KURSIDA HO‘L IZ...',230,'#ffffff',u,72),sfx:[[0,'thud'],[.4,'heart']]}],
+ [{noSplit:1,cam:[[[CHX+5,5,CHZ+6.5],[CHX+1.2,3.4,CHZ-1.2],48],[[CHX+4.2,4.6,CHZ+5.6],[CHX+1.2,3.6,CHZ-1.2],42]],env:RED,shake:.06,draw:(T,u)=>{lr(T,{night:1,prints:1});C({...GHOST,skin:'#d8d0c6',eyeGlow:'#ffe23a'},{x:CHX+2.3,z:CHZ-1.4,yaw:.8,scale:1.05,face:'glow'},T)},ov:(T,u)=>bigTxt('KATTA ODAMNING IZI!',230,'#ff2a2a',u,76),flash:(u)=>u<.06?.6:0,sfx:[[0,'stinger'],[.15,'hit'],[.5,'drone']]}],
+ [{noSplit:1,cam:[[[CHX+5.6,4.6,CHZ+6.6],[CHX+1.2,4,CHZ-1.2],46],[[CHX+5.2,4.6,CHZ+6.2],[CHX+1.2,4,CHZ-1.2],42]],env:RED,draw:(T,u)=>{lr(T,{night:1,prints:1});C({...GHOST,skin:'#d8d0c6',eyeGlow:'#ffe23a'},{x:CHX+2.3,z:CHZ-1.4,yaw:.8,scale:1.05,face:'glow'},T)},ov:(T,u)=>ctaEnd(T,u,0,'Mushukni kiritmoqchi bo‘lsangiz','Kiritmasangiz'),sfx:[[0,'whoosh'],[.25,'pop']]}],
+ [{noSplit:1,cam:[[[CHX+5.2,4.6,CHZ+6.2],[CHX+1.2,4,CHZ-1.2],42],[[CHX+5,4.6,CHZ+6],[CHX+1.2,4,CHZ-1.2],40]],env:RED,draw:(T,u)=>{lr(T,{night:1,prints:1});C({...GHOST,skin:'#d8d0c6',eyeGlow:'#ffe23a'},{x:CHX+2.3,z:CHZ-1.4,yaw:.8,scale:1.05,face:'glow'},T)},ov:(T,u)=>ctaEnd(T,u,1,'Mushukni kiritmoqchi bo‘lsangiz','Kiritmasangiz'),sfx:[[0,'pop'],[.5,'click']]}],
+];
+boot({horror:1,global:wm,subY:.72});build(TIMINGDATA,S,{tail:1.5});

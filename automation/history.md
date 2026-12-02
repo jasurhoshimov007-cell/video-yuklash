@@ -446,3 +446,9 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 | 2026-12-02 | langcheck v08 boshi mos 0.53 | qisqa undov "Deraza sindi!" noaniq o'qilgan | 1-gap aniqroq qayta yozildi | langcheck OK |
 | 2026-12-02 | `pgrep -f "hbuild.sh"` kutish sikli o'zini topib abadiy kutdi | pgrep -f o'z buyruq qatorini ham ko'radi | naqsh `^/bin/bash \./hbuild` | — |
 - Ish tarmog'i: claude/sweet-babbage-melv1j (BAZA claude/sweet-babbage-iyhdfe). Media SHA 76e94204.
+
+## TUZATISH (2026-12-02 kech, egasi so'rovi: "xatolarni top, ertaga xatoli video chiqmasin")
+- Topilgan xatolar (XATOLAR.md X9–X14): 2D ETALON horror 12 s tomosha (3D hitlar 16–22 s); oxirida 7–8 s qora CTA ekrani; mayda subtitr; 1–3 s statik kadr; v02 "AHMADNING DADASI" = MALIKA nusxasi; profil "AI Creator" kontentga mos emas (0,18% obunaga aylanish).
+- Egasi qarori: horror 3D blokli uslubga qaytdi. 03.12 navbatidagi 7 horror (v01 v03 v05 v07 v09 v11 v12) shu hikoyalar bilan 3D da qayta yasaldi (Gemini Algenib ovozi, katta ko'k subtitr, oxiri ≤4,5 s sahna ustida). v02 yangi jumboq: "OPAMNING YOSHI" (20 emas, 37). Hammasi qc.py PASS, langcheck OK.
+- Media: `media/d03x_*.mp4` (SHA 7ca51d7). Yangi kod: `automation/h3d.js`, `mk3d.sh`, `vdyn.py`, namunalar `examples/2026-12-03/`.
+- Ish tarmog'i: ccr-eb3d2205-fll56t (BAZA claude/sweet-babbage-melv1j).

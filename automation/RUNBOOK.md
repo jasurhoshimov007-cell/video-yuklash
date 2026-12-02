@@ -9,8 +9,9 @@
 
 ## 0.Y YANGI QOIDALAR (egasi 2026-12-01, QAT'IY — 0.0a/0.0b/1.x dagi zid joylardan USTUN; 03.12 videolaridan boshlab)
 - Video yasashdan OLDIN o'qiladi: `.claude/skills/reels-qoidalar/SKILL.md` (2.1 HORROR ETALON, 3-bo'lim tekshiruv), `.claude/skills/reels-qoidalar/namuna/`, `XATOLAR.md` (X1–X8, ishlatilgan mavzular, foydalanuvchi qarorlari).
-- HORROR = ETALON: 2D tungi uslub (`namuna/lib.js` + `automation/hkit.js` rekvizitlar + `automation/hrun.js` runtime), 1-kadrda katta 2 qatorli hook (oq savol / qizil "…MA!"), AI ovoz `uz-UZ-SardorNeural` (edge-tts, `make_voice.py`), oq subtitr. Oxiri: "SIZ NIMA QILARDINGIZ?" + "Agar [X] qilmoqchi bo'lsangiz — OBUNA ➕" / "Agar boshqa ish qilmoqchi bo'lsangiz — LIKE ❤️" (ekranda va diktorda). "A yoki B" YO'Q. Caption 2-qatori ham shu mazmunda.
-- Yasash: `hbuild.sh vNN prev` (kontakt-varaq) -> `hbuild.sh vNN full` (render + `hmix.sh`: `volvar.py` ovoz dinamikasi, SFX -13 dB, loudnorm -14). vNN/ da: `lines.txt`, `scenes.js` (HOOK, HL, CTAX, LINES_FIX, SC), `cues.txt`.
+- HORROR = 3D BLOKLI (egasi 2026-12-02; 2D ETALON BEKOR — XATOLAR.md X9–X12): `lib.js`+`hcommon.js`+`h3d.js`, namunalar `examples/2026-12-03/h0N_src.js`. 1-kadrda qahramon + 2 qatorli hook, katta ko'k subtitr, har 2–3 s yangi kadr. Oxiri: "SIZ NIMA QILARDINGIZ?" + OBUNA/LIKE tugmalari (`ctaEnd`) OXIRGI SAHNA USTIDA, jami ≤4,5 s — qora ekran YO'Q. "A yoki B" YO'Q. Caption 2-qatori: "[X] qilsangiz — obuna ➕, boshqa ish qilsangiz — like ❤️".
+- Yasash: SKILL.md 2.1 "Yasash tartibi" (`tts.py` -> `prep.py` -> `vNN_src.js` -> `render.js sheet` (KO'R) -> `vdyn.py` -> `mk3d.sh` -> `loud.sh` -> `qc.py` PASS).
+- Jumboq: har biri YANGI savol va YANGI hook (X13: hit nusxasi va "Faqat aqlli/diqqatli odamlar 5 soniyada topadi" takrori YO'Q).
 - Har video mustaqil: "1-qism/2-qism", "davomi", "yakuni Telegramda" YO'Q (A/B ovozini sanash ham bekor). Reels va caption'da Telegram/reklama YO'Q, Claude/AI xizmat videolari YO'Q; `tg_after` = null.
 - Tarkib (kuniga 12): 7 horror + 3 jumboq + 2 TAJRIBA. "1 izoh = 1 ovoz" kuniga ko'pi bilan 1 ta. (0.0a S3 2-qism talabi, S4 "format ko'pi bilan 4" va "Claude kamida 1", 0.0b G3 Telegram voronkasi BEKOR.)
 - Jumboq: `tmpl2d_quiz.js` + Sardor ovozi (`qvoice.py`, kerak bo'lsa `pad.py` bilan 30 s), `fin.sh`.
