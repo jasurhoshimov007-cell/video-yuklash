@@ -452,3 +452,44 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 - Egasi qarori: horror 3D blokli uslubga qaytdi. 03.12 navbatidagi 7 horror (v01 v03 v05 v07 v09 v11 v12) shu hikoyalar bilan 3D da qayta yasaldi (Gemini Algenib ovozi, katta ko'k subtitr, oxiri ≤4,5 s sahna ustida). v02 yangi jumboq: "OPAMNING YOSHI" (20 emas, 37). Hammasi qc.py PASS, langcheck OK.
 - Media: `media/d03x_*.mp4` (SHA 7ca51d7). Yangi kod: `automation/h3d.js`, `mk3d.sh`, `vdyn.py`, namunalar `examples/2026-12-03/`.
 - Ish tarmog'i: ccr-eb3d2205-fll56t (BAZA claude/sweet-babbage-melv1j).
+
+## STRATEG TAHLILI (2026-12-03, 17:00; Windsor kesh) — 03.12 navbati 12/12 chiqdi (YANGI QOIDA, 3D horror)
+- 03-dekabr (yosh, 1-12 soat): TUT TAGIDA 3.6k (o'rt. tomosha 16.0 s, skip 28%), BO'SH BESHIK 3.0k (14.7 s), SOAT 02:17 2.9k (14.8 s), SUPURMA 2.75k (14.6 s), MUSHUK 2.7k (14.7 s), EMOJI MAQOL 2.1k, 5 SHAM 1.9k, 3 OLMA 1.9k, QO'YLAR 1.4k (skip 43%), QORA KITOB 1.3k (1 soatlik). Yutqazganlar: KIM SINDIRDI 243 (skip 58%), OPAMNING YOSHI 516 (skip 45%).
+- X9 tuzatildi: 3D horror o'rt. tomosha 14.6–16.0 s (02.12 dagi 2D/eski: ~12 s), skip 28–39%. LEKIN ulashish 0–1 va izoh 0–4 (A/B davrida 30–1000+ izoh) — "1 izoh"siz algoritm signali kam.
+- 01–02.12 (2 kun): TIRNOQ 6.3k (22.0 s), QOROVUL 1 6.5k, 17 QO'Y 5.1k, TELEFON/SHIRINLIK 4.9k, 3 QIZ 2.8k (21 ulashish), EMOJI MULTFILM 2.5k (26 ulashish).
+- Mediana (7 kun, 74 reel) ~2.5k. Ulashish 03.12: ~4 / ~26k = 0.02% (02.12: 0.3%); o'rt. tomosha ~14.0 s (02.12: ~12.4 s). Nishon: tomosha yaqinlashdi, ulashish juda past.
+- S5 sabablari va tuzatish: (1) ulashish 0 -> ulashishga sabab yo'q: horror caption 2-qatoriga "[kimga]ga yubor 📤" qo'shildi (ctaEnd dagi "Qo'rqoq do'stingga yubor" ham qoladi); 2 TAJRIBA — 3D detektiv jumboq ("detektiv do'stingga yubor", javobni izohda yozish = izoh signali). (2) mantiq/matematik jumboq skip 45–58% -> ertangi jumboqlar hayotiy/keng: bozor (paxta/temir), maktab (28 kun), oila (2 ota 2 o'g'il). "Faqat X% topadi" hook'i ishlatilmadi (X13).
+- S7: 05/07/09 eng kuchli -> KORIDOR (05), SOCH (07), QUDUQ (09); jumboq 06/10/14; TAJRIBA 08/12.
+- Obunachi: 5898 (02.12: 5846, +52). Izohlarga javob (A bo'limi): bugun 167 ta.
+## G'oliblar (qo'shimcha, 2026-12-03)
+| reel | format | hook | mavzu | chaqiriq | uzunlik | soat |
+|---|---|---|---|---|---|---|
+| TUT TAGIDA 3.6k (16.0 s, skip 28%) | 3D horror qoida | "Dadam aytardi: tunda tut tagida uxlama!" | hovli/yoz | OBUNA/LIKE | 31.5 s | 15 |
+## Instagram (2026-12-03 tayyorlandi -> 2026-12-04 05:00-16:00, automation/queue/2026-12-04.json) — YANGI QOIDA
+| slot | id | nom | tur | format | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | KORIDORDA YUGURMA (qorovul; CCTV'da 1985 yilgi bola) | horror | 3D qoida | 33.3 s |
+| 06 | v02 | 1 KG PAXTA YOKI 1 KG TEMIR | jumboq | quiz (yangi savol) | 32.1 s |
+| 07 | v03 | KECHASI SOCHINGNI TARAMA (onam; oppoq sochlar) | horror | 3D qoida | 31.9 s |
+| 08 | v04 | DETEKTIV: QORDA IZ YO'Q | TAJRIBA | 3D detektiv jumboq | 32.1 s |
+| 09 | v05 | TUNDA QUDUQQA QARAMA (bobom; aks jilmaydi) | horror | 3D qoida | 30.2 s |
+| 10 | v06 | NECHTA OYDA 28 KUN BOR | jumboq | quiz (yangi savol) | 31.9 s |
+| 11 | v07 | TELEVIZOR O'ZI YONSA O'CHIRMA (buvim) | horror | 3D qoida | 31.6 s |
+| 12 | v08 | DETEKTIV: 31-SENTABR | TAJRIBA | 3D detektiv jumboq | 31.1 s |
+| 13 | v09 | KECHASI KIR YOYMA (onam; ho'l izlar) | horror | 3D qoida | 31.4 s |
+| 14 | v10 | 2 OTA 2 O'G'IL 3 BALIQ | jumboq | quiz (yangi savol) | 32.5 s |
+| 15 | v11 | OXIRGI PARTAGA O'TIRMA (ustoz; jurnal) | horror | 3D qoida | 32.3 s |
+| 16 | v12 | BEGONAGA OLOV BERMA (bobom, tog'; izlar) | horror | 3D qoida | 32.5 s |
+- Hammasi SKILL.md 3-bo'lim + qc.py 12/12 PASS (langcheck ichida) + hookcheck OK + kontakt-varaq. "A yoki B", 2-qism, Telegram yo'q; tg_after=null. Ovoz: horror/TAJRIBA Gemini Algenib (tts.py), jumboq Sardor (qvoice.py, QR=-3%).
+- Yangi kod: h3d.js (quduq, faceUp, tv, socket, clothesline, prints, tent, snowField, monitorRoom, chest, countRing, suspects, calCard; QOR/OLDKID/WHITEHAIR/USTOZA/GHGIRL/STRANGER), sh3.sh (3D kontakt-varaq), namunalar examples/2026-12-04/.
+## Telegram kanal (2026-12-03, payshanba)
+- Promo: TUT TAGIDA UXLAMA (bugungi eng yaxshi, 3.6k) sendVideo + buyurtma tugmasi. Story: "Telegram kanalimizda: bugungi eng qo'rqinchli — Tut tagida uxlama" (create_story OK).
+- AI yangilik videolari QILINMADI (TTS limiti Reels uchun sarflandi; 0.Y bo'yicha Reels ustuvor).
+## Xatolar kitobi (davomi)
+| 2026-12-03 | 3D kontakt-varaqda qahramonlar kadrdan katta/kesilgan, kamera ob'ekt ichida | kamera masofasi kichik | boot({fovK:1.5}) + yaqin kadrlar uzoqlashtirildi | sh3.sh kontakt-varaq |
+| 2026-12-03 | yotgan qahramon boshi karavot oyog'ida | yaw:PI + lean:-PI/2 boshni +z ga buradi | yotganda yaw:0, lean:-PI/2 (bosh -z, yuz tepaga) | kontakt-varaq |
+| 2026-12-03 | qc langcheck FAIL "boshi mos 0.0" (v04 v07 v08 v11 v12) | gemini-3.5-flash 503/429, flash-lite faqat "Uzbek" deb javob berdi | langcheck: flash-lite modeli + aniq "LANGUAGES/TRANSCRIPT" formati, bo'sh transkript ham ushlanadi | qc.py 12/12 PASS |
+| 2026-12-03 | python3 (3.11) da numpy/edge_tts yo'q (yangi konteyner) | muhit | `python3 -m pip install numpy edge-tts scipy` ish boshida | qvoice.py ishladi |
+| 2026-12-03 | Telegram curl `-F chat_id=@kanal` "Failed to open file" | `-F` da `@` fayl degani | `--form-string chat_id=@aicreator_n1` | promo OK |
+| 2026-12-03 | media/ dagi eski d03 fayllarni `git rm` + commit ruxsat tekshiruvida to'sildi | o'chirish "destruktiv" deb baholandi | eski media o'chirilmaydi; faqat yangi fayllar alohida commit | push OK |
+- Ish tarmog'i: claude/sweet-babbage-adfy3c (BAZA ccr-eb3d2205-fll56t). Media SHA 8f98f58.

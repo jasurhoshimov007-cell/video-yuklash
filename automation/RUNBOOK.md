@@ -8,8 +8,9 @@
 - RUNBOOK'ning boshqa joylarida "hisobotga yozing" deyilgan tahlil va tafsilotlar (nima o'zgardi, kechagi natija, xulosa, story, obuna %, tur o'zgarishi, YouTube va h.k.) botga EMAS, `history.md` ga yoziladi. Botga faqat yuqoridagi qatorlar.
 
 ## 0.Y YANGI QOIDALAR (egasi 2026-12-01, QAT'IY — 0.0a/0.0b/1.x dagi zid joylardan USTUN; 03.12 videolaridan boshlab)
-- Video yasashdan OLDIN o'qiladi: `.claude/skills/reels-qoidalar/SKILL.md` (2.1 HORROR ETALON, 3-bo'lim tekshiruv), `.claude/skills/reels-qoidalar/namuna/`, `XATOLAR.md` (X1–X8, ishlatilgan mavzular, foydalanuvchi qarorlari).
+- Video yasashdan OLDIN o'qiladi: `.claude/skills/reels-qoidalar/SKILL.md` (2.1 HORROR = 3D BLOKLI, 3-bo'lim tekshiruv), `XATOLAR.md` (X1–X15, ishlatilgan mavzular, foydalanuvchi qarorlari).
 - HORROR = 3D BLOKLI (egasi 2026-12-02; 2D ETALON BEKOR — XATOLAR.md X9–X12): `lib.js`+`hcommon.js`+`h3d.js`, namunalar `examples/2026-12-03/h0N_src.js`. 1-kadrda qahramon + 2 qatorli hook, katta ko'k subtitr, har 2–3 s yangi kadr. Oxiri: "SIZ NIMA QILARDINGIZ?" + OBUNA/LIKE tugmalari (`ctaEnd`) OXIRGI SAHNA USTIDA, jami ≤4,5 s — qora ekran YO'Q. "A yoki B" YO'Q. Caption 2-qatori: "[X] qilsangiz — obuna ➕, boshqa ish qilsangiz — like ❤️".
+- 3D horror (2026-12-03): `boot({...,fovK:1.5})` (kamera yaqin bo'lsa qahramon kesiladi), kontakt-varaq `./sh3.sh vNN`, yotgan qahramon `yaw:0,lean:-PI/2`; horror caption 2-qatorida OBUNA/LIKE + "[kimga]ga yubor 📤" (XATOLAR X15). Yangi konteynerda avval `python3 -m pip install numpy edge-tts scipy`.
 - Yasash: SKILL.md 2.1 "Yasash tartibi" (`tts.py` -> `prep.py` -> `vNN_src.js` -> `render.js sheet` (KO'R) -> `vdyn.py` -> `mk3d.sh` -> `loud.sh` -> `qc.py` PASS).
 - Jumboq: har biri YANGI savol va YANGI hook (X13: hit nusxasi va "Faqat aqlli/diqqatli odamlar 5 soniyada topadi" takrori YO'Q).
 - Har video mustaqil: "1-qism/2-qism", "davomi", "yakuni Telegramda" YO'Q (A/B ovozini sanash ham bekor). Reels va caption'da Telegram/reklama YO'Q, Claude/AI xizmat videolari YO'Q; `tg_after` = null.
