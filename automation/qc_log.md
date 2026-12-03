@@ -22,3 +22,11 @@
 - 2026-11-27 v11: balandlik -16.9 LUFS (-14 atrofida bo'lsin)
 - 2026-11-27 v12: balandlik -17.0 LUFS (-14 atrofida bo'lsin)
 - 2026-11-28 v11: ovoz bir tekis (LRA 2.9): matnda pauza '...', undov/so'roq, kulminatsiya oldidan jimlik qo'shing
+- 2026-12-03 v02: ovoz bir tekis (LRA 2.5): matnda pauza '...', undov/so'roq, kulminatsiya oldidan jimlik qo'shing
+- 2026-12-03 v10: ovoz bir tekis (LRA 2.6): matnda pauza '...', undov/so'roq, kulminatsiya oldidan jimlik qo'shing
+- 2026-12-03 v03: til/matn: 
+- 2026-12-03 v04: til/matn: v04 XATO | uzbek | boshi mos: 0.0 |
+- 2026-12-03 v07: til/matn: v07 XATO | uzbek | boshi mos: 0.0 |
+- 2026-12-03 v08: til/matn: v08 XATO | uzbek | boshi mos: 0.0 |
+- 2026-12-03 v11: til/matn: v11 XATO | uzbek | boshi mos: 0.0 |
+- 2026-12-03 v12: til/matn: v12 XATO | uzbek | boshi mos: 0.0 |
