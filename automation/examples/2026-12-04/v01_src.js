@@ -1,0 +1,21 @@
+// KORIDOR — qorovul: kechqurun koridorda yugurma; orqamdan qadamlar, kamerada 40 yillik bola
+const NB=(T,o={})=>E('night',Object.assign({fog:'#141a26',fogD:.02,amb:'#5a6478',sun:'#7a8498',lamp:'#e8f0ff',lampPos:[0,9,-6]},o));
+const FL=(T)=>NB(T,{lamp:noise1(T*9)>-.2?'#e8f0ff':'#202430'});
+const RED=(T)=>E('red',{fog:'#16060a',fogD:.03,amb:'#6a2a32',sun:'#8a3a40',lampPos:[0,8,-6],lamp:noise1(T*8)>-.3?'#c02828':'#401010'});
+const CC=(T)=>NB(T,{amb:'#8a8a8a',sun:'#9a9a9a'});
+function cor(T,o={}){corridor({flick:o.flick,wall:'#8a9a88',floor:'#4a4a52',door:'#5a3a26'},T)}
+const S=[
+ [{noSplit:1,cam:[[[3,5,9],[0,3,-6],50],[[2.2,4.6,7],[0,3.2,-6],46]],env:FL,draw:(T,u)=>{cor(T,{flick:1});C(QOR,{x:-2,z:-4,yaw:.4,scale:.9,face:'angry',aR:-2.2},T);C(KID,{x:1.8,z:-2.6,yaw:-.3,scale:.65,face:'scared'},T)},ov:(T,u)=>{hookTitle(['QOROVUL AYTDI:','KORIDORDA YUGURMA!'],u*.5+.35);hookPulse(T)},sfx:[[0,'hit'],[.1,'whoosh']]}],
+ [{noSplit:1,cam:[[[1.5,4.6,4],[0,3,-12],50],[[1,4.4,2],[0,3,-12],46]],env:NB,draw:(T,u)=>{cor(T);C(KID,{x:0,z:lerp(-14,-6,u),yaw:0,scale:.65,face:'calm',...walk(T)},T)},ov:(T,u)=>bigTxt('SUMKAMNI UNUTIB QAYTDIM',230,'#ffffff',u,62),sfx:[[0,'step'],[.3,'step'],[.6,'step']]}],
+ [{noSplit:1,cam:[[[0,5,6],[0,3,-15],50],[[0,4.8,-4],[0,3,-25],50]],env:FL,draw:(T,u)=>{cor(T,{flick:1});C(KID,{x:0,z:lerp(0,-12,u),yaw:PI,scale:.65,face:'calm',...run(T)},T)},ov:(T,u)=>bigTxt('BO‘M-BO‘SH KORIDOR...',230,'#ffe14d',u,66),sfx:[[0,'step'],[.2,'step'],[.4,'step'],[.6,'step'],[.8,'step']]}],
+ [{noSplit:1,cam:[[[-3,1.4,4],[0,2.5,-30],56],[[-2.6,1.6,2],[0,2.5,-30],50]],env:FL,draw:(T,u)=>{cor(T,{flick:1});C(KID,{x:0,z:-18,yaw:PI,scale:.65,face:'calm',...run(T)},T)},ov:(T,u)=>subPill(T,u),sfx:[[0,'whoosh'],[.4,'heart']]}],
+ [{noSplit:1,cam:[[[0,4.6,-4],[0,3.2,-20],48],[[0,4.6,-7],[0,3.2,-20],44]],env:FL,draw:(T,u)=>{cor(T,{flick:1});C(KID,{x:0,z:lerp(-20,-12,u),yaw:0,scale:.65,face:'scared',...run(T)},T)},ov:(T,u)=>bigTxt('ORQAMDAN QADAMLAR 👣',230,'#ffffff',u,70),sfx:[[0,'step'],[.15,'step'],[.3,'step'],[.45,'step'],[.6,'step'],[.75,'step']]}],
+ [{noSplit:1,cam:[[[1.8,3.6,-7.5],[0,2.4,-13],48],[[1.4,3.4,-8.5],[0,2.5,-13],42]],env:RED,shake:.06,draw:(T,u)=>{cor(T);C(KID,{x:0,z:-13,yaw:0,scale:.65,face:'shock',headYaw:lerp(0,2.2,ramp(u,.1,.5))},T)},ov:(T,u)=>bigTxt('QADAMLAR TO‘XTAMADI!',230,'#ff2a2a',u,74),flash:(u)=>u<.05?.4:0,sfx:[[0,'stinger'],[.3,'step'],[.5,'step'],[.7,'step'],[.9,'step']]}],
+ [{noSplit:1,cam:[[[5,6,6],[0,3,-5],50],[[4,5.4,4],[0,3,-5],44]],env:NB,draw:(T,u)=>{monitorRoom(T,{hi:1});C(QOR,{x:-1.6,z:-2,yaw:PI,scale:.9,face:'calm'},T);C(KID,{x:1.6,z:-1.6,yaw:PI,scale:.65,face:'scared'},T)},ov:(T,u)=>bigTxt('KAMERA YOZUVI 📹',230,'#ffffff',u,72),sfx:[[0,'click'],[.4,'click']]}],
+ [{noSplit:1,filter:'grayscale(1) contrast(1.3)',cam:[[[4,9,4],[0,2,-14],62],[[4,9,4],[0,2,-12],60]],env:CC,draw:(T,u)=>{cor(T);C(KID,{x:0,z:lerp(-18,-8,u),yaw:0,scale:.65,face:'scared',...run(T)},T);C(OLDKID,{x:.6,z:lerp(-22,-11.5,u),yaw:0,scale:.62,face:'glow',eyeGlow:'#ffffff',...run(T+.2)},T)},ov:(T,u)=>{recFrame(T);bigTxt('ORQAMDA — ESKI FORMADAGI BOLA',330,'#ff2a2a',u,56)},flash:(u)=>u<.05?.5:0,sfx:[[0,'stinger'],[.3,'heart'],[.6,'heart']]}],
+ [{at:0,cam:[[[-1.2,4.4,4],[-1.6,3.8,-2],42],[[-1.2,4.3,3.2],[-1.6,3.8,-2],38]],env:NB,draw:(T,u)=>{monitorRoom(T,{hi:1});C(QOR,{x:-1.6,z:-2,yaw:0,scale:.9,face:'scared'},T)},ov:(T,u)=>bigTxt('“40 YILDAN BERI YUGURADI”',230,'#ffffff',u,60),sfx:[[0,'whoosh']]},
+  {at:.55,cam:[[[0,2.8,-7],[0,2.6,-12],46],[[0,2.8,-8],[0,2.7,-12],40]],env:RED,shake:.05,draw:(T,u)=>{cor(T);C(OLDKID,{x:0,z:-12,yaw:0,scale:.62,face:'evil'},T)},ov:(T,u)=>bigTxt('1985 YIL...',230,'#ff2a2a',u,80),flash:(u)=>u<.08?.6:0,sfx:[[0,'stinger'],[.15,'hit'],[.5,'drone']]}],
+ [{noSplit:1,cam:[[[1.5,4,-1],[0,3.4,-12],48],[[1.2,3.9,-2],[0,3.4,-12],44]],env:RED,draw:(T,u)=>{cor(T);C(OLDKID,{x:0,z:-12,yaw:0,scale:.62,face:'evil'},T)},ov:(T,u)=>ctaEnd(T,u,0,'Koridorda yugurmoqchi bo‘lsangiz','Yugurmasangiz'),sfx:[[0,'whoosh'],[.25,'pop']]}],
+ [{noSplit:1,cam:[[[1.2,3.9,-2],[0,3.4,-12],44],[[1,3.9,-2.6],[0,3.4,-12],42]],env:RED,draw:(T,u)=>{cor(T);C(OLDKID,{x:0,z:-12,yaw:0,scale:.62,face:'evil'},T)},ov:(T,u)=>ctaEnd(T,u,1,'Koridorda yugurmoqchi bo‘lsangiz','Yugurmasangiz'),sfx:[[0,'pop'],[.5,'click']]}],
+];
+boot({horror:1,global:wm,subY:.72,fovK:1.5});build(TIMINGDATA,S,{tail:1.3});
