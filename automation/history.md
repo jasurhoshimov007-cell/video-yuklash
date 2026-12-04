@@ -493,3 +493,42 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 | 2026-12-03 | Telegram curl `-F chat_id=@kanal` "Failed to open file" | `-F` da `@` fayl degani | `--form-string chat_id=@aicreator_n1` | promo OK |
 | 2026-12-03 | media/ dagi eski d03 fayllarni `git rm` + commit ruxsat tekshiruvida to'sildi | o'chirish "destruktiv" deb baholandi | eski media o'chirilmaydi; faqat yangi fayllar alohida commit | push OK |
 - Ish tarmog'i: claude/sweet-babbage-adfy3c (BAZA ccr-eb3d2205-fll56t). Media SHA 8f98f58.
+
+## STRATEG TAHLILI (2026-12-04, 17:00; Windsor kesh) — 04.12 navbati 12/12 chiqdi (YANGI QOIDA)
+- 04-dekabr (yosh, 1-12 soat): QUDUQ 6.2k (15.6 s, skip 30%), OXIRGI PARTA 3.4k (17.5 s, skip 26%), KORIDOR 2.6k (17.8 s), TELEVIZOR 2.6k, SOCH 2.5k, DETEKTIV QOR 2.1k (skip 49%), KIR 1.9k, OLOV 1.8k (1 soatlik, skip 23%), 28 KUN 1.6k, 2 OTA 1.5k. Yutqazganlar: PAXTA/TEMIR 351 (skip 55%), DETEKTIV 31-SENTABR 93 (skip 58%).
+- 03.12 (1 kun+): TUT TAGIDA 8.9k (16.5 s), BESHIK 4.5k, MUSHUK 3.8k, SOAT 3.5k. 3D horror barqaror: tomosha 14–18 s, skip 23–37% (X9 tuzatilgani tasdiqlandi).
+- Mediana (7 kun) ~2.5k. Ulashish 04.12: ~10 / ~32k = 0.03% (03.12: 0.02%); o'rt. tomosha ~14.2 s (03.12: ~14.0 s). Nishon (>=1%, >=15 s): tomosha yaqin, ulashish hali juda past.
+- S5: (1) PAXTA skip 55% -> hammaga ma'lum klassik savol, hook'da sir yo'q; ertangi jumboqlar hikoyali hook ("5 somsa, 5 nevara — bittasi laganda qoldi!"). (2) DETEKTIV 93/2.1k, skip 49–58% -> format 3 kunga to'xtatildi; o'rniga 3D "SEN NIMA QILASAN" (izohga 1/2/3 = izoh signali) va EMOJI MULTFILM (1.2% ulashish g'olibi) varianti. (3) Ulashish ~0 -> TAJRIBA'larda javobni izohga raqam bilan yozish + "qo'rqoq do'stingga yubor" kartasi.
+- S7: 05/07/09 horror (QUDUQ 09, TUT 15 — kechki ham ishlaydi); jumboq 06/10/14; TAJRIBA 08/12.
+- Obunachi: 5977 (03.12: 5898, +79). Izohlarga javob (A bo'limi): bugun 15 ta (Windsor kesh).
+## G'oliblar (qo'shimcha, 2026-12-04)
+| reel | format | hook | mavzu | chaqiriq | uzunlik | soat |
+|---|---|---|---|---|---|---|
+| QUDUQ 6.2k (15.6 s, skip 30%) | 3D horror qoida | "Bobom aytardi: tunda quduqqa qarama!" | qishloq/bobo | OBUNA/LIKE + qishloqdagi do'stingga yubor | 30.2 s | 09 |
+| TUT TAGIDA 8.9k (2 kun) | 3D horror qoida | "Dadam aytardi: tunda tut tagida uxlama!" | hovli | OBUNA/LIKE | 31.5 s | 15 |
+## Instagram (2026-12-04 tayyorlandi -> 2026-12-05 05:00-16:00, automation/queue/2026-12-05.json) — YANGI QOIDA
+| slot | id | nom | tur | format | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | KARAVOT TAGIGA QARAMA (onam; ikki ko'z; pastdan olingan surat) | horror | 3D qoida | 31.8 s |
+| 06 | v02 | 5 SOMSA 5 NEVARA (lagan bilan) | jumboq | quiz (yangi savol) | 34.0 s |
+| 07 | v03 | DALADAGI CHIROQ (bobom; jar; chiroq deraza ortida) | horror | 3D qoida | 34.0 s |
+| 08 | v04 | OXIRGI AVTOBUS — SEN NIMA QILASAN (izohga 1/2/3) | TAJRIBA | 3D survival tanlov | 36.9 s |
+| 09 | v05 | QARSHI UYDAGI DERAZA (onam; bo'sh uy; ichkaridan) | horror | 3D qoida | 33.5 s |
+| 10 | v06 | XO'ROZ TUXUMI (hech qayerga) | jumboq | quiz (yangi savol) | 33.0 s |
+| 11 | v07 | SPORT ZALIDA TO'P TEPMA (ustoz; qo'l izlari) | horror | 3D qoida | 32.3 s |
+| 12 | v08 | EMOJI MULTFILM 2 (🐺🐰📢 = Hali shoshma) | TAJRIBA | emoji (g'olib varianti) | 32.6 s |
+| 13 | v09 | GARAJDAGI MASHINA (dadam; o'zi o't oldi; kalit dadamda) | horror | 3D qoida | 32.1 s |
+| 14 | v10 | 4 MUSHUK (4 ta) | jumboq | quiz (yangi savol) | 33.3 s |
+| 15 | v11 | OSTONADA O'TIRMA (buvim; kampir: endi beshta) | horror | 3D qoida | 32.4 s |
+| 16 | v12 | MUZLAGAN HOVUZ (bobom; muz ostida bola; "ertaga sen") | horror | 3D qoida | 31.7 s |
+- Hammasi SKILL.md 3-bo'lim + kontakt-varaq + qc.py 12/12 PASS (langcheck ichida) + hookcheck 12/12 OK. "A yoki B", 2-qism, Telegram yo'q; tg_after=null. Ovoz: horror/TAJRIBA Gemini Algenib (tts.py), jumboq/emoji Sardor (qvoice.py, QR=-3% + pad.py).
+- Yangi kod: tmpl2d_quiz.js — uzun javob/savol/xato matni fitTxt bilan (2D da fitTxt yo'q edi -> "LAGAN BILAN!" kesilardi). Namunalar: examples/2026-12-05/.
+## Telegram kanal (2026-12-04, juma)
+- Promo: TUNDA QUDUQQA QARAMA (bugungi eng yaxshi, 6.2k) sendVideo (fayl yuklab; raw URL'ni Telegram ololmadi) + buyurtma tugmasi. Story: "Telegram kanalimizda: bugungi top video — Quduq" (create_story OK).
+- Juma dayjesti va AI yangilik videolari QILINMADI: WebSearch faqat agregator saytlarni berdi, rasmiy manbada tasdiqlanmadi (qoida: 2+ rasmiy manba); Reels ustuvor.
+## Xatolar kitobi (davomi)
+| 2026-12-04 | quiz shablonida javob matni ("LAGAN BILAN!", "HALI SHOSHMA!") ekrandan kesildi | txt() 110px, kenglik cheklovi yo'q; fitTxt faqat lib.js da | tmpl2d_quiz.js: fitTxt (2D uchun fallback) javob/savol/xato matnida | kontakt-varaq |
+| 2026-12-04 | 3D: yotgan qahramon baland karavotda ko'rinmadi; kamera devor ichida (deraza sahnasi) | room() orqa devori yaxlit; yotish pozasi ko'rpa ichida | o'tirgan poza (sit) + orqa devorsiz xona, deraza ramkasi (fWin) | sh3.sh kontakt-varaq |
+| 2026-12-04 | v02 qc FAIL LRA 2.4 (Sardor ovozi) | edge-tts bir tekis | vdyn.py v02 + fin.sh qayta mix | qc.py PASS |
+| 2026-12-04 | Telegram sendVideo raw.githubusercontent URL "failed to get HTTP URL content" | Telegram qisqa SHA URL'ni yuklay olmadi | fayl -F video=@ bilan yuklandi | ok:true |
+- Ish tarmog'i: claude/sweet-babbage-59j8dv (BAZA claude/sweet-babbage-adfy3c). Media SHA 2e69485.

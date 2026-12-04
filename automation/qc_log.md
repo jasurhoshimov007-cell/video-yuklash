@@ -30,3 +30,4 @@
 - 2026-12-03 v08: til/matn: v08 XATO | uzbek | boshi mos: 0.0 |
 - 2026-12-03 v11: til/matn: v11 XATO | uzbek | boshi mos: 0.0 |
 - 2026-12-03 v12: til/matn: v12 XATO | uzbek | boshi mos: 0.0 |
+- 2026-12-04 (05.12 navbati): v01–v12 qc.py 12/12 PASS (v02 birinchi urinishda LRA 2.4 FAIL -> vdyn.py bilan tuzatildi), hookcheck 12/12 OK

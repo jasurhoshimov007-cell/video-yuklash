@@ -17,6 +17,7 @@
 - Tarkib (kuniga 12): 7 horror + 3 jumboq + 2 TAJRIBA. "1 izoh = 1 ovoz" kuniga ko'pi bilan 1 ta. (0.0a S3 2-qism talabi, S4 "format ko'pi bilan 4" va "Claude kamida 1", 0.0b G3 Telegram voronkasi BEKOR.)
 - Jumboq: `tmpl2d_quiz.js` + Sardor ovozi (`qvoice.py`, kerak bo'lsa `pad.py` bilan 30 s), `fin.sh`.
 - Har video navbatga qo'yilishidan oldin SKILL.md 3-bo'lim tekshiruvi + qc.py; `history.md` da "YANGI QOIDA" deb belgilanadi.
+- 2026-12-04: 3D detektiv TAJRIBA 3 kunga to'xtatildi (XATOLAR X16); TAJRIBA o'rniga 3D "SEN NIMA QILASAN" (izohga 1/2/3) va emoji multfilm varianti. Telegram'ga promo video fayl bilan (`-F video=@media/...`), raw URL'ni Telegram ololmaydi. Quiz shablonida uzun matn `fitTxt` bilan.
 
 ## 0.0 YUKLASH JADVALI (egasi 2026-11-28, QAT'IY — boshqa bo'limlardan ustun)
 - Instagram'ga har kuni 05:00 dan 16:00 gacha (Toshkent) HAR SOATDA 1 TA Reels (kuniga 12 ta). Yuklashni rejali vazifaning soatlik qismi (`yukla.py`, HH:58 da) bajaradi.
