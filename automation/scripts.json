@@ -1,103 +1,103 @@
 {
  "v01": {
   "type": "horror",
-  "music": "strings",
+  "music": "musicbox",
   "lines": [
-   "Qorovul aytdi: kechqurun maktab koridorida yugurma!",
-   "Darsdan keyin sumkamni sinfda unutib, qaytib keldim.",
-   "Koridor bo'm-bo'sh edi. Shoshib yugurdim.",
+   "Onam aytardi: kechasi karavot tagiga qarama!",
+   "Yarim tunda telefonim karavot tagiga tushib ketdi.",
+   "Onamning gapini unutib, pastga egildim.",
    "Oxirigacha ko'ring!",
-   "Orqamdan ham kimdir yugura boshladi.",
-   "To'xtadim. Qadamlar esa to'xtamadi.",
-   "Qorovul xonasiga kirib, kamerani ko'rdik.",
-   "Ekranda men yugurardim. Orqamda esa eski formadagi bola.",
-   "Qorovul pichirladi: u bola qirq yildan beri yuguradi.",
-   "Koridorda yugurmoqchi bo'lsangiz, obuna bo'ling!",
-   "Yugurmasangiz, layk bosing!"
+   "Qorong'ida telefon ekrani yondi.",
+   "Uning yonida esa ikkita ko'z menga qarab turardi.",
+   "Sakrab turib, chiroqni yoqdim. Karavot tagi bo'm-bo'sh.",
+   "Ertalab telefonimni ochdim.",
+   "Unda mening uxlab yotgan suratim bor edi. Pastdan olingan.",
+   "Karavot tagiga qaramoqchi bo'lsangiz, obuna bo'ling!",
+   "Qaramasangiz, layk bosing!"
   ]
  },
  "v03": {
   "type": "horror",
-  "music": "musicbox",
+  "music": "strings",
   "lines": [
-   "Onam aytardi: kechasi sochingni tarama!",
-   "Imtihondan oldingi kechasi karavotda sochimni taradim.",
-   "Taroqni tokchaga qo'yib, chiroqni o'chirdim.",
+   "Bobom aytardi: tunda dalada chiroq ko'rsang, unga borma!",
+   "Kuzda paxta dalasida bobomga yordam berdim.",
+   "Qorong'i tushdi. Uzoqda kichkina chiroq yondi.",
    "Oxirigacha ko'ring!",
-   "Yarim tunda boshimda nimadir sekin yurdi.",
-   "Kimdir sochimni tarayotgan edi... sekin, mehr bilan.",
-   "Ko'zimni ochishga qo'rqdim. Xona jim edi.",
-   "Ertalab taroqda uzun, oppoq sochlar qolgan edi.",
-   "Uyimizda hech kimning sochi oq emas.",
-   "Kechasi sochingizni taramoqchi bo'lsangiz, obuna bo'ling!",
-   "Taramasangiz, layk bosing!"
+   "Kimdir adashgan deb, chiroq tomon yurdim.",
+   "Men yaqinlashsam, chiroq orqaga ketardi.",
+   "Bobom qichqirdi. To'xtadim. Oyog'im ostida chuqur jar bor edi.",
+   "Uyga qochib, eshikni qulfladik.",
+   "Yarim tunda o'sha chiroq derazamiz ortida turardi.",
+   "Chiroqqa bormoqchi bo'lsangiz, obuna bo'ling!",
+   "Bormasangiz, layk bosing!"
   ]
  },
  "v05": {
   "type": "horror",
   "music": "horror",
   "lines": [
-   "Bobom aytardi: tunda quduqqa qarama!",
-   "Yozda qishloqda, bobomnikida edim.",
-   "Yarim tunda chanqab, hovlidagi quduqqa bordim.",
+   "Onam aytardi: kechasi qarshi uydagi derazaga qo'l silkitma!",
+   "Bir kecha uxlay olmay, derazadan ko'chaga qaradim.",
+   "Qarshi uyning derazasida bir bola turardi.",
    "Oxirigacha ko'ring!",
-   "Suvda oy va mening aksim ko'rindi.",
-   "Men qimirlamadim. Aksim esa sekin jilmaydi.",
-   "Qochib borib, bobomni uyg'otdim.",
-   "Bobom hayron bo'ldi: qaysi quduq?",
-   "U quduq yigirma yil oldin ko'mib tashlangan edi.",
-   "Quduqqa qaramoqchi bo'lsangiz, obuna bo'ling!",
-   "Qaramasangiz, layk bosing!"
+   "U menga qo'l silkitdi. Men ham silkitdim.",
+   "Bola jilmayib, derazadan g'oyib bo'ldi.",
+   "Ertalab onamga aytdim. Onamning rangi oqarib ketdi.",
+   "U uyda o'n yildan beri hech kim yashamaydi.",
+   "O'sha kechasi bola bizning derazamizdan qo'l silkitdi. Ichkaridan.",
+   "Qo'l silkitmoqchi bo'lsangiz, obuna bo'ling!",
+   "Silkitmasangiz, layk bosing!"
   ]
  },
  "v07": {
   "type": "horror",
   "music": "strings",
   "lines": [
-   "Buvim aytardi: tunda televizor o'zi yonsa, o'chirma!",
-   "Soat uchda mehmonxonadan shovqin eshitildi.",
-   "Televizor o'zi yonib, faqat chiziqlar ko'rsatardi.",
+   "Ustoz aytdi: sport zalida yolg'iz to'p tepma!",
+   "Darsdan keyin zalda yolg'iz qoldim.",
+   "To'pni qorong'i burchakka qattiq tepdim.",
    "Oxirigacha ko'ring!",
-   "Buvimning gapiga kulib, uni o'chirdim.",
-   "Shu zahoti orqamdagi kursi g'ichirladi.",
-   "Kimdir o'rnidan turib, menga yaqinlashdi.",
-   "Chiroqni yoqdim. Hech kim yo'q edi.",
-   "Ertalab qarasam, televizor rozetkaga ulanmagan ekan.",
-   "Televizorni o'chirmoqchi bo'lsangiz, obuna bo'ling!",
-   "O'chirmasangiz, layk bosing!"
+   "To'p qaytib keldi. Sekin, dumalab.",
+   "Yana tepdim. Bu safar burchakdan kulgi eshitildi.",
+   "To'p yana qaytib, oyog'im oldida to'xtadi.",
+   "Ustida kichkina, qora qo'l izlari bor edi.",
+   "Ustoz pichirladi: bu to'pni o'n yil oldin yo'qotgan edik.",
+   "To'p tepmoqchi bo'lsangiz, obuna bo'ling!",
+   "Tepmasangiz, layk bosing!"
   ]
  },
  "v09": {
   "type": "horror",
-  "music": "musicbox",
+  "music": "horror",
   "lines": [
-   "Onam aytardi: kechasi hovlida kir yoyib qo'yma!",
-   "Kechqurun kirni yig'ishni unutib qo'ydim.",
-   "Yarim tunda derazadan dorga qaradim.",
+   "Dadam aytardi: kechasi garajdagi mashinaga o'tirma!",
+   "Telefonimni mashinada unutibman. Yarim tunda garajga tushdim.",
+   "Telefonni olish uchun rulga o'tirdim.",
    "Oxirigacha ko'ring!",
-   "Shamol yo'q edi. Lekin dadamning ko'ylagi qimirlardi.",
-   "Ko'ylakning yengi menga qo'l silkitdi.",
-   "Pardani yopib, ko'rpaga burkanib oldim.",
-   "Ertalab dordan o'sha ko'ylak yo'qolgan edi.",
-   "Deraza tagidan esa ho'l izlar eshigimizgacha borgan edi.",
-   "Kir yoymoqchi bo'lsangiz, obuna bo'ling!",
-   "Yoymasangiz, layk bosing!"
+   "Orqa o'rindiqdan kimdir sekin nafas oldi.",
+   "Ko'zguga qaradim. Orqada hech kim yo'q edi.",
+   "Shu payt mashina o'zi o't oldi. Faralar yondi!",
+   "Qochib chiqsam, dadam ayvonda o'tirgan ekan.",
+   "Dadam hayron bo'ldi: kalit mening cho'ntagimda-ku!",
+   "Mashinaga o'tirmoqchi bo'lsangiz, obuna bo'ling!",
+   "O'tirmasangiz, layk bosing!"
   ]
  },
  "v11": {
   "type": "horror",
-  "music": "horror",
+  "music": "musicbox",
   "lines": [
-   "Ustoz aytdi: oxirgi partaga hech qachon o'tirma!",
-   "Kechikib keldim. Bo'sh joy faqat oxirgi partada edi.",
-   "O'tirdim. Parta muzdek sovuq edi.",
+   "Buvim aytardi: kechasi ostonada o'tirma!",
+   "Kechqurun dadamni kutib, ostonada o'tirdim.",
+   "Ko'cha jim. Chiroq faqat bizning darvozada yonardi.",
    "Oxirigacha ko'ring!",
-   "Darsda kimdir yelkamdan sekin turtdi.",
-   "O'girildim. Orqamda faqat devor.",
-   "Daftarimni ochsam, begona xat bilan yozilgan:",
-   "Tur. Bu mening joyim.",
-   "Ertasi kuni jurnalda ismim o'chirilib, o'rniga boshqa ism yozilgan edi.",
-   "Oxirgi partaga o'tirmoqchi bo'lsangiz, obuna bo'ling!",
+   "Yonimga bir kampir kelib o'tirdi. Yuzini ko'rmadim.",
+   "U so'radi: uyingda nechta odam yashaydi?",
+   "To'rtta dedim. U pichirladi: endi beshta bo'ladi.",
+   "Buvim eshikni ochib, meni ichkariga tortdi.",
+   "Ertalab ostonadan uyimizga qarab yalang oyoq izlar borardi.",
+   "Ostonada o'tirmoqchi bo'lsangiz, obuna bo'ling!",
    "O'tirmasangiz, layk bosing!"
   ]
  },
@@ -105,102 +105,102 @@
   "type": "horror",
   "music": "strings",
   "lines": [
-   "Bobom aytardi: tog'da tunda begonaga olov berma!",
-   "Qishda bobom bilan tog'da chodir tikdik.",
-   "Yarim tunda gulxan yoniga bir odam keldi.",
+   "Bobom aytardi: qishda muzlagan hovuzda yurma!",
+   "Qishloqdagi hovuz qalin muz bilan qoplangan edi.",
+   "Do'stlarim ketgach, muz ustida yolg'iz sirpandim.",
    "Oxirigacha ko'ring!",
-   "Yupqa kiyimda, qo'llari muzdek. Olov so'radi.",
-   "Rahmim kelib, bir cho'g' berdim. U qorong'iga ketdi.",
-   "Bobom chodirdan chiqib so'radi: kim bilan gaplashding?",
-   "Ertalab qor ustida faqat uning kelgan izlari bor edi.",
-   "Ketgan izi yo'q. Izlar chodirimiz yonida tugagan edi.",
-   "Olov bermoqchi bo'lsangiz, obuna bo'ling!",
-   "Bermasangiz, layk bosing!"
+   "Oyog'im ostidan kimdir muzni taqillatdi.",
+   "Egilib qaradim. Muz ostida bir bola menga qo'l cho'zdi.",
+   "Muz qars etdi. Bor kuchim bilan qirg'oqqa yugurdim.",
+   "Bobomga aytdim. U indamay hovuz tomon qaradi.",
+   "Ertalab muzga pastdan tirnab yozilgan edi: ertaga sen.",
+   "Muzda yurmoqchi bo'lsangiz, obuna bo'ling!",
+   "Yurmasangiz, layk bosing!"
   ]
  },
  "v04": {
   "type": "horror",
   "music": "tense",
   "lines": [
-   "Detektiv bo'lsangiz, yolg'onchini toping!",
-   "Kechasi bobomning eski sandig'i yo'qoldi.",
-   "Qor kechqurun to'xtagan, hovli oppoq edi.",
-   "Oxirigacha ko'ring!",
-   "Ertalab qo'shni bola keldi: hozir hovlingizga yugurib kirdim, eshik ochiq ekan!",
-   "Lekin hovlida, qor ustida birorta ham iz yo'q edi.",
-   "Kim yolg'on gapiryapti? Besh soniya!",
+   "Tunda oxirgi avtobus keldi. Sen nima qilasan?",
+   "Soat yarim tun. Bekatda yolg'izsan.",
+   "Avtobus to'xtadi. Ichida hamma uxlab o'tiribdi.",
+   "Haydovchi o'rni esa bo'm-bo'sh.",
+   "Bir: chiqasan. Ikki: kutasan. Uch: piyoda ketasan.",
+   "Izohga raqam yoz! Besh soniya!",
    "Besh... to'rt... uch... ikki... bir!",
-   "Qo'shni bola! Yugurib kirganida qorda izi qolardi.",
-   "Topgan bo'lsangiz, obuna bo'ling!",
-   "Detektiv do'stingizga yuboring!"
-  ]
- },
- "v08": {
-  "type": "horror",
-  "music": "tense",
-  "lines": [
-   "Militsioner bu gapni eshitib, darhol tushundi!",
-   "Mahallada to'ydan keyin oltin uzuk yo'qoldi.",
-   "Uch kishi so'roq qilindi.",
-   "Oxirigacha ko'ring!",
-   "Oshpaz: o'sha kuni men to'yda osh damladim.",
-   "Taksichi: men o'ttiz birinchi sentabr kuni ertalabdan ishladim.",
-   "Qorovul: men tun bo'yi darvoza oldida edim.",
-   "Kim yolg'onchi? Besh soniya!",
-   "Taksichi! Sentabrda o'ttiz kun bor, o'ttiz birinchisi yo'q!",
-   "Topgan bo'lsangiz, obuna bo'ling!",
-   "Detektiv do'stingizga yuboring!"
+   "Chiqsang, eshik yopiladi va hamma ko'zini ochadi.",
+   "Kutsang, avtobus ketmaydi. U seni kutadi.",
+   "To'g'ri javob: uch! Orqaga qaramay piyoda ket.",
+   "Raqamingni izohga yoz va qo'rqoq do'stingga yubor!"
   ]
  },
  "v02": {
   "type": "fun",
   "music": "tense",
   "lines": [
-   "Bozordagi bu savolda hamma adashadi! Siz-chi?",
-   "Bobom bozorda ikki qopni ko'rsatdi.",
-   "Bir kilo paxta, bir kilo temir, va tarozi.",
-   "Qaysi biri og'irroq?",
+   "Beshta somsa, beshta nevara, lekin bittasi laganda qoldi!",
+   "Buvim tandirdan beshta somsa uzib, laganga qo'ydi.",
+   "Beshta nevaraga bittadan somsa berdi.",
+   "Lekin laganda bitta somsa qoldi. Qanday?",
    "Besh... to'rt... uch... ikki... bir!",
-   "Temir dedingizmi? Yo'q!",
-   "To'g'ri javob: ikkalasi teng!",
-   "Ikkalasi ham bir kilo. Kilo — kilo-da!",
+   "Bittasi olmadimi? Yo'q!",
+   "To'g'ri javob: oxirgi nevara somsani lagan bilan oldi!",
+   "Hamma bittadan oldi, beshinchisiniki laganda qoldi!",
    "Sen nima deding? Izohda yoz.",
-   "Bozorga boradigan do'stingni belgila, u topa oladimi?",
-   "Ertaga yana yangi jumboq, obuna bo'l!"
+   "Somsaxo'r do'stingni belgila, u topa oladimi?",
+   "Har kuni yangi jumboq, obuna bo'l!"
   ]
  },
  "v06": {
   "type": "fun",
   "music": "fun",
   "lines": [
-   "Ustoz shu savolni berdi — butun sinf jim qoldi!",
-   "Ustoz doskaga yil oylarini yozdi.",
-   "Yanvar, fevral, mart va hokazo.",
-   "Nechta oyda yigirma sakkiz kun bor?",
+   "Bobomning savoli: tuxum qaysi tomonga dumalaydi?",
+   "Bobomning xo'rozi tomning eng tepasiga chiqdi.",
+   "Tomning bir tomoni hovliga, bir tomoni ko'chaga qaragan.",
+   "Xo'roz tuxum qo'ysa, tuxum qayerga dumalaydi?",
    "Besh... to'rt... uch... ikki... bir!",
-   "Bitta dedingizmi? Yo'q!",
-   "To'g'ri javob: hamma o'n ikkitasida!",
-   "Har bir oyda yigirma sakkizinchi kun bor-ku!",
+   "Hovligami? Yo'q!",
+   "To'g'ri javob: hech qayerga!",
+   "Chunki xo'roz tuxum qo'ymaydi-ku!",
    "Sen nima deding? Izohda yoz.",
-   "Sinfdoshingni belgila, u topa oladimi?",
-   "Ertaga yana yangi jumboq, obuna bo'l!"
+   "Qishloqdagi do'stingni belgila, u topa oladimi?",
+   "Har kuni yangi jumboq, obuna bo'l!"
   ]
  },
  "v10": {
   "type": "fun",
   "music": "tense",
   "lines": [
-   "Baliq savoli: kattalar ham o'ylanib qoladi!",
-   "Ikki ota va ikki o'g'il baliqqa borishdi.",
-   "Ota, ota, o'g'il... har biri bittadan baliq tutdi.",
-   "Lekin jami uchta baliq. Qanday?",
+   "Xonada nechta mushuk bor? Sanab ko'ring!",
+   "Buvimning xonasi to'rt burchakli.",
+   "Har bir burchakda bittadan mushuk o'tiribdi.",
+   "Har bir mushuk qarshisida uchta mushuk bor. Jami nechta?",
    "Besh... to'rt... uch... ikki... bir!",
-   "Bittasi tutmadimi? Yo'q!",
-   "To'g'ri javob: ular uch kishi edi!",
-   "Bobo, ota va nevara. Dadam ham ota, ham o'g'il!",
+   "O'n oltimi? Yo'q!",
+   "To'g'ri javob: to'rtta!",
+   "Har bir mushuk qolgan uchtasini ko'rib turibdi, xolos!",
    "Sen nima deding? Izohda yoz.",
-   "Baliqchi do'stingni belgila, u topa oladimi?",
-   "Ertaga yana yangi jumboq, obuna bo'l!"
+   "Mushuk boqadigan do'stingni belgila, u topa oladimi?",
+   "Har kuni yangi jumboq, obuna bo'l!"
+  ]
+ },
+ "v08": {
+  "type": "fun",
+  "music": "fun",
+  "lines": [
+   "Emojidan bolaligimizdagi multfilmni top!",
+   "Bu multfilmni har bir o'zbek bolaligida ko'rgan.",
+   "Bo'ri, quyon va karnay!",
+   "Bu qaysi multfilm?",
+   "Besh... to'rt... uch... ikki... bir!",
+   "Tom va Jerrimi? Yo'q!",
+   "To'g'ri javob: Hali shoshma!",
+   "Bo'ri doim qichqirardi: Hali shoshma, quyon!",
+   "Sen topdingmi? Izohda yoz.",
+   "Bolalikdagi do'stingga yubor, u eslaydimi?",
+   "Ertaga yana emoji jumboq, obuna bo'l!"
   ]
  }
 }

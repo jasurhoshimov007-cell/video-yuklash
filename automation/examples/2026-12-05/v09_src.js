@@ -1,0 +1,24 @@
+// GARAJ — dadam: kechasi garajdagi mashinaga o'tirma; orqada nafas; mashina o'zi o't oldi; kalit dadamda
+const NB=(T,o={})=>E('night',Object.assign({fog:'#10141e',fogD:.02,amb:'#4a5066',sun:'#6a7088',lamp:'#ffe0a0',lampPos:[0,8,2]},o));
+const RED=(T)=>E('red',{fog:'#16060a',fogD:.025,amb:'#7a3038',sun:'#a04048',lampPos:[0,8,-4],lamp:noise1(T*8)>-.3?'#c02828':'#401010'});
+function garage(T,o={}){B(0,-.5,-4,20,.5,26,'#5a5a5e');B(0,0,-17,20,9,.5,'#7a7a74');B(-10,0,-4,.5,9,26,'#6a6a66');B(10,0,-4,.5,9,26,'#6a6a66');B(0,9,-4,20,.4,26,'#4a4a4e');
+ for(let i=0;i<4;i++)B(-9.4,1+i*1.8,-12,1,.15,4,'#5a3a22');B(-9.4,2.6,-12,.8,.8,.8,'#c0392b');B(-9.4,4.4,-11,.8,1,.8,'#3a6ac4');
+ const on=o.flick?(noise1(T*9)>-.2?1:0):(o.light===0?0:1);bulb(0,7.6,-4,on,'#fff0c0');car(0,-7,0,o.col||'#3a5a8a',o.lights?1:0,0)}
+function mirror(T,u,o={}){const s=ease(clamp(u*4,0,1));if(s<=0)return;ctx.save();ctx.translate(W2/2,470);ctx.scale(.7+.3*s,.7+.3*s);ctx.globalAlpha=s;ctx.fillStyle='#111';ctx.beginPath();ctx.roundRect(-270,-110,540,220,40);ctx.fill();
+ ctx.fillStyle=o.red?'#2a0a10':'#141c2a';ctx.beginPath();ctx.roundRect(-250,-92,500,184,30);ctx.fill();ctx.fillStyle=o.red?'#4a1a20':'#2a3448';ctx.fillRect(-230,10,460,70);ctx.fillRect(-200,-60,120,80);ctx.fillRect(80,-60,120,80);
+ if(o.eyes){ctx.fillStyle='#ff2020';ctx.fillRect(-40,-30,26,14);ctx.fillRect(14,-30,26,14)}ctx.restore()}
+const S=[
+ [{noSplit:1,cam:[[[-3,5.4,10],[0,3,-5],50],[[-2.4,5,8],[0,3.2,-5],44]],env:NB,draw:(T,u)=>{garage(T);C(DADA,{x:-3,z:-1,yaw:.5,scale:.9,face:'angry',aR:-2.2},T);C(KID,{x:3,z:0,yaw:-.5,scale:.65,face:'scared'},T)},ov:(T,u)=>{hookTitle(['DADAM AYTARDI:','GARAJDAGI MASHINAGA O‘TIRMA!'],u*.5+.35);hookPulse(T)},sfx:[[0,'hit'],[.1,'whoosh']]}],
+ [{noSplit:1,cam:[[[8,7,14],[0,2,-6],50],[[7,6.6,12],[0,2,-6],44]],env:(T)=>NB(T,{amb:'#2a3046'}),draw:(T,u)=>{garage(T,{flick:1});C(KID,{x:lerp(5,3,u),z:lerp(6,1,u),yaw:PI+.4,scale:.65,face:'calm',...walk(T)},T)},ov:(T,u)=>bigTxt('YARIM TUN. GARAJ',230,'#ffffff',u,70),sfx:[[0,'door'],[.3,'step'],[.6,'step']]}],
+ [{noSplit:1,cam:[[[9,5,2],[1,2.6,-6],46],[[8.4,4.8,1],[1,2.6,-6],40]],env:(T)=>NB(T,{amb:'#2a3046'}),draw:(T,u)=>{garage(T,{flick:1});C(KID,{x:2.8,z:-5,yaw:-PI/2,scale:.65,face:'calm',lean:.2},T)},ov:(T,u)=>bigTxt('RULGA O‘TIRDIM',230,'#ffe14d',u,72),sfx:[[0,'door'],[.5,'thud']]}],
+ [{noSplit:1,cam:[[[0,3.2,0],[0,2.6,-8],46],[[0,3,-.6],[0,2.6,-8],40]],env:(T)=>NB(T,{amb:'#20263a'}),draw:(T,u)=>garage(T,{light:0}),ov:(T,u)=>subPill(T,u),sfx:[[0,'whoosh'],[.4,'heart']]}],
+ [{noSplit:1,cam:[[[-5,3.4,-12],[0,2.6,-8],44],[[-4.4,3.2,-11],[0,2.6,-8],38]],env:RED,draw:(T,u)=>garage(T,{light:0}),ov:(T,u)=>bigTxt('ORQADA KIMDIR NAFAS OLDI',230,'#ff2a2a',u,56),sfx:[[0,'drone'],[.3,'heart'],[.6,'heart']]}],
+ [{noSplit:1,cam:[[[0,3.2,0],[0,2.6,-8],44],[[0,3.1,-.4],[0,2.6,-8],40]],env:(T)=>NB(T,{amb:'#20263a'}),draw:(T,u)=>garage(T,{light:0}),ov:(T,u)=>{mirror(T,u,{eyes:u>.75,red:u>.75});bigTxt(u>.75?'...':'KO‘ZGUDA HECH KIM YO‘Q',230,'#ffffff',u,62)},sfx:[[0,'whoosh'],[.75,'hit']]}],
+ [{noSplit:1,cam:[[[0,3.4,6],[0,2.2,-7],50],[[0,3.2,3],[0,2.2,-7],42]],env:RED,shake:.07,draw:(T,u)=>{garage(T,{lights:1,light:0});C(KID,{x:lerp(3,6,u),z:lerp(-4,2,u),yaw:.6,scale:.65,face:'shock',...run(T)},T)},ov:(T,u)=>bigTxt('MASHINA O‘ZI O‘T OLDI!',230,'#ff2a2a',u,66),flash:(u)=>u<.06?.6:0,sfx:[[0,'stinger'],[.05,'hit'],[.3,'drone']]}],
+ [{noSplit:1,cam:[[[8,4,8],[-9,3,-14],50],[[6,4,5],[-9,3,-15],44]],env:NB,draw:(T,u)=>{yard({dark:0},T);moon();sori(-6,-10);C(DADA,{x:-6,y:1.9,z:-10,yaw:.4,sit:1,scale:.9,face:'calm'},T);C(KID,{x:lerp(6,-1,u),z:lerp(2,-8,u),yaw:PI+.6,scale:.65,face:'shock',...run(T)},T)},ov:(T,u)=>bigTxt('DADAM AYVONDA EDI',230,'#ffffff',u,66),sfx:[[0,'step'],[.2,'step'],[.4,'step']]}],
+ [{at:0,cam:[[[-2,5,-2],[-6,3.6,-10],44],[[-2.6,4.8,-3.4],[-6,3.6,-10],38]],env:NB,draw:(T,u)=>{yard({dark:0},T);sori(-6,-10);C(DADA,{x:-6,y:1.9,z:-10,yaw:.4,sit:1,scale:.9,face:'shock',aR:-1.6},T);B(-4.6,4.2,-8.6,.5,.25,.12,'#e8c040',.6);C(KID,{x:-2,z:-7,yaw:-.9,scale:.65,face:'scared'},T)},ov:(T,u)=>bigTxt('KALIT DADAMDA EDI!',230,'#ffe14d',u,70),sfx:[[0,'pop'],[.3,'heart']]},
+  {at:.55,cam:[[[0,3.4,6],[0,2.2,-7],46],[[0,3.2,4],[0,2.2,-7],40]],env:RED,shake:.05,draw:(T,u)=>garage(T,{lights:1,light:0}),ov:(T,u)=>bigTxt('UNDA KIM O‘T OLDIRDI?',230,'#ff2a2a',u,62),flash:(u)=>u<.08?.6:0,sfx:[[0,'stinger'],[.15,'hit'],[.5,'drone']]}],
+ [{noSplit:1,cam:[[[4,4,8],[0,2.2,-7],46],[[3.6,3.9,7.4],[0,2.2,-7],42]],env:RED,draw:(T,u)=>garage(T,{lights:1,light:0}),ov:(T,u)=>ctaEnd(T,u,0,'Mashinaga o‘tirmoqchi bo‘lsangiz','O‘tirmasangiz'),sfx:[[0,'whoosh'],[.25,'pop']]}],
+ [{noSplit:1,cam:[[[3.6,3.9,7.4],[0,2.2,-7],42],[[3.4,3.9,7],[0,2.2,-7],40]],env:RED,draw:(T,u)=>garage(T,{lights:1,light:0}),ov:(T,u)=>ctaEnd(T,u,1,'Mashinaga o‘tirmoqchi bo‘lsangiz','O‘tirmasangiz'),sfx:[[0,'pop'],[.5,'click']]}],
+];
+boot({horror:1,global:wm,subY:.72,fovK:1.5});build(TIMINGDATA,S,{tail:1.5});
