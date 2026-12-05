@@ -1,0 +1,26 @@
+// ARG'IMCHOQ — qorovul: tunda bog'chadagi arg'imchoqni tebratma; kimdir orqadan itardi, hamma arg'imchoq tebrandi; ukang bog'chaga bormagan
+const NB=(T,o={})=>E('night',Object.assign({fog:'#0e1628',fogD:.016,amb:'#5a6494',sun:'#7a88b8',lamp:'#ffd890',lampPos:[-6,9,-2]},o));
+const RED=(T,o={})=>E('red',Object.assign({fog:'#16060a',fogD:.02,amb:'#7a3038',sun:'#a04048',lampPos:[0,8,-2],lamp:noise1(T*8)>-.3?'#c02828':'#401010'},o));
+const GKID={...OLDKID,shirt:'#c8c8d0',pants:'#5a5a6a',tie:undefined,eyeGlow:'#ff2020'};
+function swing(x,z,T,a=0,ph=0,col='#e84a4a'){B(x-2.4,0,z,.3,6.4,.3,'#3a6ab0');B(x+2.4,0,z,.3,6.4,.3,'#3a6ab0');B(x,6.2,z,5.2,.3,.3,'#3a6ab0');
+ const ang=a*sin(T*2.6+ph);const m=chain(M.T(x,6.2,z),M.RX(ang));for(const sx of[-.8,.8])BM(chain(m,M.T(sx,-2.2,0)),.06,4.4,.06,'#bbb');BM(chain(m,M.T(0,-4.4,0)),1.9,.18,.9,col);return ang}
+function kg(T,o={}){B(0,-.5,-8,70,.5,60,'#3a4a34');B(0,-.45,-4,30,.5,24,'#8a7a5a');B(0,0,-22,24,8,8,'#e8d0a0');for(let i=0;i<4;i++)win(-8+i*5.4,4.4,-17.9,0,2.6,2.2,'#141c30',.1);B(0,8,-22,25,.6,9,'#b04a3a');
+ for(let x=-15;x<=15;x+=2)B(x,0,8,.2,2.4,.2,'#e8e8e8');B(0,2.2,8,30,.2,.2,'#e8e8e8');streetLamp(-12,-6,1);streetLamp(12,4,1);
+ B(8,0,-6,4,1,4,'#e8c84a');B(8,1,-6,.4,3,.4,'#e84a4a');B(-9,0,-10,3,.8,3,'#d8b070');
+ const sw=o.sw||[0,0,0];swing(-6,-4,T,sw[0],0,'#e84a4a');swing(0,-4,T,sw[1],1.2,'#3aa65a');swing(6,-4,T,sw[2],2.4,'#f2c230')}
+const onSwing=(L,x,T,a,o={})=>{const ang=a*sin(T*2.6+(o.ph||0));const m=chain(M.T(x,6.2,-4),M.RX(ang),M.T(0,-4.2,0));const p=[m[12],m[13],m[14]];C(L,Object.assign({x:x,z:-4+sin(ang)*4.3,y:6.2-cos(ang)*4.3-.2,yaw:0,sit:1,scale:.65,lean:-ang*.6},o),T)};
+const S=[
+ [{noSplit:1,cam:[[[-3,5,12],[0,3,-3],50],[[-2,4.6,9.6],[0,3,-3],44]],env:(T)=>NB(T),draw:(T,u)=>{kg(T,{sw:[0,.15,0]});C(QOR,{x:-3,z:2,yaw:.5,scale:.9,face:'angry',aR:-2.2},T);C(KID,{x:1.6,z:3.4,yaw:-.4,scale:.65,face:'scared'},T)},ov:(T,u)=>{hookTitle(['QOROVUL AYTDI:','ARG‘IMCHOQNI TEBRATMA!'],u*.5+.35);hookPulse(T)},sfx:[[0,'hit'],[.1,'whoosh']]}],
+ [{noSplit:1,cam:[[[6,5,18],[0,2.6,6],46],[[4,4.6,15],[0,2.6,4],40]],env:(T)=>NB(T),draw:(T,u)=>{kg(T);C(KID,{x:0,z:lerp(14,4,u),yaw:PI,scale:.65,face:'scared',...run(T)},T)},ov:(T,u)=>bigTxt('UKAMNI OLISHGA KECHIKDIM',230,'#ffffff',u,58),sfx:[[0,'whoosh'],[.2,'step'],[.4,'step'],[.6,'step']]}],
+ [{noSplit:1,cam:[[[0,6,12],[0,3,-4],48],[[0,5,8],[0,3,-4],42]],env:(T)=>NB(T),draw:(T,u)=>{kg(T,{sw:[0,.25,0]})},ov:(T,u)=>bigTxt('FAQAT ARG‘IMCHOQ G‘ICHIRLARDI',230,'#ffe14d',u,54),sfx:[[0,'whoosh'],[.3,'slide'],[.7,'slide']]}],
+ [{noSplit:1,cam:[[[3,3.4,2],[0,2,-4],42],[[2.4,3.2,.6],[0,2,-4],36]],env:(T)=>NB(T),draw:(T,u)=>{kg(T,{sw:[0,.25,0]})},ov:(T,u)=>subPill(T,u),sfx:[[0,'slide'],[.5,'slide']]}],
+ [{noSplit:1,cam:[[[5,4,6],[0,2.6,-4],44],[[4,3.8,4.6],[0,2.6,-4],38]],env:(T)=>NB(T),draw:(T,u)=>{kg(T,{sw:[0,.3,0]});onSwing(KID,0,T,.3,{ph:1.2,face:'calm'})},ov:(T,u)=>bigTxt('ARG‘IMCHOQNI SEKIN TEBRATDIM',230,'#ffffff',u,54),sfx:[[0,'whoosh'],[.4,'slide']]}],
+ [{noSplit:1,cam:[[[7,4.6,4],[0,3,-4],44],[[6,4.4,2.6],[0,3,-4],38]],env:(T)=>RED(T),shake:.03,draw:(T,u)=>{kg(T,{sw:[0,.75,0]});onSwing(KID,0,T,.75,{ph:1.2,face:'shock',aL:-2.6,aR:-2.6})},ov:(T,u)=>bigTxt('KIMDIR ORQADAN ITARARDI!',230,'#ff2a2a',u,60),flash:(u)=>u<.06?.5:0,sfx:[[0,'stinger'],[.3,'slide'],[.6,'slide']]}],
+ [{noSplit:1,cam:[[[0,7,14],[0,3,-4],48],[[0,6,10],[0,3,-4],42]],env:(T)=>RED(T),draw:(T,u)=>{kg(T,{sw:[.7*ease(ramp(u,0,.4)),.75,.7*ease(ramp(u,.3,.7))]});onSwing(KID,0,T,.75,{ph:1.2,face:'shock'})},ov:(T,u)=>bigTxt('HAMMASI TEBRANA BOSHLADI!',230,'#ff2a2a',u,60),sfx:[[0,'slide'],[.3,'slide'],[.6,'heart']]}],
+ [{noSplit:1,cam:[[[8,5,14],[0,2.6,4],46],[[6,4.6,16],[0,2.6,8],42]],env:(T)=>NB(T),draw:(T,u)=>{kg(T,{sw:[.6,.6,.6]});const z=lerp(0,12,u);C(QOR,{x:-1,z:z,yaw:0,scale:.9,face:'shock',...run(T)},T);C(KID,{x:1,z:z+.6,yaw:0,scale:.65,face:'scared',...run(T+.3)},T)},ov:(T,u)=>bigTxt('QOROVUL MENI CHIQARDI',230,'#ffffff',u,60),sfx:[[0,'whoosh'],[.2,'step'],[.4,'step'],[.6,'step'],[.8,'door']]}],
+ [{at:0,cam:[[[5,6,10],[0,3,-3],46],[[4.4,5.6,8.6],[0,3,-3],40]],env:(T)=>E('warm',{fog:'#2a1a10',fogD:.01,amb:'#8a7060',sun:'#ffd8a0',lamp:'#ffc070',lampPos:[0,8,0]}),draw:(T,u)=>{kitchen({},T);C(ONA,{x:-2,z:-3,yaw:.4,scale:.9,face:'talk'},T);C(KID,{x:2,z:-1,yaw:-.8,scale:.65,face:'shock'},T)},ov:(T,u)=>bigTxt('UKANG BOG‘CHAGA BORMAGAN!',230,'#ffe14d',u,60),sfx:[[0,'stinger']]},
+  {at:.55,cam:[[[0,4.8,7],[0,3.2,-4],40],[[0,4.6,5],[0,3.2,-4],36]],env:(T)=>RED(T),shake:.04,draw:(T,u)=>{kg(T,{sw:[0,.4,0]});onSwing(GKID,0,T,.4,{ph:1.2,face:'evil'})},ov:(T,u)=>bigTxt('UNDA MEN KIMNI KUTDIM?',230,'#ff2a2a',u,62),flash:(u)=>u<.08?.6:0,sfx:[[0,'stinger'],[.1,'hit'],[.5,'drone']]}],
+ [{noSplit:1,cam:[[[0,4.6,5],[0,3.2,-4],36],[[0,4.6,5.4],[0,3.2,-4],37]],env:(T)=>RED(T),draw:(T,u)=>{kg(T,{sw:[0,.4,0]});onSwing(GKID,0,T,.4,{ph:1.2,face:'evil'})},ov:(T,u)=>ctaEnd(T,u,0,'Arg‘imchoqni tebratmoqchi bo‘lsangiz','Tebratmasangiz'),sfx:[[0,'whoosh'],[.25,'pop']]}],
+ [{noSplit:1,cam:[[[0,4.6,5.4],[0,3.2,-4],37],[[0,4.6,5.6],[0,3.2,-4],38]],env:(T)=>RED(T),draw:(T,u)=>{kg(T,{sw:[0,.4,0]});onSwing(GKID,0,T,.4,{ph:1.2,face:'evil'})},ov:(T,u)=>ctaEnd(T,u,1,'Arg‘imchoqni tebratmoqchi bo‘lsangiz','Tebratmasangiz'),sfx:[[0,'pop'],[.5,'click']]}],
+];
+boot({horror:1,global:wm,subY:.72,fovK:1.5});build(TIMINGDATA,S,{tail:1.5});
