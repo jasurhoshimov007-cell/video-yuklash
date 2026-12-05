@@ -18,6 +18,7 @@
 - Jumboq: `tmpl2d_quiz.js` + Sardor ovozi (`qvoice.py`, kerak bo'lsa `pad.py` bilan 30 s), `fin.sh`.
 - Har video navbatga qo'yilishidan oldin SKILL.md 3-bo'lim tekshiruvi + qc.py; `history.md` da "YANGI QOIDA" deb belgilanadi.
 - 2026-12-04: 3D detektiv TAJRIBA 3 kunga to'xtatildi (XATOLAR X16); TAJRIBA o'rniga 3D "SEN NIMA QILASAN" (izohga 1/2/3) va emoji multfilm varianti. Telegram'ga promo video fayl bilan (`-F video=@media/...`), raw URL'ni Telegram ololmaydi. Quiz shablonida uzun matn `fitTxt` bilan.
+- 2026-12-05: 2D quiz jumboq 3 kun yutqazdi (XATOLAR X17) — 3 jumboqdan kamida 1 tasi 3D formatda (namuna `examples/2026-12-06/v06_src.js`), 2D da 1-kadrda tuzoq javob. 3D render 2 parallel navbatda; commit va push ALOHIDA oddiy buyruqlar (murakkab sikl ruxsat tekshiruvida to'siladi). Kontakt-varaqda yotgan qahramon ko'rinmasa — karavotda o'tirgan poza.
 
 ## 0.0 YUKLASH JADVALI (egasi 2026-11-28, QAT'IY — boshqa bo'limlardan ustun)
 - Instagram'ga har kuni 05:00 dan 16:00 gacha (Toshkent) HAR SOATDA 1 TA Reels (kuniga 12 ta). Yuklashni rejali vazifaning soatlik qismi (`yukla.py`, HH:58 da) bajaradi.

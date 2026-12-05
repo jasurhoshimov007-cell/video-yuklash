@@ -43,6 +43,8 @@
 
 ## Bepul sovg'alar
 - 2026-11-22: AI bilan video yasash uchun 10 ta tayyor prompt (PDF)
+- 2026-11-28: 30 ta tayyor Reels hook (PDF)
+- 2026-12-05: 20 ta tayyor AI rasm prompti (PDF, 6 bet)
 
 ## Eslatmalar
 - 2026-11-23: Gemini TTS 429 ko'pincha DAQIQALIK limit (tts.py endi 65 s kutib qayta urinadi, faqat PerDay bo'lsa o'tkazadi). Kunlik limit ~8-9 so'rov/model; 08:00 UTC da tiklanadi.
@@ -532,3 +534,48 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 | 2026-12-04 | v02 qc FAIL LRA 2.4 (Sardor ovozi) | edge-tts bir tekis | vdyn.py v02 + fin.sh qayta mix | qc.py PASS |
 | 2026-12-04 | Telegram sendVideo raw.githubusercontent URL "failed to get HTTP URL content" | Telegram qisqa SHA URL'ni yuklay olmadi | fayl -F video=@ bilan yuklandi | ok:true |
 - Ish tarmog'i: claude/sweet-babbage-59j8dv (BAZA claude/sweet-babbage-adfy3c). Media SHA 2e69485.
+
+## STRATEG TAHLILI (2026-12-05, 17:00; Windsor) — 05.12 navbati 12/12 chiqdi (YANGI QOIDA)
+- 05-dekabr (yosh, 1-12 soat): QARSHI UYDAGI DERAZA 21.2k (18.0 s, skip 30%, 11 ulashish), DALADAGI CHIROQ 12.6k (18.3 s, skip 30%), GARAJ 8.4k (16.4 s), KARAVOT 4.3k (15.0 s), SPORT ZALI 3.3k, OXIRGI AVTOBUS (TAJRIBA) 2.7k — 40 izoh (kunning eng ko'p izohi), OSTONA 2.5k (16.4 s), EMOJI 2 2.5k (5 ulashish, 14 izoh), MUZ 1.8k (1 soatlik, skip 22%), 5 SOMSA 1.7k. Yutqazganlar: XO'ROZ TUXUMI 422 (skip 56%), 4 MUSHUK 340 (skip 52%).
+- 04.12 (1 kun+): OXIRGI PARTA 25.7k (19.2 s, skip 27%), OLOV 23.9k (18.7 s), QUDUQ 16.5k. 3D horror qoida formulasi barqaror o'smoqda (har kuni 2–3 ta 10k+).
+- Mediana (7 kun) ~2.5k. Ulashish 05.12: ~33 / ~62k = 0.05% (04.12: 0.03%); o'rt. tomosha ~13.7 s (04.12: ~14.2 s — 2D jumboqlar 9 s tortib tushirdi; horror o'rtachasi ~16 s). Nishon (>=1%, >=15 s): horrorda tomosha bor, ulashish hali juda past.
+- S5: 2D quiz jumboq 3 kun ketma-ket yutqazdi (skip 52–56%, tomosha 9 s) -> sabab: klassik/hammaga ma'lum savol + statik 2D boshlovchi, 1-kadrda sahna yo'q. Tuzatish: 3 jumboqdan 1 tasi 3D formatga (HAYDOVCHINING ISMI — avtobus TAJRIBA'si kabi, izohga ism = izoh signali), qolgan 2 tasi oila savoli + 1-kadrda tuzoq javob (16 daqiqa / 13 soat). Ertaga natija bo'yicha: 3D jumboq yutsa, hammasi 3D ga o'tadi.
+- S7 (5 kun): horror 07/09 va 15/16 eng kuchli (DALA 07, DERAZA/QUDUQ 09, PARTA 15, OLOV 16) -> ARAVACHA 05 (7-PALATA formulasi), DARYO 07, QORDAGI BOLA 09, SKELET 15, HOJATXONA 16.
+- Obunachi: 6184 (04.12: 5977, +207 — rekord kunlik o'sish). Izohlarga javob (A bo'limi): bugun 26 ta.
+## G'oliblar (qo'shimcha, 2026-12-05)
+| reel | format | hook | mavzu | chaqiriq | uzunlik | soat |
+|---|---|---|---|---|---|---|
+| OXIRGI PARTA 25.7k (19.2 s, skip 27%) | 3D horror qoida | "Ustoz aytdi: oxirgi partaga hech qachon o'tirma!" | maktab | OBUNA/LIKE + sinfdoshingga yubor | 32.3 s | 15 |
+| OLOV 23.9k (18.7 s) | 3D horror qoida | "Bobom aytardi: tog'da tunda begonaga olov berma!" | tog'/begona | OBUNA/LIKE | 32.5 s | 16 |
+| QARSHI UYDAGI DERAZA 21.2k (12 soatda) | 3D horror qoida | "Onam aytardi: ... derazaga qo'l silkitma!" | uy/qo'shni | OBUNA/LIKE + qo'shningga yubor | 33.5 s | 09 |
+| DALADAGI CHIROQ 12.6k | 3D horror qoida | "Bobom aytardi: tunda dalada chiroq ko'rsang, borma!" | qishloq | OBUNA/LIKE | 34.0 s | 07 |
+## Instagram (2026-12-05 tayyorlandi -> 2026-12-06 05:00-16:00, automation/queue/2026-12-06.json) — YANGI QOIDA
+| slot | id | nom | tur | format | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | BO'SH ARAVACHA (hamshira; oxirgi palatada men yotardim) | horror | 3D qoida | 34.0 s |
+| 06 | v02 | 4 TUXUM (4 daqiqa) | jumboq | quiz (oila, tuzoq javob) | 32.2 s |
+| 07 | v03 | DARYODA BALIQ TUTMA (bobom; bobong uyda uxlayapti) | horror | 3D qoida | 30.9 s |
+| 08 | v04 | CHODIR — SEN NIMA QILASAN (izohga 1/2/3) | TAJRIBA | 3D survival tanlov | 33.7 s |
+| 09 | v05 | QORDAGI BOLA (dadam; oynada "rahmat") | horror | 3D qoida | 34.7 s |
+| 10 | v06 | HAYDOVCHINING ISMI (sening isming) | jumboq | 3D jumboq (yangi) | 30.9 s |
+| 11 | v07 | TIKUV MASHINASI (onam; qora ko'ylakda ismim) | horror | 3D qoida | 32.5 s |
+| 12 | v08 | TUNGI QOROVUL QOIDALARI (izohga 1/2/3) | TAJRIBA | 3D qoidalar ro'yxati | 36.6 s |
+| 13 | v09 | BOG'CHADAGI ARG'IMCHOQ (qorovul; ukang bormagan) | horror | 3D qoida | 35.1 s |
+| 14 | v10 | DADAM NECHA SOAT UXLADI (1 soat) | jumboq | quiz (oila, tuzoq javob) | 33.8 s |
+| 15 | v11 | SKELET (ustoz; partamda do'ppim bilan) | horror | 3D qoida | 31.4 s |
+| 16 | v12 | HOVLIDAGI HOJATXONA (buvim; tomda qora odam) | horror | 3D qoida | 31.6 s |
+- Hammasi SKILL.md 3-bo'lim + kontakt-varaq (sh3.sh) + qc.py 12/12 PASS (langcheck ichida) + hookcheck 12/12 OK. "A yoki B", 2-qism, Telegram yo'q; tg_after=null. Ovoz: 3D (horror/TAJRIBA/v06) Gemini Algenib (tts.py, qisqalarida tempo.txt 0.94–0.97 + pad.py), 2D jumboq Sardor (qvoice.py QR=-3% + pad.py).
+- Yangi rekvizitlar (examples/2026-12-06/): aravacha (wchair), kasalxona koridori/palata, daryo+qarmoq+suvdan qo'l, qorli yo'l+qor yog'ishi, tikuv mashinasi+ko'ylak, bolalar maydonchasi+arg'imchoq (onSwing), skelet, hovli hojatxonasi, ochiq chodir, ombor+qoida kartasi (paper2 = fitTxt bilan).
+- Render: 2 ta parallel navbat (scratchpad lane.sh, flock), har 3D video ~2.5 daqiqa.
+## Telegram kanal (2026-12-05, shanba)
+- Promo: QARSHI UYDAGI DERAZA (bugungi eng yaxshi, 21.2k) sendVideo (fayl) + buyurtma tugmasi — OK.
+- Shanba sovg'asi: "20 ta tayyor AI rasm prompti" (6 bet PDF, sendDocument + muqova) — OK.
+- Story: "Telegram kanalimizda: bepul sovg'a — 20 ta AI rasm prompti" (create_story OK).
+- AI yangilik videolari QILINMADI (Reels ustuvor; TTS 10 so'rov Reels uchun).
+## Xatolar kitobi (davomi)
+| 2026-12-05 | 3D: yotgan qahramon karavotda ko'rinmadi, kamera palata devori ortida | lie() poza + kamera xona tashqarisida | yotgan o'rniga karavotda o'tirgan (sitb), kamera xona ichida old tomondan | sh3.sh kontakt-varaq |
+| 2026-12-05 | 3D: ochiq eshik/darvoza panellari kadrni to'sdi, kamera ob'ekt ichida (mashina oynasi, chodir) | kamera ob'ektga juda yaqin | kamera uzoqlashtirildi, darvoza olib tashlandi | kontakt-varaq (bir rangli kadr bo'lmasin) |
+| 2026-12-05 | sheet "cannot write empty image" (v06) | grep faqat funksiyaning 1-qatorini ko'chirdi -> JS sintaksis xatosi | namunadan funksiyalar python bilan to'liq kesib olindi | node render.js vNN sheet ERR yo'q |
+| 2026-12-05 | commit+push bitta murakkab buyruqda (sikl bilan) ruxsat tekshiruvida rad etildi | auto-mode klassifikatori | commit va push alohida oddiy buyruqlar | yukla.py item branch = sessiya tarmog'i |
+| 2026-12-05 | TTS ovozi 27–29 s (v03 v06 v11 v12) | qisqa matn | tempo.txt (0.94–0.97) + pad.py | qc uzunlik 30–40 s PASS |
+- Ish tarmog'i: claude/sweet-babbage-rba1ie (BAZA claude/sweet-babbage-59j8dv). Media SHA 1a3161f.

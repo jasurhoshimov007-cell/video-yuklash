@@ -1,7 +1,7 @@
 # XATOLAR va YUTUQLAR — @jasur.ai_ reels
 
 Har video yasashdan OLDIN o'qiladi. Har tahlildan KEYIN yangilanadi.
-Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–01.12, 190 reel).
+Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-05** (12.11–01.12, 190 reel).
 
 ## Asosiy ko'rsatkich (bazaviy chiziq)
 | Ko'rsatkich | Hozir (mediana) | Maqsad |
@@ -28,6 +28,7 @@ Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–
 - **X13. Hit jumboqning nusxasi.** "AHMADNING DADASI" = MALIKA savoli, faqat ism almashgan; "Faqat diqqatli/aqlli odamlar 5 soniyada topadi" hook'i qayta-qayta — 396, 522, 163 ko'rish. Har jumboq: YANGI savol + YANGI hook matni.
 - **X15. Ulashishga sabab yo'q (03.12).** 3D horror OBUNA/LIKE oxiri bilan: 7 videoda jami ~2 ulashish, 0–4 izoh. Caption 2-qatorida ham "[kimga]ga yubor 📤" bo'lsin; jumboqda javobni izohda so'rash.
 - **X16. Detektiv mantiq jumbog'i (04.12).** 93 va 2,1k ko'rish, skip 49–58% — "Detektiv bo'lsangiz"/"militsioner" hook'i tomoshabinni ushlamaydi. 3 kun to'xtatildi.
+- **X17. 2D quiz jumboq (03–05.12).** XO'ROZ 422, 4 MUSHUK 340, PAXTA 505 — skip 52–56%, tomosha 9 s; 3D horror o'sha kunlari 8–25k. Klassik/ma'lum savol + statik 2D boshlovchi ushlamaydi. 06.12 dan sinov: 1 jumboq 3D (HAYDOVCHI), 2 tasi 2D oila savoli + 1-kadrda tuzoq javob.
 - **X14. Profil kontentga mos emas.** Ism "AI Creator", bio AI haqida, kontent esa horror/jumboq → 29.11: 288k ko'rish → atigi 509 obunachi (0,18%). Profil: "Qo'rqinchli hikoyalar | Jumboqlar" (egasi Instagram ilovasida o'zgartiradi).
 
 ## ✅ YUTUQLAR — takrorla (yangi mavzu bilan)
@@ -45,11 +46,12 @@ Manba: Instagram statistikasi (Windsor). Oxirgi tahlil: **2026-12-01** (12.11–
 - **2026-12-02:** ✅ horror 2D ETALON o'rniga **3D blokli** (hitlar uslubi) — statistikaga ko'ra (X9). OBUNA/LIKE oxiri qoladi, lekin ≤4,5 s va sahna ustida (X10). 03.12 dagi 7 horror shu uslubda qayta yasaldi.
 
 ## 🚫 Ishlatilgan mavzular (qaytarma)
-7-palata, chiroq o'chirgan mashina, oshxonadan onam chaqirdi, ortiqcha piyola, 3-B sinf, 13-stol, 3-shkaf, shkaf 1 sm, tandir, tungi bozor, doska 23:00, darvoza soat 3, eshikni ochma (onam), oilaviy surat 5-kishi, ko'zgu ismni 3 marta, ko'zgudagi bola, yerto'la chirog'i, to'yxona bo'sh stul, to'yxonadan hech kim chiqmadi, lift 10/13-qavat, marshrutka 13-pul, 77-marshrutka, nonvoy, qo'g'irchoq, hushtak, maktab qo'ng'irog'i, taksi ko'zgu, qor odam, navigator mozor, poyezd 00:47, quti/kuryer, polizdagi qo'riqchi, zombi qishloq, mahalla chiroqlari, uchta eshik jumbog'i, tomdagi qadamlar / shiftdagi oyoq izlari (namuna, 01.12), to'xtagan soat 02:17, tumandagi qo'ylar, bo'sh beshik, yomg'irdagi mushuk, kechasi supurma, tut tagida uxlama, qora kitob (03.12), maktab koridori/CCTV bola, kechasi soch tarash, quduqdagi aks, o'zi yongan televizor, kechasi kir yoyish, oxirgi parta, tog'da begonaga olov (04.12); jumboq: paxta/temir, 28 kunli oylar, 2 ota 2 o'g'il; detektiv: qorda iz yo'q, 31-sentabr (04.12); karavot tagi, daladagi chiroq, qarshi uydagi deraza, sport zali to'pi, garajdagi mashina, ostona/kampir, muzlagan hovuz (05.12); jumboq: 5 somsa lagan, xo'roz tuxumi, 4 mushuk; tajriba: oxirgi avtobus (1/2/3), emoji Hali shoshma (05.12).
+7-palata, chiroq o'chirgan mashina, oshxonadan onam chaqirdi, ortiqcha piyola, 3-B sinf, 13-stol, 3-shkaf, shkaf 1 sm, tandir, tungi bozor, doska 23:00, darvoza soat 3, eshikni ochma (onam), oilaviy surat 5-kishi, ko'zgu ismni 3 marta, ko'zgudagi bola, yerto'la chirog'i, to'yxona bo'sh stul, to'yxonadan hech kim chiqmadi, lift 10/13-qavat, marshrutka 13-pul, 77-marshrutka, nonvoy, qo'g'irchoq, hushtak, maktab qo'ng'irog'i, taksi ko'zgu, qor odam, navigator mozor, poyezd 00:47, quti/kuryer, polizdagi qo'riqchi, zombi qishloq, mahalla chiroqlari, uchta eshik jumbog'i, tomdagi qadamlar / shiftdagi oyoq izlari (namuna, 01.12), to'xtagan soat 02:17, tumandagi qo'ylar, bo'sh beshik, yomg'irdagi mushuk, kechasi supurma, tut tagida uxlama, qora kitob (03.12), maktab koridori/CCTV bola, kechasi soch tarash, quduqdagi aks, o'zi yongan televizor, kechasi kir yoyish, oxirgi parta, tog'da begonaga olov (04.12); jumboq: paxta/temir, 28 kunli oylar, 2 ota 2 o'g'il; detektiv: qorda iz yo'q, 31-sentabr (04.12); karavot tagi, daladagi chiroq, qarshi uydagi deraza, sport zali to'pi, garajdagi mashina, ostona/kampir, muzlagan hovuz (05.12); jumboq: 5 somsa lagan, xo'roz tuxumi, 4 mushuk; tajriba: oxirgi avtobus (1/2/3), emoji Hali shoshma (05.12); bo'sh aravacha (kasalxona), daryoda baliq/oq qo'l, qorli yo'ldagi bola, tikuv mashinasi, bog'cha arg'imchog'i, biologiya skeleti, hovli hojatxonasi (06.12); jumboq: 4 tuxum, haydovchining ismi, budilnik 1 soat; tajriba: chodir (1/2/3), tungi qorovul 3 qoida (06.12).
 
 ## Jurnal
 | Sana | Reel | Eng yaxshi | Eng yomon | Yangi xulosa |
 |---|---|---|---|---|
+| 2026-12-05 | 12 | DERAZA 21.2k (12 soatda), PARTA 25.7k / OLOV 23.9k (1 kunda) | 4 MUSHUK 340, XO'ROZ 422 (skip 52–56%) | 3D horror qoida — asosiy g'olib (+207 obunachi); 2D jumboq X17 → 1 tasi 3D sinovda |
 | 2026-12-04 | 12 | QUDUQ 6.2k (15.6 s, skip 30%); TUT TAGIDA 2 kunda 8.9k | DETEKTIV 31-SENTABR 93 (skip 58%), PAXTA 351 (55%) | 3D horror barqaror; detektiv 3 kunga to'xtadi; klassik jumboq hook'i zaif → hikoyali savol |
 | 2026-12-03 | 12 (3D horror kuni) | TUT TAGIDA 3.6k (16 s, skip 28%) | KIM SINDIRDI 243 (skip 58%) | 3D horror tomosha 14.6–16 s (X9 ishladi), lekin ulashish ~0 → caption'ga "[kimga]ga yubor", detektiv TAJRIBA |
 | 2026-12-02 (kech) | 50 (5 kun) | Jumboq 273k, 7-PALATA 115k (3D) | Ertangi 2D horror: 12 s tomosha, 8 s qora oxir | X9–X14; 03.12: 7 horror 3D, v02 yangi jumboq |
