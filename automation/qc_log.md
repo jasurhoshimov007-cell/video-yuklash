@@ -31,3 +31,5 @@
 - 2026-12-03 v11: til/matn: v11 XATO | uzbek | boshi mos: 0.0 |
 - 2026-12-03 v12: til/matn: v12 XATO | uzbek | boshi mos: 0.0 |
 - 2026-12-04 (05.12 navbati): v01–v12 qc.py 12/12 PASS (v02 birinchi urinishda LRA 2.4 FAIL -> vdyn.py bilan tuzatildi), hookcheck 12/12 OK
+- 2026-12-06 v03: ovoz bir tekis (LRA 2.8): matnda pauza '...', undov/so'roq, kulminatsiya oldidan jimlik qo'shing
+- 2026-12-06 v07: ovoz bir tekis (LRA 2.5): matnda pauza '...', undov/so'roq, kulminatsiya oldidan jimlik qo'shing
