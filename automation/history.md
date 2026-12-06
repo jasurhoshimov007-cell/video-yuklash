@@ -579,3 +579,45 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 | 2026-12-05 | commit+push bitta murakkab buyruqda (sikl bilan) ruxsat tekshiruvida rad etildi | auto-mode klassifikatori | commit va push alohida oddiy buyruqlar | yukla.py item branch = sessiya tarmog'i |
 | 2026-12-05 | TTS ovozi 27–29 s (v03 v06 v11 v12) | qisqa matn | tempo.txt (0.94–0.97) + pad.py | qc uzunlik 30–40 s PASS |
 - Ish tarmog'i: claude/sweet-babbage-rba1ie (BAZA claude/sweet-babbage-59j8dv). Media SHA 1a3161f.
+
+## STRATEG TAHLILI (2026-12-06, 17:00; Windsor) — 06.12 navbati 12/12 chiqdi (YANGI QOIDA)
+- 06-dekabr (yosh, 1-12 soat): DARYODA BALIQ TUTMA 20.3k (19.9 s, skip 26%, 10 ulashish), QORDAGI BOLA 19.4k (18.2 s, skip 30%), HAYDOVCHINING ISMI (3D jumboq) 13.7k (17.2 s, skip 29%, 59 ulashish = 0.43%, 125 izoh — kunning eng ko'p izohi), ARG'IMCHOQ 5.9k (18.4 s), ARAVACHA 5.5k (17.7 s), CHODIR (TAJRIBA) 3.5k — 92 izoh, 16 ulashish (0.46%), QOROVUL QOIDALARI 2.7k, SKELET 2.5k, TIKUV 2.4k, 4 TUXUM 2.3k, HOJATXONA 2.0k (1 soatlik). Yutqazgan: BUDILNIK (2D quiz) 356 (skip 48%, 10.7 s).
+- 05.12 (1 kun+): QARSHI UYDAGI DERAZA 25.5k, GARAJ 20.7k, DALA 16.1k; 04.12: PARTA 28.1k, OLOV 24.8k.
+- Mediana (06.12) ~3.0k. G'oliblar (>=2x): DARYO, QORDAGI BOLA, HAYDOVCHI. Ulashish 06.12: ~104 / ~80.6k = 0.13% (05.12: 0.05%); o'rt. tomosha ~15.4 s (05.12: ~13.7 s). Nishon (>=1%, >=15 s): tomosha nishonda, ulashish hali past, lekin 3D jumboq/TAJRIBA ulashishni 0.4–0.5% ga ko'tardi.
+- S5: 2D quiz 4-kun yutqazdi (BUDILNIK 356, skip 48%) -> 2D quiz TO'XTATILDI; 07.12 dan 3 jumboq HAMMASI 3D "diqqat tuzog'i" formatida (HAYDOVCHI formulasi: savol ichida javob, 3 variant, 5 s sanoq, "izohga yoz"). "Sen nima qilasan" (izohga 1/2/3) izoh mashinasi (52, 92 izoh) -> TAJRIBA 1 sifatida davom; TAJRIBA 2 yangi: 3D XOTIRA TESTI (nima yo'qoldi).
+- S7 (6 kun): horror 05/07/09 va 15/16 kuchli (DARYO 07, QOR BOLA 09); 3D jumboq 10:00 da 13.7k -> 07.12: horror 05/07/09/11/13/15/16, 3D jumboq 06/10/14, TAJRIBA 08/12.
+- Obunachi: 6326 (05.12: 6184, +142). Izohlarga javob (A bo'limi): bugun 42 ta.
+## G'oliblar (qo'shimcha, 2026-12-06)
+| reel | format | hook | mavzu | chaqiriq | uzunlik | soat |
+|---|---|---|---|---|---|---|
+| DARYODA BALIQ TUTMA 20.3k (19.9 s, skip 26%) | 3D horror qoida | "Bobom aytardi: tunda daryoda baliq tutma!" | qishloq/bobo, soxta bobo twist | OBUNA/LIKE + baliqchi do'stingga yubor | 30.9 s | 07 |
+| QORDAGI BOLA 19.4k (18.2 s) | 3D horror qoida | "Dadam aytardi: qorli yo'lda turgan bolani mashinaga olma!" | yo'l/qish | OBUNA/LIKE + dadangga yubor | 34.7 s | 09 |
+| HAYDOVCHINING ISMI 13.7k (59 ulashish, 125 izoh) | 3D jumboq (diqqat tuzog'i) | "Haydovchining ismi nima?" | avtobus | ismingni izohga yoz + do'stingga yubor | 30.9 s | 10 |
+## Instagram (2026-12-06 tayyorlandi -> 2026-12-07 05:00-16:00, automation/queue/2026-12-07.json) — YANGI QOIDA
+| slot | id | nom | tur | format | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | ESKI KO'PRIK (bobom; ko'prik 10 yil oldin qulagan) | horror | 3D qoida | 32.3 s |
+| 06 | v02 | POYGA (2-ni quvib o'tding -> 2-o'rin) | jumboq | 3D diqqat tuzog'i | 32.5 s |
+| 07 | v03 | QIZIL HAMYON (akam; uxlayotgan suratim; yostiqda hamyon) | horror | 3D qoida | 32.6 s |
+| 08 | v04 | ONANG ESHIKDA — SEN NIMA QILASAN (izohga 1/2/3) | TAJRIBA | 3D survival tanlov | 38.2 s |
+| 09 | v05 | ISMINGNI CHAQIRSA (buvim; orqangda kimdir) | horror | 3D qoida | 34.6 s |
+| 10 | v06 | DILSHODNING ONASI (3-o'g'il = Dilshod) | jumboq | 3D diqqat tuzog'i | 31.8 s |
+| 11 | v07 | KUTUBXONA (ustoz; kampir 30 yil oldin o'lgan) | horror | 3D qoida | 32.3 s |
+| 12 | v08 | XOTIRA TESTI (buvimning mehmonxonasi; soat yo'qoldi) | TAJRIBA | 3D xotira testi (yangi) | 31.8 s |
+| 13 | v09 | MAHALLA DO'KONI (dadam; 20 yildan beri yopiq) | horror | 3D qoida | 31.3 s |
+| 14 | v10 | BITTA GUGURT (avval gugurtni yoqasan) | jumboq | 3D diqqat tuzog'i | 31.8 s |
+| 15 | v11 | MUZLATGICH (onam; harflar: ORQANGDA) | horror | 3D qoida | 31.2 s |
+| 16 | v12 | ESKI TELEFON (opam; o'z ovozim; telefon ulanmagan) | horror | 3D qoida | 33.1 s |
+- Hammasi SKILL.md 3-bo'lim + kontakt-varaq (sh3.sh) + qc.py PASS (langcheck ichida) + hookcheck OK. "A yoki B", 2-qism, Telegram yo'q; tg_after=null. Ovoz: Gemini Algenib (tts.py; v12 kunlik limit sabab gemini-2.5-flash-preview-tts, o'sha ovoz), qisqalarida tempo.txt/pad.py. 2D quiz ishlatilmadi.
+- Manbalar: examples/2026-12-07/ (v01..v12_src.js, scripts.json). Yangi rekvizitlar: yog'och ko'prik, qizil hamyon, eshik orti qora o'tish, stadion yo'lagi (yuguruvchilar), mahalla do'koni (ichi/tashqi, taxtalangan), muzlatgich (eshik, ichki yorug'lik, magnit harflar), eski telefon + trubka, devor soati, sham/pechka/gugurt.
+## Telegram kanal (2026-12-06, yakshanba)
+- Promo: DARYODA BALIQ TUTMA (bugungi eng yaxshi, 20.3k) sendVideo (fayl) + buyurtma tugmasi — OK.
+- Yakshanba so'rovnomasi: "Qaysi qo'rqinchli joy haqida hikoya xohlaysiz?" (Maktab / Kasalxona / Qishloq / Shahar ko'chasi) — OK.
+- "Haftaning top AI vositasi" QILINMADI (Reels ustuvor; rasmiy manba tekshiruvi vaqt oladi).
+## Xatolar kitobi (davomi)
+| 2026-12-06 | v03, v07 qc FAIL LRA 2.5–2.8 | vdyn.py render oldidan ishga tushirilmagan | vdyn.py + mix.py + mux + loud.sh qayta (render shart emas) | qc.py PASS |
+| 2026-12-06 | v05 timing: 9 so'zli gap 0.65 s ga tushdi (subtitr/sahna siljigan) | prep.py jimlik bo'yicha bo'linishi xato | fixtiming.redo bilan chegaralar qo'lda; qc.py ga avtomatik "timing" tekshiruvi qo'shildi (so'z/s < 0.15 -> FAIL) | qc.py |
+| 2026-12-06 | render navbati 10 daqiqa turib qoldi | `sh -c 'while pgrep -f "lane.sh ..."'` o'z buyruq satrini topdi (cheksiz kutish) | navbat to'g'ridan-to'g'ri `./lane.sh vA vB` bilan, pgrep bilan kutish YO'Q | mk_vNN.out |
+| 2026-12-06 | v04 sheet "msg.forEach is not a function" | phoneUI ga satr berildi, massiv kerak | phoneUI(T,u,['1-qator','2-qator'],...) | sh3.sh ERR yo'q |
+| 2026-12-06 | 3D: qahramon stol/stul ortida yashirindi (kutubxona, do'kon) | kamera balandligi past, stol baland | stol 2 ga pasaytirildi, stul olib tashlandi, qahramon stol yonida | kontakt-varaq |
+- Ish tarmog'i: claude/sweet-babbage-f729s5 (BAZA claude/sweet-babbage-rba1ie). Media SHA bddd5f8.

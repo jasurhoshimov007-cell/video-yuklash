@@ -27,6 +27,11 @@ for v in sys.argv[1:]:
     if (W,H)!=(1080,1920): P.append(f"o'lcham {W}x{H} (1080x1920 kerak)")
     if br<2_500_000: P.append(f"bitreyt {br/1e6:.1f} Mbit/s (>=2.5 kerak, crf<=23)")
     if not has_a: P.append("ovoz yo'q")
+    # 2026-12-06: prep.py gap bo'linishi xatosi (v05: 9 so'zli gap 0.65 s ga tushdi -> subtitr va sahna noto'g'ri). fixtiming.py bilan tuzating.
+    if os.path.exists(f'{v}/timing.json'):
+        for i,l in enumerate(json.load(open(f'{v}/timing.json'))['lines']):
+            n=len(l['text'].split());dd=l['t1']-l['t0']
+            if n>=4 and dd/n<0.15: P.append(f"timing: {i}-gap {n} so'z {dd:.2f} s ga tushgan (prep bo'linishi xato): fixtiming.py bilan chegarani tuzating")
     else:
         li,lra,lo,hi=audio_stats(f)
         if not -16<=li<=-12: P.append(f"balandlik {li} LUFS (-14 atrofida bo'lsin)")
