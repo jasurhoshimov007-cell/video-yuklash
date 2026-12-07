@@ -621,3 +621,42 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 | 2026-12-06 | v04 sheet "msg.forEach is not a function" | phoneUI ga satr berildi, massiv kerak | phoneUI(T,u,['1-qator','2-qator'],...) | sh3.sh ERR yo'q |
 | 2026-12-06 | 3D: qahramon stol/stul ortida yashirindi (kutubxona, do'kon) | kamera balandligi past, stol baland | stol 2 ga pasaytirildi, stul olib tashlandi, qahramon stol yonida | kontakt-varaq |
 - Ish tarmog'i: claude/sweet-babbage-f729s5 (BAZA claude/sweet-babbage-rba1ie). Media SHA bddd5f8.
+
+## STRATEG TAHLILI (2026-12-07, 17:00; Windsor) — 07.12 navbati 12/12 chiqdi (YANGI QOIDA)
+- 07-dekabr (yosh, 1-12 soat): ISMINGNI CHAQIRSA 14.3k (17.4 s, skip 30%, 11 ulashish), ESKI KO'PRIK 7.0k (17.7 s, skip 27%), DILSHODNING ONASI (3D jumboq) 4.6k (16.8 s, 9 ulashish, 75 izoh), XOTIRA TESTI (TAJRIBA) 3.8k (54 izoh, 0 ulashish), GUGURT 2.8k (8 ulashish = 0.29%), DO'KON 2.7k, HAMYON 2.7k, ONANG ESHIKDA (TAJRIBA) 2.5k (33 izoh), MUZLATGICH 2.4k, POYGA 2.3k, KUTUBXONA 2.2k (skip 40%, 12.0 s), ESKI TELEFON 1.4k (1 soatlik).
+- 06.12 (1 kun+): QORDAGI BOLA 24.3k, DARYO 22.1k, HAYDOVCHI 16.4k (88 ulashish, 167 izoh), ARG'IMCHOQ 10.4k.
+- Mediana (07.12) ~2.7k. G'oliblar (>=2x): ISMINGNI CHAQIRSA (5.3x), ESKI KO'PRIK (2.6x). Yutqazgan (<0.5x yoki skip>45%): yo'q. Ulashish 07.12: 38 / ~48.5k = 0.08% (06.12: 0.13%); o'rt. tomosha ~14.4 s (06.12: 15.4 s) — nishon (>=1%, >=15 s) bajarilmadi.
+- S5: KUTUBXONA (skip 40%, 12 s) — hook vizual emas ("qo'ng'iroqdan keyin qolma"); 3D jumboqlar 2.3–4.6k (HAYDOVCHI 13.7k dan past): POYGA/GUGURT savoli ma'lum va oila/qishloq hissi yo'q; eng yaxshisi DILSHOD (oila). Tuzatish 08.12: hook'lar aniq ob'ekt + joy (velosiped, haykal, tovuqxona, hammom, pianino, tegirmon, darvozadagi it), jumboqlar oila/qishloq sahnasida (cho'pon qo'ylari, buvining dorisi, qishloq uylari), xotira testi 2 ta ob'ekt yorlig'i bilan.
+- S7 (7 kun): 09:00 horror 3 kun ketma-ket eng kuchli (QORDAGI BOLA, ISMINGNI), 05/07 ham yaxshi -> 08.12: eng kuchli horror (HAYKAL) 09 da, VELOSIPED 05, KUCHUK 07.
+- Obunachi: 6465 (06.12: 6326, +139). Izohlarga javob (A bo'limi): bugun 62 ta.
+## G'oliblar (qo'shimcha, 2026-12-07)
+| reel | format | hook | mavzu | chaqiriq | uzunlik | soat |
+|---|---|---|---|---|---|---|
+| ISMINGNI CHAQIRSA 14.3k (17.4 s, skip 30%) | 3D horror qoida | "Buvim aytardi: kechasi ismingni chaqirishsa, qayrilma!" | buvi/ko'cha | OBUNA/LIKE + buvingga yubor | 34.6 s | 09 |
+| ESKI KO'PRIK 7.0k (17.7 s, skip 27%) | 3D horror qoida | "Bobom aytardi: tunda eski ko'prikda orqangga qarama!" | qishloq/bobo | OBUNA/LIKE | 32.3 s | 05 |
+## Instagram (2026-12-07 tayyorlandi -> 2026-12-08 05:00-16:00, automation/queue/2026-12-08.json) — YANGI QOIDA
+| slot | id | nom | tur | format | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | VELOSIPED (dadam; velosiped uyda edi) | horror | 3D qoida | 32.7 s |
+| 06 | v02 | 15 QO'Y (9 tasi qoldi) | jumboq | 3D diqqat tuzog'i | 35.8 s |
+| 07 | v03 | DARVOZADAGI KUCHUK (bobom; ikki oyoqqa turdi) | horror | 3D qoida | 31.9 s |
+| 08 | v04 | ORQA O'RINDIQ — SEN NIMA QILASAN (izohga 1/2/3) | TAJRIBA | 3D survival tanlov | 39.5 s |
+| 09 | v05 | MAKTAB HAYKALI (ustoz; hech qachon bo'lmagan) | horror | 3D qoida | 37.3 s |
+| 10 | v06 | 3 TA DORI (60 daqiqa) | jumboq | 3D diqqat tuzog'i | 36.9 s |
+| 11 | v07 | TOVUQXONA (buvim; ko'zlari qizil kampir) | horror | 3D qoida | 31.5 s |
+| 12 | v08 | DIQQAT TESTI 2 (oshxona; olma) | TAJRIBA | 3D xotira testi | 31.9 s |
+| 13 | v09 | HOVLIDAGI HAMMOM (onam; suv quvuri yo'q) | horror | 3D qoida | 32.1 s |
+| 14 | v10 | ISSIQXONA (shisha) | jumboq | 3D diqqat tuzog'i | 31.7 s |
+| 15 | v11 | PIANINO (ustoza; ichi bo'm-bo'sh) | horror | 3D qoida | 32.8 s |
+| 16 | v12 | ESKI TEGIRMON (amakim; eshik oldida issiq non) | horror | 3D qoida | 35.5 s |
+- Hammasi SKILL.md 3-bo'lim + kontakt-varaq (sh3.sh) + qc.py 12/12 PASS (langcheck ichida) + hookcheck 12/12 OK. "A yoki B", 2-qism, Telegram yo'q; tg_after=null. Ovoz: Gemini Algenib (tts.py; v12 gemini-2.5-flash-preview-tts, o'sha ovoz).
+- Manbalar: examples/2026-12-08/ (v01..v12_src.js, scripts.json). Yangi rekvizitlar h3d.js da: velosiped+fonar nuri, dala yo'li, tosh haykal (STONE), tovuqxona+tovuq+tuxum, pianino+notalar, suv tegirmoni (aylanuvchi g'ildirak), hovli hammomi+bug', mashina kabinasi (tomsiz), cho'l yo'li, yoqilg'i shoxobchasi, rangli uylar, issiqxona, bo'ri, panjara; 3D jumboq yordamchilari qOpts/qBadge/qNote/qEnd/qAsk/emo.
+## Telegram kanal (2026-12-07, dushanba)
+- Promo: ISMINGNI CHAQIRSA (bugungi eng yaxshi, 14.3k) sendVideo (fayl) + buyurtma tugmasi — OK. Story: "Telegram kanalimizda: bugungi top video — Ismingni chaqirishsa" (create_story OK).
+- AI yangilik videolari QILINMADI (Reels ustuvor; TTS limiti Reels uchun).
+## Xatolar kitobi (davomi)
+| 2026-12-07 | 07.12 manbalari (examples/2026-12-07/vNN_src.js) repoga tushmagan | automation/.gitignore dagi `v[0-9][0-9]_src.js` naqshi examples/ ichidagi fayllarni ham yutdi | naqshlar "/" bilan ildizga bog'landi (`/v[0-9][0-9]_src.js`) | `git check-ignore examples/<sana>/v01_src.js` bo'sh |
+| 2026-12-07 | sheet "abs is not defined" (v03) | h3d.js yangi rekvizitda `abs` ishlatildi, lib.js da yo'q | h3d.js: `const abs=Math.abs` | sh3.sh ERR yo'q |
+| 2026-12-07 | v04/v06/v08 timing: gap bo'linishi xato (3 so'zli gap 0.14–0.7 s) | prep.py jimlik bo'yicha bo'linishi | `gaps.py vNN` (jimliklar ro'yxati) + fixtiming.redo bilan chegaralar | qc.py timing PASS |
+| 2026-12-07 | 3D: kamera hovli/maktab old devori ortida (kadrda faqat devor), qahramon stol/pianino ortida | kamera devor tashqarisida; obyekt balandligi qahramondan baland | kamera devor ichida, qahramon obyekt yonida | kontakt-varaq |
+- Ish tarmog'i: claude/sweet-babbage-wv4mrs (BAZA claude/sweet-babbage-f729s5). Media SHA ccb7c06 (story 754ef3d).
