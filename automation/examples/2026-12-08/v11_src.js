@@ -1,0 +1,23 @@
+// PIANINO — ustoza: kechasi musiqa xonasidagi pianinoni chalma; o'zi chaladi; qora libosli qiz; ertalab: pianinoning ichi bo'm-bo'sh
+const NB=(T,o={})=>E('night',Object.assign({fog:'#141a30',fogD:.01,amb:'#7a84a8',sun:'#9aa4c8',lamp:'#ffe0a0',lampPos:[0,9,2]},o));
+const FL=(T)=>E('night',{fog:'#141a30',fogD:.012,amb:noise1(T*9)>0?'#8a94b8':'#2a3048',sun:'#9aa4c8',lamp:noise1(T*9)>0?'#ffe0a0':'#101010',lampPos:[0,9,2]});
+const RED=(T,o={})=>E('red',Object.assign({fog:'#1a080c',fogD:.012,amb:'#a85058',sun:'#c05058',lampPos:[0,8,2],lamp:noise1(T*8)>-.3?'#c02828':'#401010'},o));
+const DAY=(T)=>E('warm',{fog:'#f6d9a8',fogD:.006});
+const QIZ={...GHGIRL,shirt:'#0c0c10',dress:'#0c0c10',skin:'#c8c0b8',longhair:'#050505'};
+function mroom(T,o={}){room({W:24,D:22,H:11,wall:'#7a5a6a',wall2:'#6a4a5a',floor:'#5a3a24'});win(-11.7,5,-3,PI/2,4,4,o.day?'#bfe6ff':'#1a2850',o.day?.9:.3);for(let i=0;i<3;i++)chair(-5+i*5,6,PI);B(0,4,-10.7,8,3,.2,'#1e3a2a');for(let i=0;i<5;i++)B(-3+i*1.5,5.6-i%2*.6,-10.55,.4,.5,.05,'#f2f2f2',.4);piano(2,-7,0,T,{play:o.play,open:o.open});if(o.open)B(2,3.4,-6.2,5.4,2.2,.2,'#050505')}
+const USTOZA2={...USTOZA};
+const S=[
+ [{noSplit:1,cam:[[[-4,6,8],[1,3.6,-5],50],[[-3.4,5.6,6.6],[1,3.6,-5],46]],env:(T)=>NB(T),draw:(T,u)=>{mroom(T);C(USTOZA2,{x:-2,z:-3,yaw:.5,scale:.85,face:'angry',aR:-2.2},T);C(KID,{x:-4.6,z:0,yaw:.6,scale:.65,face:'scared'},T)},ov:(T,u)=>{hookTitle(['USTOZA AYTDI:','PIANINONI CHALMA!'],u*.5+.35);hookPulse(T)},sfx:[[0,'hit'],[.1,'whoosh']]}],
+ [{noSplit:1,cam:[[[8,7,8],[0,3,-3],46],[[7,6.4,6.6],[0,3,-3],42]],env:(T)=>NB(T),draw:(T,u)=>{mroom(T);C(KID,{x:-2,z:1,yaw:.6,scale:.65,face:'calm',...walk(T)},T)},ov:(T,u)=>bigTxt('KONSERTGA TAYYORLANDIM',230,'#ffffff',u,60),sfx:[[0,'whoosh'],[.4,'bell']]}],
+ [{noSplit:1,cam:[[[5,5,2],[2,3.4,-7],44],[[4.4,4.6,1],[2,3.6,-7],38]],env:(T)=>NB(T),draw:(T,u)=>{mroom(T)},ov:(T,u)=>bigTxt('ESKI QORA PIANINO...',230,'#ffe14d',u,64),sfx:[[0,'whoosh'],[.5,'drone']]}],
+ [{noSplit:1,cam:[[[4.4,4.6,1],[2,3.6,-7],38],[[4,4.4,0],[2,3.6,-7],34]],env:(T)=>NB(T),draw:(T,u)=>{mroom(T)},ov:(T,u)=>subPill(T,u),sfx:[[0,'whoosh'],[.4,'heart']]}],
+ [{noSplit:1,cam:[[[-2,5,0],[2,3,-6],42],[[-1.4,4.8,-1],[2,3,-6],36]],env:(T)=>NB(T),draw:(T,u)=>{mroom(T,{play:u>.3});C(KID,{x:1.6,z:-3,yaw:PI-.2,scale:.65,face:u>.3?'shock':'calm',aR:-1.4},T)},ov:(T,u)=>{if(u>.3)notes(T,u,W2/2,640);bigTxt('O‘ZI CHALA BOSHLADI!',230,'#ffe14d',u,64)},sfx:[[0,'click'],[.3,'stinger']]}],
+ [{noSplit:1,cam:[[[8,6,4],[2,3,-6],46],[[7,5.6,3],[2,3,-6],42]],env:FL,shake:.03,draw:(T,u)=>{mroom(T,{play:1});C(KID,{x:-1,z:-1,yaw:PI+.6,scale:.65,face:'shock'},T)},ov:(T,u)=>{notes(T*2,u,W2/2,640);bigTxt('CHIROQLAR O‘CHIB-YONDI',230,'#ffffff',u,60)},sfx:[[0,'whoosh'],[.3,'click'],[.6,'click']]}],
+ [{noSplit:1,cam:[[[3,6,3],[-1.4,3.8,-5.6],46],[[2.4,5.6,2],[-1.4,4,-5.6],40]],env:(T)=>RED(T),shake:.04,draw:(T,u)=>{mroom(T,{play:1});C(QIZ,{x:-2.4,z:-5.2,yaw:.5,scale:.75,face:'evil'},T)},ov:(T,u)=>{notes(T*2,u,W2/2,640);bigTxt('PIANINO ORTIDA QIZ!',230,'#ff2a2a',u,64)},flash:(u)=>u<.08?.6:0,sfx:[[0,'stinger'],[.1,'hit'],[.5,'drone']]}],
+ [{noSplit:1,cam:[[[0,5.4,-1],[-2.4,4,-5.2],40],[[-.4,5.2,-2],[-2.4,4.2,-5.2],34]],env:(T)=>RED(T),draw:(T,u)=>{mroom(T,{play:1});C(QIZ,{x:-2.4,z:-5.2,yaw:.5,scale:.75,face:'smirk'},T)},ov:(T,u)=>{notes(T*2,u,W2/2,640);bigTxt('“TO‘XTAMA!”',230,'#ffffff',u,70)},sfx:[[0,'whoosh'],[.3,'drone']]}],
+ [{at:0,cam:[[[6,6,4],[2,3,-6],44],[[5,5.6,3],[2,3,-6],40]],env:DAY,draw:(T,u)=>{mroom(T,{day:1,open:1});C(USTOZA2,{x:5,z:-4,yaw:-.6,scale:.85,face:'calm',aR:-1.8},T);C(KID,{x:-1,z:-2,yaw:.6,scale:.65,face:'shock'},T)},ov:(T,u)=>bigTxt('ERTALAB USTOZA KO‘RSATDI',230,'#ffe14d',u,58),sfx:[[0,'whoosh'],[.4,'ding']]},
+  {at:.55,cam:[[[2,6,-2],[2,3.4,-7],42],[[2,5.6,-3],[2,3.4,-7],36]],env:(T)=>RED(T),shake:.03,draw:(T,u)=>{mroom(T,{open:1})},ov:(T,u)=>bigTxt('ICHI BO‘M-BO‘SH EDI!',230,'#ff2a2a',u,64),flash:(u)=>u<.08?.6:0,sfx:[[0,'stinger'],[.1,'hit']]}],
+ [{noSplit:1,cam:[[[3,6,3],[-1.2,3.8,-5.6],46],[[2.8,6,2.6],[-1.2,3.8,-5.6],44]],env:(T)=>RED(T),draw:(T,u)=>{mroom(T,{play:1});C(QIZ,{x:-2.4,z:-5.2,yaw:.5,scale:.75,face:'evil'},T)},ov:(T,u)=>ctaEnd(T,u,0,'Pianino chalmoqchi bo‘lsangiz','Chalmasangiz'),sfx:[[0,'whoosh'],[.25,'pop']]}],
+ [{noSplit:1,cam:[[[2.8,6,2.6],[-1.2,3.8,-5.6],44],[[2.7,6,2.4],[-1.2,3.8,-5.6],43]],env:(T)=>RED(T),draw:(T,u)=>{mroom(T,{play:1});C(QIZ,{x:-2.4,z:-5.2,yaw:.5,scale:.75,face:'evil'},T)},ov:(T,u)=>ctaEnd(T,u,1,'Pianino chalmoqchi bo‘lsangiz','Chalmasangiz'),sfx:[[0,'pop'],[.5,'click']]}],
+];
+boot({horror:1,global:wm,subY:.72,fovK:1.5});build(TIMINGDATA,S,{tail:1.5});

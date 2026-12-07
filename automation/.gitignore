@@ -1,12 +1,14 @@
 # Kunlik qurilish fayllari (tayyor videolar media/ da, manbalar examples/<sana>/ da saqlanadi)
-final_v*.mp4
-r_v*.log
-story.jpg
-v[0-9][0-9].js
-v[0-9][0-9]_src.js
-v[0-9][0-9]/
-mk_v*.out
-tts.log
-skip_*
-waited_*
+# 2026-12-07: naqshlar "/" bilan bog'landi — avval examples/<sana>/vNN_src.js ham e'tiborsiz qolib, 07.12 manbalari yo'qolgan edi.
+/final_v*.mp4
+/r_v*.log
+/story.jpg
+/v[0-9][0-9].js
+/v[0-9][0-9]_src.js
+/v[0-9][0-9]/
+/mk_v*.out
+/tts.log
+/skip_*
+/waited_*
+/qc*.out
 __pycache__/
