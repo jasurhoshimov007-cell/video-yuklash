@@ -12,3 +12,4 @@
 /waited_*
 /qc*.out
 __pycache__/
+/lane*.out
