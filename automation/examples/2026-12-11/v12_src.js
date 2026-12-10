@@ -1,0 +1,25 @@
+// SHOXOBCHA — dadam: tunda cho'ldagi yoqilg'i shoxobchasida to'xtama; kassada oppoq yuzli odam "qaytib ketishni xohlaysizmi?"; orqada faqat qum
+const NB=(T,o={})=>E('night',Object.assign({fog:'#0c1426',fogD:.012,amb:'#6a7aa8',sun:'#8a9ac8',lamp:'#cfe0ff',lampPos:[0,8,2]},o));
+const RED=(T,o={})=>E('red',Object.assign({fog:'#1a080c',fogD:.014,amb:'#a85058',sun:'#c05058',lampPos:[0,8,0],lamp:noise1(T*8)>-.3?'#c02828':'#401010'},o));
+const LIT=(T)=>E('night',{fog:'#141a30',fogD:.01,amb:'#9aa8d0',sun:'#c8d0f0',lamp:'#fff2c0',lampPos:[0,8,10]});
+const WHITE={...LK.man,skin:'#f4f4f8',shirt:'#c02020',pants:'#1a1a1a',hair:'#101010',eyeGlow:'#101010'};
+const KIDB={...KID};
+function inCar(T,o={}){desert(T,o.stop?0:1);cabin(T);C(DADA,{x:-1.2,z:1.4,y:2.5,yaw:0,sit:1,scale:.8,face:o.df||'calm',aL:-1.3,aR:-1.3},T);C(KIDB,{x:1.2,z:1.4,y:2.5,yaw:0,sit:1,scale:.68,face:o.kf||'calm'},T)}
+function stn(T,on=1){desert(T,0);station(0,6,on);B(8,0,0.2,.1,.1,.1,'#000')}
+function gauge(T,u,v){ctx.save();ctx.translate(W2/2,560);ctx.globalAlpha=ease(clamp(u*4,0,1));pill(0,0,360,120,'rgba(0,0,0,.75)',30);txt('⛽',-120,4,60,'#fff',0);ctx.fillStyle='#333';ctx.fillRect(-60,-16,200,32);ctx.fillStyle=v<.2?'#ff2a2a':'#22c55e';ctx.fillRect(-60,-16,200*v,32);ctx.restore()}
+const S=[
+ [{noSplit:1,cam:[[[4,6,27],[0,3,10],50],[[3.4,5.6,25],[0,3,10],46]],env:(T)=>NB(T),draw:(T,u)=>{stn(T);car(-.6,12,0,'#2a4a8a',1,0);C(DADA,{x:-2.4,z:17,yaw:.3,scale:.85,face:'angry',aR:-2.2},T);C(KIDB,{x:2,z:18,yaw:-.3,scale:.65,face:'scared'},T)},ov:(T,u)=>{hookTitle(['DADAM AYTARDI:','SHOXOBCHADA TO‘XTAMA!'],u*.5+.35);hookPulse(T)},sfx:[[0,'hit'],[.1,'whoosh']]}],
+ [{noSplit:1,cam:[[[9,6,14],[0,2,0],46],[[7.6,5.4,12],[0,2,0],42]],env:(T)=>NB(T),draw:(T,u)=>{desert(T);car(0,0,0,'#2a4a8a',1,0)},ov:(T,u)=>bigTxt('KECHASI CHO‘L YO‘LI',230,'#ffffff',u,62),sfx:[[0,'whoosh'],[.2,'engine']]}],
+ [{at:0,cam:[[[3,7.6,8],[0,3.4,1],46],[[2.4,7,6.6],[0,3.4,1],40]],env:(T)=>NB(T),draw:(T,u)=>{inCar(T,{df:'scared'})},ov:(T,u)=>{bigTxt('BENZIN TUGAYAPTI!',230,'#ff2a2a',u,62);gauge(T,u,.12-u*.08)},sfx:[[0,'whoosh'],[.4,'tick']]},
+  {at:.5,cam:[[[2,5,-12],[0,2,30],46],[[1.6,4.6,-10],[0,2,30],40]],env:(T)=>NB(T),draw:(T,u)=>{desert(T,0);station(0,34,1);car(0,0,0,'#2a4a8a',1,0)},ov:(T,u)=>bigTxt('OLDINDA CHIROQLI SHOXOBCHA',230,'#ffe14d',u,54),sfx:[[0,'ding']]}],
+ [{noSplit:1,cam:[[[10,4.4,18],[0,3,5],46],[[9,4.2,16],[0,3,5],40]],env:LIT,draw:(T,u)=>{stn(T);car(-.6,lerp(-6,4,ease(u)),0,'#2a4a8a',1,0)},ov:(T,u)=>subPill(T,u),sfx:[[0,'engine'],[.4,'heart']]}],
+ [{noSplit:1,cam:[[[6,4.6,10],[-2,3,4],44],[[5,4.4,8.6],[-2,3,4],38]],env:LIT,draw:(T,u)=>{stn(T);car(-.6,4,0,'#2a4a8a',1,0);C(DADA,{x:-4,z:5,yaw:.6,scale:.85,face:'angry',aR:-1.4},T);C(KIDB,{x:2.6,z:7,yaw:-.4,scale:.65,face:'scared'},T)},ov:(T,u)=>bigTxt('BOSHQA ILOJ YO‘Q EDI',230,'#ffffff',u,60),sfx:[[0,'door'],[.4,'step']]}],
+ [{noSplit:1,cam:[[[10,5,13],[8,3.4,4],42],[[9.6,4.8,11.6],[8,3.6,4],36]],env:LIT,shake:.01,draw:(T,u)=>{stn(T);C(WHITE,{x:8,z:4,yaw:0,scale:.85,face:'smirk'},T)},ov:(T,u)=>bigTxt('KASSADA OPPOQ YUZLI ODAM',230,'#ffe14d',u,56),sfx:[[0,'bell'],[.4,'drone']]}],
+ [{noSplit:1,cam:[[[8.8,5,9],[8,4.4,4],40],[[8.6,4.9,8],[8,4.5,4],34]],env:(T)=>RED(T,{lampPos:[8,8,8]}),shake:.03,draw:(T,u)=>{stn(T);C(WHITE,{x:8,z:4,yaw:0,scale:.85,face:u>.4?'evil':'smirk'},T)},ov:(T,u)=>bigTxt('“QAYTIB KETISHNI XOHLAYSIZMI?”',230,'#ff2a2a',u,50),flash:(u)=>abs(u-.4)<.05?.6:0,sfx:[[0,'drone'],[.4,'stinger'],[.45,'hit']]}],
+ [{noSplit:1,cam:[[[12,5,16],[0,2.6,2],46],[[10,4.6,14],[0,2.6,0],40]],env:(T)=>RED(T,{lampPos:[0,8,6]}),shake:.04,draw:(T,u)=>{stn(T);car(-.6,lerp(4,-14,ease(u)),0,'#2a4a8a',1,0);C(WHITE,{x:8,z:4,yaw:-.6,scale:.85,face:'evil'},T)},ov:(T,u)=>bigTxt('DADAM GAZNI BOSDI!',230,'#ffffff',u,64),sfx:[[0,'engine'],[.2,'crash'],[.4,'whoosh']]}],
+ [{at:0,cam:[[[1.6,5,9],[0,2,-30],46],[[1.4,4.8,8],[0,2,-30],40]],env:(T)=>NB(T),draw:(T,u)=>{desert(T,0);station(0,-34,1);car(0,0,0,'#2a4a8a',1,0)},ov:(T,u)=>bigTxt('ORQAGA QARADIM...',230,'#ffe14d',u,62),sfx:[[0,'whoosh'],[.4,'heart']]},
+  {at:.45,cam:[[[1.4,4.8,8],[0,2,-30],40],[[1.2,4.6,7],[0,2,-30],34]],env:(T)=>RED(T,{lampPos:[0,8,-20]}),shake:.03,draw:(T,u)=>{desert(T,0);for(let i=0;i<8;i++)B(-6+i*1.7,0,-34+hash(i)*4,1.8,.6+hash(i+2)*1.2,1.8,'#8a7450');car(0,0,0,'#2a4a8a',1,0)},ov:(T,u)=>bigTxt('FAQAT QUM BOR EDI!',230,'#ff2a2a',u,64),flash:(u)=>u<.08?.6:0,sfx:[[0,'stinger'],[.1,'hit']]}],
+ [{noSplit:1,cam:[[[10,5,12],[8,3.6,4],42],[[9.8,5,11.4],[8,3.6,4],40]],env:(T)=>RED(T,{lampPos:[8,8,8]}),draw:(T,u)=>{stn(T);C(WHITE,{x:8,z:4,yaw:0,scale:.85,face:'evil',aR:-2.2},T)},ov:(T,u)=>ctaEnd(T,u,0,'Shoxobchada to‘xtamoqchi bo‘lsangiz','To‘xtamasangiz'),sfx:[[0,'whoosh'],[.25,'pop']]}],
+ [{noSplit:1,cam:[[[9.8,5,11.4],[8,3.6,4],40],[[9.7,5,11.2],[8,3.6,4],39]],env:(T)=>RED(T,{lampPos:[8,8,8]}),draw:(T,u)=>{stn(T);C(WHITE,{x:8,z:4,yaw:0,scale:.85,face:'evil',aR:-2.2},T)},ov:(T,u)=>ctaEnd(T,u,1,'Shoxobchada to‘xtamoqchi bo‘lsangiz','To‘xtamasangiz'),sfx:[[0,'pop'],[.5,'click']]}],
+];
+boot({horror:1,global:wm,subY:.72,fovK:1.5});build(TIMINGDATA,S,{tail:1.5});

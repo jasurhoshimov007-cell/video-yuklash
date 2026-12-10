@@ -31,7 +31,8 @@ for v in sys.argv[1:]:
     if os.path.exists(f'{v}/timing.json'):
         for i,l in enumerate(json.load(open(f'{v}/timing.json'))['lines']):
             n=len(l['text'].split());dd=l['t1']-l['t0']
-            if n>=4 and dd/n<0.15: P.append(f"timing: {i}-gap {n} so'z {dd:.2f} s ga tushgan (prep bo'linishi xato): fixtiming.py bilan chegarani tuzating")
+            # 2026-12-10: v06 0-gap 7 so'z 1.52 s (0.22 s/so'z) o'tib ketgan edi -> 5+ so'zli gapda 0.25 s/so'z dan tez ham xato
+            if (n>=4 and dd/n<0.15) or (n>=5 and dd/n<0.25): P.append(f"timing: {i}-gap {n} so'z {dd:.2f} s ga tushgan (prep bo'linishi xato): fixtiming.py bilan chegarani tuzating")
     else:
         li,lra,lo,hi=audio_stats(f)
         if not -16<=li<=-12: P.append(f"balandlik {li} LUFS (-14 atrofida bo'lsin)")

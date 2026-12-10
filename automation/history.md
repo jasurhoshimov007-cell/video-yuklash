@@ -660,3 +660,42 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 | 2026-12-07 | v04/v06/v08 timing: gap bo'linishi xato (3 so'zli gap 0.14–0.7 s) | prep.py jimlik bo'yicha bo'linishi | `gaps.py vNN` (jimliklar ro'yxati) + fixtiming.redo bilan chegaralar | qc.py timing PASS |
 | 2026-12-07 | 3D: kamera hovli/maktab old devori ortida (kadrda faqat devor), qahramon stol/pianino ortida | kamera devor tashqarisida; obyekt balandligi qahramondan baland | kamera devor ichida, qahramon obyekt yonida | kontakt-varaq |
 - Ish tarmog'i: claude/sweet-babbage-wv4mrs (BAZA claude/sweet-babbage-f729s5). Media SHA ccb7c06 (story 754ef3d).
+
+## STRATEG TAHLILI (2026-12-10, 17:00; Windsor) — 09.12 va 10.12 navbat YO'Q edi (0 Reels jadval bo'yicha)
+- 08.12 (2–3 kun): 15 QO'Y (3D jumboq) 19.0k (18.8 s, skip 29%, 148 izoh, 11 ulashish), VELOSIPED 8.1k (18.3 s, skip 29%), KUCHUK 3.9k (18.6 s), TOVUQXONA 3.7k, HAYKAL 3.6k, TEGIRMON 3.1k, HAMMOM 3.0k, PIANINO 2.9k (skip 41%), 3 DORI 2.8k (15 izoh), ORQA O'RINDIQ (TAJRIBA) 2.4k, ISSIQXONA 2.4k, DIQQAT TESTI 2 (TAJRIBA) 2.3k (skip 46%, 10.4 s, 0 ulashish).
+- 07.12 yakuniy: ISMINGNI CHAQIRSA 35.8k (1054 like), ESKI KO'PRIK 11.8k, XOTIRA TESTI 11.0k (262 izoh), DILSHOD 8.2k (37 ulashish).
+- Mediana (08.12) ~3.0k. G'oliblar (>=2x): 15 QO'Y (6.3x), VELOSIPED (2.7x). Yutqazgan: DIQQAT TESTI 2 (skip 46% — hook "nima yo'qoladi" vizual savol emas, 1-kadrda ob'ektlar ko'rinmaydi).
+- Ulashish 08.12: ~27 / ~56k = 0.05% (07.12: 0.08%); o'rt. tomosha ~14.9 s (07.12: 14.4 s). Nishon (>=1%, >=15 s) bajarilmadi.
+- 10.12 egasi qo'lda 6 ta Reels joyladi (3 horror 2D/selfie-radio-muzqaymoq + 3 roblox savol): 1–8 soatda 78–261 ko'rish, skip 44–73%.
+- S5: horror 08.12 o'rtacha 3k (07.12 dagidan past) — hook'lar to'g'ri (ob'ekt+joy), lekin 06–16 soatlarda horror 2.9–3.9k; 05/09 slotlari eng kuchli. Tuzatish 11.12: eng kuchli horror (SANDIQ, buvim) 09 da, jumboq 06 va 10 da (15 QO'Y/HAYDOVCHI/DILSHOD slotlari), TAJRIBA 08 va 12 da.
+- S7 (7 kun): 05, 06, 09, 10 soatlar eng kuchli (ISMINGNI 09, QORDAGI BOLA 09, 15 QO'Y 06, HAYDOVCHI/DILSHOD 10, VELOSIPED 05).
+- Obunachi: 6622 (07.12: 6465, 3 kunda +157). Izohlarga javob 10.12: 0 ta (navbat yo'q -> A bo'limi ishlamadi).
+- 11.12 tarkibi: 7 horror (3D qoida) + 3 jumboq (3D diqqat tuzog'i) = 10 ta g'olib formula, 2 TAJRIBA (survival 1/2/3 tog'da; sanash testi). YANGI QOIDA.
+## G'oliblar (qo'shimcha, 2026-12-10)
+| reel | format | hook | mavzu | chaqiriq | uzunlik | soat |
+|---|---|---|---|---|---|---|
+| 15 QO'Y 19.0k (18.8 s, skip 29%, 148 izoh) | 3D diqqat tuzog'i jumboq | "15 ta qo'y. Nechtasi qoldi?" | cho'pon/qishloq | izohga javob + do'stingga yubor | 35.8 s | 06 |
+| VELOSIPED 8.1k (18.3 s, skip 29%) | 3D horror qoida | "Dadam aytardi: tunda dala yo'lida velosiped haydama!" | dada/qishloq yo'li | OBUNA/LIKE | 32.7 s | 05 |
+## Instagram (2026-12-10 tayyorlandi -> 2026-12-11 05:00-16:00, automation/queue/2026-12-11.json) — YANGI QOIDA
+| slot | id | nom | tur | format | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | QO'RQINCHOQ (bobom; dalada hech qachon bo'lmagan) | horror | 3D qoida | 33.1 s |
+| 06 | v02 | 3 OLMA (2 tasini olding) | jumboq | 3D diqqat tuzog'i | 33.7 s |
+| 07 | v05 | QO'YLARNI SANAMA (cho'pon; 13-qo'y odam ko'zli) | horror | 3D qoida | 30.7 s |
+| 08 | v04 | TOG'DA ADASHDING (izohga 1/2/3) | TAJRIBA | 3D survival tanlov | 38.4 s |
+| 09 | v03 | SANDIQ (buvim; 50 yillik suratda men) | horror | 3D qoida | 34.2 s |
+| 10 | v06 | 5 NEVARA (jami 6) | jumboq | 3D diqqat tuzog'i | 34.1 s |
+| 11 | v07 | DASTURXONDAGI NON (onam; ikkinchi tishlangan non) | horror | 3D qoida | 34.0 s |
+| 12 | v08 | SANASH TESTI (8 tovuq, 2 tasi yashiringan) | TAJRIBA | 3D sanash testi | 32.4 s |
+| 13 | v09 | MAKTAB SAHNASI (ustoz; qora tomoshabinlar) | horror | 3D qoida | 32.3 s |
+| 14 | v10 | 10 SHAM (3 tasi qoladi) | jumboq | 3D diqqat tuzog'i | 34.1 s |
+| 15 | v11 | OROMGOH BO'SH KARAVOT (tarbiyachi) | horror | 3D qoida | 36.7 s |
+| 16 | v12 | CHO'LDAGI SHOXOBCHA (dadam; faqat qum) | horror | 3D qoida | 30.9 s |
+- Hammasi SKILL.md 3-bo'lim + kontakt-varaq (sh3.sh) + qc.py 12/12 PASS + hookcheck 12/12 OK. "A yoki B", 2-qism, Telegram yo'q; tg_after=null. Ovoz: Gemini Algenib (tts.py; v12 gemini-2.5-flash-preview-tts — 3.8 kunlik limit, o'sha ovoz).
+- Manbalar: examples/2026-12-11/ (v01..v12_src.js, scripts.json). Yangi rekvizitlar src ichida: qo'rqinchoq (scare), qizil sandiq (sandiq), qozon+olma, sham (candle), majlislar zali (zal), oromgoh yotoqxonasi + karavot ostidan qo'llar, issiq non + bug', kassir.
+- Telegram kanal: AI yangilik videolari, promo va story QILINMADI (bugun jadval bo'yicha Reels chiqmagan; vaqt Reels'ga sarflandi).
+## Xatolar kitobi (davomi)
+| 2026-12-10 | 09.12 va 10.12 da Instagram'ga jadval bo'yicha 0 Reels | 08.12 va 09.12 kunlik ish (B) navbat faylini push qilmagan — repoda o'sha kunlarning ish tarmog'i umuman yo'q (sessiya ishga tushmagan yoki push'gacha uzilgan) | 10.12 da 11.12 navbati yasaldi; B5 tekshiruvi (yukla.py item, branch=push qilingan tarmoq) majburiy; media push'dan keyin ls-remote SHA tekshiriladi | ertasi kun 05:00 da yukla.py item JSON qaytaradi; NAVBAT_YOQ bo'lsa SLOT 5 alerti |
+| 2026-12-10 | prep.py bo'linishi: v06 0-gap 7 so'z 1.52 s, v10 sanoq 0.24 s, v11 3-gap 2.6 s | jimlik bo'yicha bo'linish | gaps.py + fixtiming.redo; qc.py ga "5+ so'zli gap < 0.25 s/so'z" tekshiruvi qo'shildi | qc.py timing PASS |
+| 2026-12-10 | kontakt-varaq: kamera kassa binosi devori ortida (v12), qahramonlar 9:16 kadr chetida kesilgan (v01, v02, v06, v08) | kamera keng burchakni hisobga olmagan | qahramonlar kamera o'qiga yaqinlashtirildi, kassir bino oldiga | sh3.sh |
+- Ish tarmog'i: claude/sweet-babbage-hpu1zm (BAZA ccr-roblox-1210). Media SHA 2da916a.

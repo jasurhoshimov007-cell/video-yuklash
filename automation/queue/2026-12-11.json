@@ -1,0 +1,149 @@
+{
+ "date": "2026-12-11",
+ "items": [
+  {
+   "slot": 5,
+   "id": "v01",
+   "name": "QO'RQINCHOQ (bobom; dalada hech qachon bo'lmagan)",
+   "type": "Horror",
+   "format": "3D qoida (g'olib formula)",
+   "sec": 33.1,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v01.mp4",
+   "caption": "Bobom aytardi: tunda daladagi qo'rqinchoqqa qarama! 🌾\nQaramoqchi bo'lsangiz — obuna bo'ling ➕, qaramasangiz — like bosing ❤️ Qishloqdagi do'stingga yubor 📤\n#horror #qorqinchli #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 6,
+   "id": "v02",
+   "name": "3 OLMA (2 tasini olding)",
+   "type": "Jumboq",
+   "format": "3D diqqat tuzog'i (g'olib formula)",
+   "sec": 33.7,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v02.mp4",
+   "caption": "Qozonda 3 ta olma bor edi, 2 tasini olding. Senda nechta? 🍎\nJavobni izohda yoz va onangga yubor 📤\n#jumboq #oila #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 7,
+   "id": "v05",
+   "name": "QO'YLARNI SANAMA (cho'pon; 13-qo'y)",
+   "type": "Horror",
+   "format": "3D qoida (g'olib formula)",
+   "sec": 30.7,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v05.mp4",
+   "caption": "Cho'pon aytdi: tunda qo'ylarni sanama! 🐑\nSanamoqchi bo'lsangiz — obuna bo'ling ➕, sanamasangiz — like bosing ❤️ Cho'pon do'stingga yubor 📤\n#horror #qorqinchli #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 8,
+   "id": "v04",
+   "name": "TAJRIBA: TOG'DA ADASHDING (izohga 1/2/3)",
+   "type": "Tajriba",
+   "format": "TAJRIBA: 3D survival tanlov",
+   "sec": 38.4,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v04.mp4",
+   "caption": "Tog'da adashding, tun tushdi, bo'ri uvladi. Sen nima qilasan? ⛰️\nIzohga 1, 2 yoki 3 yoz va do'stingga yubor 📤\n#savol #tog #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 9,
+   "id": "v03",
+   "name": "SANDIQ (buvim; 50 yillik surat)",
+   "type": "Horror",
+   "format": "3D qoida (g'olib formula)",
+   "sec": 34.2,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v03.mp4",
+   "caption": "Buvim aytardi: yarim tunda eski sandiqni ochma! 🧳\nOchmoqchi bo'lsangiz — obuna bo'ling ➕, ochmasangiz — like bosing ❤️ Buvingga yubor 📤\n#horror #qorqinchli #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 10,
+   "id": "v06",
+   "name": "5 NEVARA (jami 6)",
+   "type": "Jumboq",
+   "format": "3D diqqat tuzog'i (g'olib formula)",
+   "sec": 34.1,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v06.mp4",
+   "caption": "Buvimning 5 ta o'g'il nevarasi, har birining 1 singlisi bor. Jami nechta nevara? 👵\nJavobni izohda yoz va buvingga yubor 📤\n#jumboq #oila #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 11,
+   "id": "v07",
+   "name": "DASTURXONDAGI NON (onam; ikkinchi tishlangan non)",
+   "type": "Horror",
+   "format": "3D qoida (g'olib formula)",
+   "sec": 34.0,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v07.mp4",
+   "caption": "Onam aytardi: yarim tunda dasturxondagi nonni yema! 🍞\nYemoqchi bo'lsangiz — obuna bo'ling ➕, yemasangiz — like bosing ❤️ Onangga yubor 📤\n#horror #qorqinchli #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 12,
+   "id": "v08",
+   "name": "TAJRIBA: SANASH TESTI (8 tovuq)",
+   "type": "Tajriba",
+   "format": "TAJRIBA: 3D sanash testi",
+   "sec": 32.4,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v08.mp4",
+   "caption": "Sanash testi: buvimning hovlisida nechta tovuq bor? 3 soniya! 🐔\nJavobni izohda yoz va do'stingga yubor 📤\n#test #diqqat #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 13,
+   "id": "v09",
+   "name": "MAKTAB SAHNASI (ustoz; qora tomoshabinlar)",
+   "type": "Horror",
+   "format": "3D qoida (g'olib formula)",
+   "sec": 32.3,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v09.mp4",
+   "caption": "Ustoz aytdi: kechasi maktab sahnasiga chiqma! 🎭\nChiqmoqchi bo'lsangiz — obuna bo'ling ➕, chiqmasangiz — like bosing ❤️ Sinfdoshingga yubor 📤\n#horror #maktab #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 14,
+   "id": "v10",
+   "name": "10 SHAM (3 tasi qoladi)",
+   "type": "Jumboq",
+   "format": "3D diqqat tuzog'i (g'olib formula)",
+   "sec": 34.1,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v10.mp4",
+   "caption": "To'yda 10 ta sham yonardi, shamol 3 tasini o'chirdi. Ertalab nechtasi qoladi? 🕯️\nJavobni izohda yoz va do'stingga yubor 📤\n#jumboq #savol #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 15,
+   "id": "v11",
+   "name": "OROMGOH BO'SH KARAVOT (tarbiyachi)",
+   "type": "Horror",
+   "format": "3D qoida (g'olib formula)",
+   "sec": 36.7,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v11.mp4",
+   "caption": "Tarbiyachi aytdi: oromgohda bo'sh karavotga yotma! 🛏\nYotmoqchi bo'lsangiz — obuna bo'ling ➕, yotmasangiz — like bosing ❤️ Oromgohdagi do'stingga yubor 📤\n#horror #qorqinchli #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  },
+  {
+   "slot": 16,
+   "id": "v12",
+   "name": "CHO'LDAGI SHOXOBCHA (dadam; faqat qum)",
+   "type": "Horror",
+   "format": "3D qoida (g'olib formula)",
+   "sec": 30.9,
+   "video_url": "https://raw.githubusercontent.com/jasurhoshimov007-cell/video-yuklash/2da916ab98e6418e65647ddd0d6c0d9ead1ec31a/media/d11_v12.mp4",
+   "caption": "Dadam aytardi: tunda cho'ldagi shoxobchada to'xtama! ⛽\nTo'xtamoqchi bo'lsangiz — obuna bo'ling ➕, to'xtamasangiz — like bosing ❤️ Dadangga yubor 📤\n#horror #qorqinchli #uzbek",
+   "thumb_offset": 1500,
+   "tg_after": null
+  }
+ ]
+}

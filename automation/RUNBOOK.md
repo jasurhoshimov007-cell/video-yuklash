@@ -22,6 +22,8 @@
 - 2026-12-06: 3D jumboq (HAYDOVCHI 13.7k, 59 ulashish) yutdi, 2D quiz 4-kun yutqazdi (XATOLAR X18) — 3 jumboq HAMMASI 3D "diqqat tuzog'i" (namuna `examples/2026-12-08/v02,v06,v10_src.js`; 07.12 manbalari .gitignore sabab saqlanmagan). Render oldidan `vdyn.py` MAJBURIY (aks holda LRA FAIL). qc.py endi timing.json dagi bo'linish xatosini ham tekshiradi (fixtiming.py). Render navbati: `./lane.sh vA vB ...` (2 ta parallel), pgrep bilan kutish YO'Q.
 - 2026-12-07: 3D jumboq yordamchilari `h3d.js` da (`qOpts`, `qBadge`, `qNote`, `qAsk`, `qEnd`, `emo`) + yangi rekvizitlar (velosiped, haykal `STONE`, tovuqxona, pianino, tegirmon, hammom+`steam`, mashina `cabin`, uylar, issiqxona, bo'ri). Kamera HOVLI/MAKTAB devori ichida bo'lsin (yard old devori z=6). Timing xatosida `gaps.py vNN` + `fixtiming.redo`. `.gitignore` naqshlari ildizga bog'langan — `examples/<sana>/` manbalari endi commit qilinadi. Hook'da aniq ob'ekt + joy (XATOLAR X19).
 
+- 2026-12-10: 09–10.12 navbat fayli bo'lmagan (XATOLAR X20) — kunlik ish HAR KUNI navbatni push qilib, `YUKLA_DATE=<ertaga> YUKLA_HOUR=5 yukla.py item` bilan tekshirishi SHART (B5). qc.py endi 5+ so'zli gapda <0.25 s/so'z bo'linishni ham FAIL qiladi (`gaps.py` + `fixtiming.redo`). 9:16 kadr tor: qahramon kamera o'qidan ±3 birlikdan uzoq bo'lmasin, kamera bino/devor ichida bo'lmasin (kontakt-varaq). Manbalar: `examples/2026-12-11/`.
+
 ## 0.0 YUKLASH JADVALI (egasi 2026-11-28, QAT'IY — boshqa bo'limlardan ustun)
 - Instagram'ga har kuni 05:00 dan 16:00 gacha (Toshkent) HAR SOATDA 1 TA Reels (kuniga 12 ta). Yuklashni rejali vazifaning soatlik qismi (`yukla.py`, HH:58 da) bajaradi.
 - Kunlik ish (~17:00) Reels'ni YUKLAMAYDI va `create_video_post` ni CHAQIRMAYDI: 12 ta video tayyorlanadi, ular ERTAGA chiqadi.
