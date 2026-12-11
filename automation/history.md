@@ -699,3 +699,42 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 | 2026-12-10 | prep.py bo'linishi: v06 0-gap 7 so'z 1.52 s, v10 sanoq 0.24 s, v11 3-gap 2.6 s | jimlik bo'yicha bo'linish | gaps.py + fixtiming.redo; qc.py ga "5+ so'zli gap < 0.25 s/so'z" tekshiruvi qo'shildi | qc.py timing PASS |
 | 2026-12-10 | kontakt-varaq: kamera kassa binosi devori ortida (v12), qahramonlar 9:16 kadr chetida kesilgan (v01, v02, v06, v08) | kamera keng burchakni hisobga olmagan | qahramonlar kamera o'qiga yaqinlashtirildi, kassir bino oldiga | sh3.sh |
 - Ish tarmog'i: claude/sweet-babbage-hpu1zm (BAZA ccr-roblox-1210). Media SHA 2da916a.
+
+## STRATEG TAHLILI (2026-12-11, 17:00; Windsor) — 11.12 navbati 12/12 chiqdi (YANGI QOIDA)
+- 11-dekabr (yosh, 1–12 soat): QO'YLARNI SANAMA 7.3k (18.0 s, skip 29%, 10 ulashish), DASTURXONDAGI NON 6.5k (18.7 s, skip 30%), 5 NEVARA (3D jumboq) 4.0k (16.5 s, 50 izoh), SANASH TESTI (TAJRIBA) 2.5k (39 izoh, 10.8 s), SANDIQ 2.5k (skip 39%, 12.8 s), QO'RQINCHOQ 2.4k, 10 SHAM 2.4k (7 ulashish), 3 OLMA 2.2k (26 ulashish = 1.19%), TOG'DA ADASHDING (TAJRIBA) 1.9k (9.7 s, skip 43%, 6 izoh), OROMGOH 1.7k, SHOXOBCHA 1.6k (skip 22%, 1 soatlik), MAKTAB SAHNASI 1.5k (skip 40%, 11 s).
+- 08.12 yakuniy: 15 QO'Y 19.3k (195 izoh), VELOSIPED 8.1k; 07.12: ISMINGNI 36.1k, XOTIRA TESTI 11.1k (282 izoh).
+- Mediana (11.12) ~2.4k. G'oliblar: QO'YLARNI SANAMA (3.0x), NON (2.7x), 3 OLMA (ulashish 1.19% — nishondan yuqori). Yutqazgan (<0.5x yoki skip>45%): yo'q. Zaif: TOG'DA (tomosha 9.7 s -> ritm sekin, survival 4-marta -> X22, 3 kunga to'xtatildi), MAKTAB SAHNASI/SANDIQ (skip 39–40%: hook ob'ekti kichik, 1-kadrda sahna/sandiq ko'rinmaydi).
+- G7: ulashish 11.12: 57 / ~36.5k = 0.16% (08.12: 0.05%); o'rt. tomosha ~14.3 s (08.12: 14.9 s). Nishon (>=1%, >=15 s) bajarilmadi, ulashish 3x o'sdi (3 OLMA shaxsiy savol — Y6).
+- S5 tuzatish 12.12: hook kadrlarida ob'ekt katta va markazda (kir mashinasi, sandal, archa+eshik, bekat chirog'i, o'rik daraxti, samovar); TAJRIBA survival o'rniga 2 yangi format; jumboq savollari "sen" bilan (qarsak chalding, qanday chiqarasan).
+- S7 (8 kun): 05/07/09/11 horror kuchli (QO'YLAR 07, NON 11, ISMINGNI 09), jumboq 06/10. 12.12: eng kuchli horror (SANDAL) 09, QORBOBO (mavsumiy) 07.
+- Obunachi: 6678 (10.12: 6622, +56). Izohlarga javob (A bo'limi) 11.12: ~113 ta. 10.12 egasi qo'lda joylagan 6 ta (2D horror, roblox savol) 0.3–0.5k — 3D formatdan ancha past.
+## G'oliblar (qo'shimcha, 2026-12-11)
+| reel | format | hook | mavzu | chaqiriq | uzunlik | soat |
+|---|---|---|---|---|---|---|
+| QO'YLARNI SANAMA 7.3k (18.0 s, skip 29%) | 3D horror qoida | "Cho'pon aytdi: tunda qo'ylarni sanama!" | qishloq/cho'pon | OBUNA/LIKE + cho'pon do'stingga yubor | 30.7 s | 07 |
+| DASTURXONDAGI NON 6.5k (18.7 s, skip 30%) | 3D horror qoida | "Onam aytardi: yarim tunda dasturxondagi nonni yema!" | ona/oshxona | OBUNA/LIKE + onangga yubor | 34.0 s | 11 |
+| 3 OLMA 2.2k, 26 ulashish (1.19%) | 3D diqqat tuzog'i | "Qozonda 3 olma, 2 tasini olding. Senda nechta?" | ona/oshxona | izohga yoz + onangga yubor | 33.7 s | 06 |
+## Instagram (2026-12-11 tayyorlandi -> 2026-12-12 05:00-16:00, automation/queue/2026-12-12.json) — YANGI QOIDA
+| slot | id | nom | tur | format | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | KIR MASHINASI (onam; o'tgan yili sotilgan) | horror | 3D qoida | 35.3 s |
+| 06 | v02 | 5 CHUMCHUQ (qarsak -> 0) | jumboq | 3D diqqat tuzog'i | 32.8 s |
+| 07 | v03 | QORBOBO (dadam; echki tuyog'i) | horror | 3D qoida | 34.7 s |
+| 08 | v04 | QO'RQINCHLI DETALNI TOP (karavot ostida ko'z) | TAJRIBA | 3D detal-test (yangi) | 33.2 s |
+| 09 | v05 | SANDAL (buvim; ortiqcha oyoq) | horror | 3D qoida | 34.8 s |
+| 10 | v06 | G'ISHT (1 kg + yarim -> 2 kg) | jumboq | 3D diqqat tuzog'i | 33.1 s |
+| 11 | v07 | BO'SH BEKAT (opam; yuzsiz ayol) | horror | 3D qoida | 34.3 s |
+| 12 | v08 | HAR BIR O'ZBEK DADASI: 5 GAP | TAJRIBA | 3D nostalgiya ro'yxat (Y3 ning 3D varianti) | 30.9 s |
+| 13 | v09 | MAKTAB OSHXONASI (oshpaz opa; 1975 bitiruv) | horror | 3D qoida | 34.0 s |
+| 14 | v10 | YUK MASHINASI (ko'prik; g'ildirak havosi) | jumboq | 3D diqqat tuzog'i | 33.6 s |
+| 15 | v11 | O'RIK BOG'I (amakim; chuqur) | horror | 3D qoida | 34.2 s |
+| 16 | v12 | CHOYXONA (bobom; 40 yil oldin yongan) | horror | 3D qoida | 32.9 s |
+- 10/12 g'olib formula (7 horror qoida + 3 diqqat tuzog'i), 2 TAJRIBA. Hammasi SKILL.md 3-bo'lim + kontakt-varaq (sh3.sh) + qc.py 12/12 PASS (langcheck ichida) + hookcheck 12/12 OK. "A yoki B", 2-qism, Telegram yo'q; tg_after=null. Ovoz: Gemini Algenib (tts.py; v11 gemini-2.5-flash-preview-tts — 3.8 kunlik limit, o'sha ovoz). Media SHA ecabc3d.
+- Manbalar: examples/2026-12-12/ (v01..v12_src.js, scripts.json). Yangi rekvizitlar src ichida: kir mashinasi (aylanuvchi baraban, qo'l), archa + chiroqlar, Qorbobo + qop, echki tuyog'i izi, sandal + ko'rpa + ostki ko'rinish, bekat + avtobus, yuzsiz ayol, maktab oshxonasi + qozon + eski forma, chumchuq, tarozi + g'isht, yuk mashinasi + ko'prik, o'rik daraxti + qo'l, samovar + choyxona xarobasi.
+- Telegram kanal: AI yangilik videolari, juma dayjesti, promo va story QILINMADI (vaqt va TTS limiti Reels'ga sarflandi).
+## Xatolar kitobi (davomi)
+| 2026-12-11 | prep.py bo'linishi: v01 (5 so'z 0.6 s), v04/v06/v10 sanoq va "noto'g'ri" gaplari 0.5–1 s | jimlik bo'yicha bo'linish | yangi `fixb.py vNN i:a-b ...` (bitta buyruqda chegara + so'z/s nazorati) | qc.py timing PASS |
+| 2026-12-11 | v08 ovozi 25.4 s (<30) | 10 gapli qisqa ro'yxat matni | tempo.txt 0.93 + prep + pad.py (2 joyda) -> 30.9 s | qc uzunlik PASS |
+| 2026-12-11 | kontakt-varaq: v05 ostki kamera ko'rpa tekisligidan yuqorida (faqat qizil fon), v10 kamera yuk mashinasi orqasida, v09 bolalar stol ortida (y=0 o'tirgan), v06 qahramon kadr tashqarisida | kamera/poza balandligi | ostki kamera y<1.9, yon ko'rinish, o'tirganlar y=skameyka, qahramon stol ortida | sh3.sh |
+| 2026-12-11 | kir mashinasi oynasi ichidagi qo'l ko'rinmadi | shaffof bo'lmagan oyna qutisi qo'l oldida | qo'l/kiyim oyna oldiga chiqarildi | sh3.sh |
+- Ish tarmog'i: claude/sweet-babbage-2i360t (BAZA claude/sweet-babbage-hpu1zm). Media SHA ecabc3d.

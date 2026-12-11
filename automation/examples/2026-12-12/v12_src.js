@@ -1,0 +1,28 @@
+// CHOYXONA — bobom: tunda choyxonada yolg'iz choy ichma; chol choy quydi, choy muzday; oyog'i yerga tegmaydi; yana o'nta chol; 40 yil oldin yonib ketgan
+const NB=(T,o={})=>E('night',Object.assign({fog:'#0c1426',fogD:.012,amb:'#6a7aa8',sun:'#8a9ac8',lamp:'#ffe0a0',lampPos:[0,8,2]},o));
+const WARMN=(T)=>E('warm',{fog:'#2a1a10',fogD:.01,amb:'#8a7a60',sun:'#ffd8a0',lamp:'#ffc880',lampPos:[0,8,0]});
+const RED=(T,o={})=>E('red',Object.assign({fog:'#1a080c',fogD:.012,amb:'#a85058',sun:'#c05058',lampPos:[0,8,2],lamp:noise1(T*8)>-.3?'#c02828':'#401010'},o));
+const MORN=(T)=>E('warm',{fog:'#e0d0b8',fogD:.008,amb:'#b0a090',sun:'#ffe8c8'});
+const CHOL={...LK.guest,skin:'#d8ccc0',coat:'#3a4a6a',beard:'#f2f2f2'};const CHOLE={...CHOL,eyeGlow:'#ffe060'};const CHOLC={...CHOL,item:'cup'};
+const KIDP={...KID,shirt:'#2f7de1'};const KIDC={...KIDP,item:'cup'};
+function samovar(x,z,T){B(x,0,z,1.8,.6,1.8,'#7a5a2a');B(x,.6,z,1.5,2.6,1.5,'#c9a24a',.15);B(x,3.2,z,.9,.5,.9,'#a88232');B(x,3.7,z,.3,1.4,.3,'#555');B(x+.9,1.6,z,.6,.2,.2,'#a88232');for(let i=0;i<3;i++)B(x+sin(T*2+i)*.3,4.6+((T*.8+i*.5)%1.6),z,.3,.3,.3,'#f0f0f0',.4)}
+function tea(T,o={}){if(o.ruin){room({W:26,D:24,H:11,wall:'#3a3028',wall2:'#2e2620',floor:'#2a2420'});for(let i=0;i<18;i++)B(-10+hash(i)*20,0,-10+hash(i+3)*18,1+hash(i+5)*2,.4+hash(i+7)*1.6,1+hash(i+9)*2,i%3?'#1a1412':'#3a2a20');for(let i=0;i<5;i++)B(-8+i*4,0,-11,.5,3+hash(i)*5,.5,'#120e0c');return}room({W:26,D:24,H:11,wall:'#c8a878',wall2:'#b89868',floor:'#6a4a32'});carpet(-3,-3,12,9,'#8a2a2e','#e2b04a');sori(-3,-4,{kurpa:'#3a6ac4'});lowTable(-3,-3.6,3,1.8);teapot(-3.6,1.8,-3.6);piyola(-2.4,1.8,-3.4);
+ samovar(8,-9,T);B(8,0,-10.5,6,3.4,1.2,'#7a5232');for(let i=0;i<4;i++)piyola(6+i*1.2,3.4,-10.5);win(-12.7,5.5,-3,PI/2,4,3.4,'#1a2850',.4);door(12.7,3,-PI/2,o.door||0,'#6b3f26');
+ bulb(0,9.2,-2,o.lit===undefined?1:o.lit);if(o.ruin){for(let i=0;i<14;i++)B(-10+hash(i)*20,0,-10+hash(i+3)*18,1+hash(i+5)*2,.4+hash(i+7)*1.6,1+hash(i+9)*2,i%3?'#1a1412':'#3a2a20')}}
+function many(T,ev){for(let i=0;i<10;i++){const a=-1.2+i*.27;C(ev?CHOLE:CHOL,{x:-1+Math.sin(a)*9,z:-2+Math.cos(a)*-6+4,y:.6+sin(T*2+i)*.15,yaw:PI-a*.6,scale:.8,face:ev?'evil':'smirk'},T)}}
+const CW=[[[4,6.4,12],[-1,3,-3],50],[[3.4,6,10.6],[-1,3,-3],46]];
+const S=[
+ [{noSplit:1,cam:CW,env:WARMN,draw:(T,u)=>{tea(T);C(BOBO,{x:-2,z:2,yaw:.4,scale:.85,face:'angry',aR:-2.2},T);C(KIDP,{x:2.6,z:3,yaw:-.5,scale:.65,face:'scared'},T)},ov:(T,u)=>{hookTitle(['BOBOM AYTARDI:','CHOYXONADA CHOY ICHMA!'],u*.5+.35);hookPulse(T)},sfx:[[0,'hit'],[.1,'whoosh']]}],
+ [{noSplit:1,cam:[[[8,6,18],[0,4,-6],48],[[6.6,5.6,16],[0,4,-6],44]],env:(T)=>NB(T),draw:(T,u)=>{pasture({ground:'#3a3a30'});house(0,-6,'#c9b48e',{s:1.6});win(-3,4.4,-1.1,0,2.6,2,'#ffd27a',1.2);moon();C(KIDP,{x:lerp(8,3,u),z:4,yaw:-PI/2,scale:.65,face:'calm',...walk(T,5,.5)},T)},ov:(T,u)=>bigTxt('QISHLOQ CHOYXONASI',230,'#ffffff',u,60),sfx:[[0,'whoosh'],[.3,'step'],[.6,'step']]}],
+ [{noSplit:1,cam:[[[4,5.6,-2],[8,3,-9],44],[[4.6,5.2,-3.4],[8,3.2,-9],38]],env:WARMN,draw:(T,u)=>{tea(T)},ov:(T,u)=>bigTxt('SAMOVAR QAYNARDI',230,'#ffe14d',u,62),sfx:[[0,'whoosh'],[.4,'drone']]}],
+ [{noSplit:1,cam:[[[-2,5,10],[10,3,2],46],[[-1,4.6,9],[10,3,2],40]],env:WARMN,draw:(T,u)=>{tea(T,{door:.8});C(KIDP,{x:lerp(14,10,u),z:3,yaw:-PI/2,scale:.65,face:'scared',...walk(T,5,.4)},T)},ov:(T,u)=>subPill(T,u),sfx:[[0,'door'],[.4,'heart']]}],
+ [{noSplit:1,cam:[[[3,5,6],[-1,3,-1],44],[[2.6,4.6,5],[-1,3,-1],38]],env:WARMN,draw:(T,u)=>{tea(T);C(CHOLC,{x:-2.4,z:-1,yaw:.7,scale:.8,face:'smirk',aR:-1.4},T);C(KIDP,{x:1.4,z:1,yaw:-2.2,scale:.65,face:'calm'},T)},ov:(T,u)=>bigTxt('BIR CHOL CHOY QUYDI',230,'#ffffff',u,62),sfx:[[0,'pop'],[.4,'slide']]}],
+ [{noSplit:1,cam:[[[-.4,4.2,-1.4],[1.4,3,1],44],[[-.2,4,-1],[1.4,3,1],38]],env:(T)=>NB(T,{lamp:'#9ab8ff'}),shake:.01,draw:(T,u)=>{tea(T);C(KIDC,{x:1.4,z:1,yaw:-2.2,scale:.65,face:'shock',aR:-1.4},T);for(let i=0;i<6;i++)B(1+hash(i)*1,3.6+((T+i*.3)%1),1+hash(i+2),.12,.12,.12,'#e0f0ff',1)},ov:(T,u)=>bigTxt('CHOY MUZDAY EDI! 🧊',230,'#9ad8ff',u,62),sfx:[[0,'drone'],[.4,'heart']]}],
+ [{noSplit:1,cam:[[[1.6,2.4,6],[-2.4,2.2,-1],46],[[1.2,2.2,5],[-2.4,2,-1],40]],env:(T)=>RED(T),shake:.025,draw:(T,u)=>{tea(T);C(CHOL,{x:-2.4,z:-1,y:1.4+sin(T*2)*.2,yaw:.7,scale:.8,face:'evil'},T)},ov:(T,u)=>bigTxt('OYOG‘I YERGA TEGMAYDI!',230,'#ff2a2a',u,58),flash:(u)=>u<.08?.6:0,sfx:[[0,'stinger'],[.1,'hit']]}],
+ [{noSplit:1,cam:[[[2,6,9],[-1,3,-2],50],[[1.6,5.6,8],[-1,3,-2],46]],env:(T)=>RED(T),shake:.02,draw:(T,u)=>{tea(T);many(T,0);C(KIDP,{x:1.6,z:4,yaw:PI,scale:.65,face:'shock'},T)},ov:(T,u)=>bigTxt('YANA O‘NTA CHOL!',230,'#ff2a2a',u,64),flash:(u)=>u<.08?.6:0,sfx:[[0,'stinger'],[.2,'laugh']]}],
+ [{at:0,cam:[[[5,6,12],[0,2.6,-3],46],[[4,5.4,10.6],[0,2.6,-3],40]],env:MORN,draw:(T,u)=>{tea(T,{ruin:1,lit:0});C(BOBO,{x:-2,z:2,yaw:.4,scale:.85,face:'calm',aR:-1.6},T);C(KIDP,{x:2.6,z:3,yaw:-.5,scale:.65,face:'scared'},T)},ov:(T,u)=>bigTxt('ERTALAB BOBOM AYTDI:',230,'#ffffff',u,60),sfx:[[0,'whoosh'],[.4,'ding']]},
+  {at:.4,cam:[[[3,7,9],[0,1,-4],46],[[2.6,6.6,8],[0,1,-4],40]],env:(T)=>RED(T),shake:.02,draw:(T,u)=>{tea(T,{ruin:1,lit:0})},ov:(T,u)=>bigTxt('40 YIL OLDIN YONIB KETGAN!',230,'#ff2a2a',u,54),flash:(u)=>u<.08?.6:0,sfx:[[0,'stinger'],[.1,'hit']]}],
+ [{noSplit:1,cam:[[[2,6,10],[-1,3,-2],48],[[1.8,5.8,9.4],[-1,3,-2],44]],env:(T)=>RED(T),draw:(T,u)=>{tea(T);many(T,1)},ov:(T,u)=>ctaEnd(T,u,0,'Choy ichmoqchi bo‘lsangiz','Ichmasangiz'),sfx:[[0,'whoosh'],[.25,'pop']]}],
+ [{noSplit:1,cam:[[[1.8,5.8,9.4],[-1,3,-2],44],[[1.7,5.8,9.3],[-1,3,-2],43]],env:(T)=>RED(T),draw:(T,u)=>{tea(T);many(T,1)},ov:(T,u)=>ctaEnd(T,u,1,'Choy ichmoqchi bo‘lsangiz','Ichmasangiz'),sfx:[[0,'pop'],[.5,'click']]}],
+];
+boot({horror:1,global:wm,subY:.72,fovK:1.5});build(TIMINGDATA,S,{tail:1.5});

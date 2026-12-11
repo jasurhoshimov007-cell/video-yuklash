@@ -33,3 +33,4 @@
 - 2026-12-04 (05.12 navbati): v01–v12 qc.py 12/12 PASS (v02 birinchi urinishda LRA 2.4 FAIL -> vdyn.py bilan tuzatildi), hookcheck 12/12 OK
 - 2026-12-06 v03: ovoz bir tekis (LRA 2.8): matnda pauza '...', undov/so'roq, kulminatsiya oldidan jimlik qo'shing
 - 2026-12-06 v07: ovoz bir tekis (LRA 2.5): matnda pauza '...', undov/so'roq, kulminatsiya oldidan jimlik qo'shing
+- 2026-12-11 (12.12 navbati): v01–v12 qc.py 12/12 PASS, hookcheck 12/12 OK; timing fixb.py bilan (v01 v04 v06 v10), v08 tempo .93 + pad
