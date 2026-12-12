@@ -34,3 +34,8 @@
 - 2026-12-06 v03: ovoz bir tekis (LRA 2.8): matnda pauza '...', undov/so'roq, kulminatsiya oldidan jimlik qo'shing
 - 2026-12-06 v07: ovoz bir tekis (LRA 2.5): matnda pauza '...', undov/so'roq, kulminatsiya oldidan jimlik qo'shing
 - 2026-12-11 (12.12 navbati): v01–v12 qc.py 12/12 PASS, hookcheck 12/12 OK; timing fixb.py bilan (v01 v04 v06 v10), v08 tempo .93 + pad
+- 2026-12-12 v04: timing: 4-gap 4 so'z 0.16 s ga tushgan (prep bo'linishi xato): fixtiming.py bilan chegarani tuzating
+- 2026-12-12 v06: timing: 5-gap 5 so'z 0.24 s ga tushgan (prep bo'linishi xato): fixtiming.py bilan chegarani tuzating
+- 2026-12-12 v04: til/matn: v04 XATO | languages: uzbek | boshi mos: 0.28 |  bu xonada bitta qorqinchli narsa bor seza olasizmi yangi yil kechasi bizning mehmonxona d
+- 2026-12-12 v04: til/matn: v04 XATO | languages: uzbek | boshi mos: 0.28 |  bu xonada bitta qorqinchli narsa bor seza olasanmi yangi yil kechasi bizning mehmonxona d
+- 2026-12-12 v04: til/matn: v04 XATO | languages: uzbek | boshi mos: 0.3 |  bu xonada bitta qorqinchli narsa bor seza olasanmi yangi yil kechasi bizning mehmonxona d

@@ -36,6 +36,8 @@ for vid in sys.argv[1:]:
     out.append(x[pos:]);y=np.concatenate(out)
     # fade edges
     y[:200]*=np.linspace(0,1,200)
+    # 2026-12-12: yangi ovoz -> eski vdyn nusxasi o'chiriladi (aks holda vdyn.py ESKI ovozni qayta ishlatadi)
+    if __import__('os').path.exists(f'{vid}/voice_orig.wav'): __import__('os').remove(f'{vid}/voice_orig.wav')
     with wave.open(f'{vid}/voice.wav','wb') as w:
         w.setnchannels(1);w.setsampwidth(2);w.setframerate(sr);w.writeframes((np.clip(y,-1,1)*32767).astype(np.int16).tobytes())
     dur=len(y)/sr

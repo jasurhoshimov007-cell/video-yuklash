@@ -738,3 +738,42 @@ YANGI JADVAL (egasi 2026-11-28): kunlik ish Reels'ni yuklamaydi; 11-28 kuni Inst
 | 2026-12-11 | kontakt-varaq: v05 ostki kamera ko'rpa tekisligidan yuqorida (faqat qizil fon), v10 kamera yuk mashinasi orqasida, v09 bolalar stol ortida (y=0 o'tirgan), v06 qahramon kadr tashqarisida | kamera/poza balandligi | ostki kamera y<1.9, yon ko'rinish, o'tirganlar y=skameyka, qahramon stol ortida | sh3.sh |
 | 2026-12-11 | kir mashinasi oynasi ichidagi qo'l ko'rinmadi | shaffof bo'lmagan oyna qutisi qo'l oldida | qo'l/kiyim oyna oldiga chiqarildi | sh3.sh |
 - Ish tarmog'i: claude/sweet-babbage-2i360t (BAZA claude/sweet-babbage-hpu1zm). Media SHA ecabc3d.
+
+## STRATEG TAHLILI (2026-12-12, 17:00; Windsor) — 12.12 navbati 12/12 chiqdi (YANGI QOIDA)
+- 12-dekabr (yosh, 1–12 soat): QORBOBO 22.9k (19.8 s, skip 32%, 15 ulashish, 867 like) — 07 slot; QO'RQINCHLI DETAL (TAJRIBA) 7.0k (211 izoh, skip 27%, 15.6 s); SANDAL 3.5k (19.6 s); MAKTAB OSHXONASI 3.45k; BEKAT 3.1k; DADAM 5 GAP (TAJRIBA) 2.7k (18 ulashish = 0.66%); KIR MASHINASI 2.7k; O'RIK 2.5k; 5 CHUMCHUQ 2.4k; G'ISHT 2.2k (0 ulashish); YUK MASHINASI 2.0k (skip 44%); CHOYXONA 1.7k (1 soatlik).
+- 11.12 yakuniy (1 kun): QO'YLARNI SANAMA 11.9k, NON 10.7k, 5 NEVARA 5.1k (102 izoh), SANASH TESTI 3.8k (149 izoh).
+- Mediana (12.12) ~2.6k. G'oliblar: QORBOBO (8.8x — mavsumiy Yangi yil + qoida), DETAL TOP (2.7x, izoh rekordi). Yutqazgan (<0.5x yoki skip>45%): yo'q. Zaif: YUK MASHINASI (skip 44% — ochiq savol "qanday chiqarasan", 1-kadrda raqam/tuzoq yo'q), G'ISHT (0 ulashish — savol "sen" siz).
+- G7: ulashish 12.12: 52 / 56.3k = 0.09% (11.12: 0.16%); o'rt. tomosha ~14.4 s (11.12: 14.3 s). Nishon (>=1%, >=15 s) bajarilmadi.
+- S5 tuzatish 13.12: jumboqlar aniq tuzoqli (3 soat = 180 daqiqa, elektropoyezd tutuni) va "sen" bilan; ochiq savol yo'q. Mavsumiy QORBOBO formulasi: 3 ta Yangi yil (ARCHA SOVG'ASI 07, MASKARAD 13, 3 SOVG'A tanlov 12) + 3 ta qish (CHANA, PECHKA, MASHINA).
+- S7 (9 kun): 05/07/09/11 horror kuchli, 06/08/10 jumboq/test. 13.12: ARCHA SOVG'ASI (QORBOBO varianti) 07, DETAL 2 08.
+- Obunachi: 6782 (11.12: 6678, +104). Izohlarga javob (A bo'limi) 12.12: 157 ta.
+## G'oliblar (qo'shimcha, 2026-12-12)
+| reel | format | hook | mavzu | chaqiriq | uzunlik | soat |
+|---|---|---|---|---|---|---|
+| QORBOBO 22.9k (19.8 s, skip 32%) | 3D horror qoida (mavsumiy) | "Dadam aytardi: Yangi yil kechasi Qorboboga eshik ochma!" | Yangi yil/dada | OBUNA/LIKE + dadangga yubor | 34.7 s | 07 |
+| QO'RQINCHLI DETAL 7.0k (211 izoh, skip 27%) | 3D detal-test | "Buvimning yotoqxonasida 1 ta qo'rqinchli narsa bor. Topa olasanmi?" | buvi/yotoqxona | izohga yoz + do'stingga yubor | 33.2 s | 08 |
+## Instagram (2026-12-12 tayyorlandi -> 2026-12-13 05:00-16:00, automation/queue/2026-12-13.json) — YANGI QOIDA
+| slot | id | nom | tur | format | uzunlik |
+|---|---|---|---|---|---|
+| 05 | v01 | CHANA (bobom; 50 yil oldin yo'qolgan bola) | horror | 3D qoida (qish) | 32.0 s |
+| 06 | v02 | 180 DAQIQA (3 soat = bir xil) | jumboq | 3D diqqat tuzog'i | 36.2 s |
+| 07 | v03 | ARCHA OSTIDAGI 4-SOVG'A (onam; qo'g'irchoq) | horror | 3D qoida (Yangi yil — QORBOBO formulasi) | 32.8 s |
+| 08 | v04 | KIMDIR YASHIRINDI (archa ortida oyoq) | jumboq | 3D detal-test (g'olib formula, yangi hook) | 36.4 s |
+| 09 | v05 | PECHKA MO'RISI (buvim; kulda barmoqlar) | horror | 3D qoida | 37.2 s |
+| 10 | v06 | ELEKTROPOYEZD TUTUNI (hech qayoqqa) | jumboq | 3D diqqat tuzog'i | 35.2 s |
+| 11 | v07 | GILAM (onam; naqshdagi yuz) | horror | 3D qoida | 34.7 s |
+| 12 | v08 | 3 SOVG'A (yangi yilingni tanla) | TAJRIBA | 3D tanlov-test izohga 1/2/3 | 33.5 s |
+| 13 | v09 | MASKARAD (ustoz; niqob ostida yuz yo'q) | horror | 3D qoida (Yangi yil) | 34.4 s |
+| 14 | v10 | SOXTA BUVI (oyoqlari teskari) | TAJRIBA | 3D horror-jumboq gibrid | 35.2 s |
+| 15 | v11 | MASHINA OYNASI (dadam; "KETMA") | horror | 3D qoida (qish) | 36.2 s |
+| 16 | v12 | PODYEZD ZINASI (opam; 14-zina) | horror | 3D qoida | 34.7 s |
+- 10/12 g'olib formula (7 horror qoida + 2 diqqat tuzog'i + 1 detal-test), 2 TAJRIBA. Hammasi SKILL.md 3-bo'lim + kontakt-varaq (sh3.sh) + qc.py 12/12 PASS (langcheck ichida) + hookcheck 12/12 OK. "A yoki B", 2-qism, Telegram yo'q; tg_after=null. Ovoz: Gemini Algenib (tts.py; v04 gemini-2.5-flash-preview-tts — 3.8 kunlik limit). Media SHA 95a5d60.
+- Manbalar: examples/2026-12-13/ (v01..v12_src.js, scripts.json). Yangi rekvizitlar src ichida: qorli tepalik + chana, archa + sovg'a qutilari + qo'g'irchoq, mehmonxona divan/TV, g'isht pechka + mo'ri + kul, elektropoyezd + kontakt simi, hovlida osilgan gilam + bo'rtiq + qo'l, maktab zali + niqob, 3 sovg'a qutisi, ostona + 3 buvi, mashina ichi + terlagan oyna + qo'l izlari, podyezd zinasi (14 zina).
+- Telegram kanal: AI yangilik videolari, shanba sovg'asi, promo va story QILINMADI (vaqt Reels'ga sarflandi).
+## Xatolar kitobi (davomi)
+| 2026-12-12 | v04 qayta TTS'dan keyin final videoda ESKI ovoz (langcheck: "bu xonada bitta...") | vdyn.py `voice_orig.wav` bor bo'lsa uni qayta ishlatadi; yangi TTS+prep uni yangilamagan | prep.py endi voice.wav yozishdan oldin `voice_orig.wav` ni o'chiradi | qc.py langcheck PASS (boshi mos 0.9+) |
+| 2026-12-12 | v04/v06 timing: sanoq va variant gaplari birlashib ketdi (0.16–0.24 s/so'z) | prep.py jimlik bo'yicha bo'linishi | fixb.py (gaps.py segmentlari bo'yicha) | qc.py timing PASS |
+| 2026-12-12 | v04 1-gapi kechagi DETAL TOP hook'iga deyarli teng ("Bu xonada bitta qo'rqinchli narsa bor...") | g'olib formulani nusxalashda hook matni almashtirilmagan (G6) | yangi hook: "Mehmonxonaga kimdir yashirindi. Sen topa olasanmi?" | caption/hook 1-qatorini kechagi navbat bilan solishtirish |
+| 2026-12-12 | v12 zinada qahramon ko'rinmadi | `{y:..., ...walk()}` — walk() qaytargan y balandlikni bosib ketdi | y = balandlik + walk.y (spread'dan keyin) | kontakt-varaq |
+| 2026-12-12 | v11 mashina ichida kamera o'rindiq/oyna ichida | cabin() o'lchamlari (old +z, devor y .4–2.8) hisobga olinmagan | kamera tepadan-chapdan, oyna faqat o'ng tomonda | kontakt-varaq |
+- Ish tarmog'i: claude/sweet-babbage-8bm3a3 (BAZA claude/sweet-babbage-2i360t). Media SHA 95a5d60.

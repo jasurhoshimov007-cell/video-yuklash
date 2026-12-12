@@ -1,0 +1,205 @@
+{
+"v01": {
+"type": "horror",
+"music": "strings",
+"lines": [
+"Bobom aytardi: tunda qorli tepalikdan chana uchma!",
+"Qishda qishloqda bobomnikida qoldim.",
+"Yarim tunda tepalikka chiqib, chanaga o'tirdim.",
+"Oxirigacha ko'ring!",
+"Pastga uchib ketayotganimda orqamdan ovoz keldi.",
+"Qarasam, orqamdan ikkinchi chana tushib kelardi!",
+"Unda oppoq kiyimli bola o'tirar, ko'zlari qop-qora edi.",
+"U qichqirdi: chanamni qaytarib ber!",
+"Ertalab bobom aytdi: bu chana ellik yil oldin yo'qolgan bolaniki!",
+"Chana uchmoqchi bo'lsangiz, obuna bo'ling!",
+"Uchmasangiz, layk bosing!"
+]
+},
+"v02": {
+"type": "fun",
+"music": "tense",
+"lines": [
+"Toshkentdan Samarqandga uch soatda bording. Qaytishda bir yuz sakson daqiqa ketdi!",
+"Dadam bilan mashinada Samarqandga ketdik. Diqqat bilan eshit!",
+"Borish uch soat, qaytish bir yuz sakson daqiqa.",
+"Savol: qaysi yo'l tezroq bo'ldi?",
+"Uch variant: borish, qaytish yoki bir xil.",
+"Besh... to'rt... uch... ikki... bir!",
+"Qaytish dedingmi? Noto'g'ri!",
+"To'g'ri javob: bir xil!",
+"Uch soat ham, bir yuz sakson daqiqa ham bir xil vaqt.",
+"Javobingni izohga yoz va dadangga yubor!",
+"Har kuni yangi jumboq, obuna bo'l!"
+]
+},
+"v03": {
+"type": "horror",
+"music": "musicbox",
+"lines": [
+"Onam aytardi: Yangi yil kechasi archa ostidagi ortiqcha sovg'ani ochma!",
+"Yangi yil kechasi archa ostida to'rtta sovg'a bor edi.",
+"Biz uyda uch kishi edik, lekin sovg'a to'rtta!",
+"Oxirigacha ko'ring!",
+"Ortiqcha qutida mening ismim yozilgan edi.",
+"Yarim tunda hamma uxlaganda, uni sekin ochdim.",
+"Ichida eski qo'g'irchoq bor edi, u menga o'xshardi!",
+"Qo'g'irchoq ko'zini ochib pichirladi: endi sen qutidasan!",
+"Ertalab onam archa ostida yana to'rtta sovg'a sanadi.",
+"Sovg'ani ochmoqchi bo'lsangiz, obuna bo'ling!",
+"Ochmasangiz, layk bosing!"
+]
+},
+"v04": {
+"type": "fun",
+"music": "tense",
+"lines": [
+"Yangi yil kechasi mehmonxonaga kimdir yashirindi. Sen topa olasanmi?",
+"Yangi yil kechasi bizning mehmonxona. Diqqat bilan qara!",
+"Archa, deraza, divan va televizor.",
+"Uch... ikki... bir!",
+"Topdingmi? Javobni izohga yoz!",
+"Bir: archa. Ikki: deraza. Uch: divan.",
+"Besh... to'rt... uch... ikki... bir!",
+"To'g'ri javob: bir!",
+"Archa orqasida ikkita oyoq turibdi!",
+"Topgan bo'lsang, izohga yoz va do'stingga yubor!",
+"Har kuni yangi test, obuna bo'l!"
+]
+},
+"v05": {
+"type": "horror",
+"music": "horror",
+"lines": [
+"Buvim aytardi: qish kechasi pechka mo'risidan kelgan ovozga javob berma!",
+"Qishda buvimning uyida pechka yonida uxladim.",
+"Yarim tunda mo'ridan ingichka ovoz keldi.",
+"Oxirigacha ko'ring!",
+"Ovoz ismimni aytib chaqirdi: bu yoqqa kel!",
+"Bu buvimning ovozi edi, lekin buvim yonimda uxlab yotardi!",
+"Pechkaning eshikchasi o'zi ochildi va kul uchdi.",
+"Kul ichida qora barmoqlar ko'rindi!",
+"Ertalab mo'ri ustidagi qorda kichkina qo'l izlari bor edi.",
+"Ovozga javob bermoqchi bo'lsangiz, obuna bo'ling!",
+"Javob bermasangiz, layk bosing!"
+]
+},
+"v06": {
+"type": "fun",
+"music": "fun",
+"lines": [
+"Elektropoyezd shimolga ketyapti, shamol janubga esyapti. Tutun qayoqqa ketadi?",
+"Sen elektropoyezdda buvingnikiga ketyapsan. Diqqat bilan eshit!",
+"Poyezd shimolga, shamol esa janubga esyapti.",
+"Savol: poyezdning tutuni qayoqqa ketadi?",
+"Uch variant: shimolga, janubga yoki hech qayoqqa.",
+"Besh... to'rt... uch... ikki... bir!",
+"Janubga dedingmi? Noto'g'ri!",
+"To'g'ri javob: hech qayoqqa!",
+"Elektropoyezd tok bilan yuradi, unda tutun yo'q!",
+"Javobingni izohga yoz va do'stingga yubor!",
+"Har kuni yangi jumboq, obuna bo'l!"
+]
+},
+"v07": {
+"type": "horror",
+"music": "strings",
+"lines": [
+"Onam aytardi: yarim tunda hovlida gilam qoqma!",
+"Bayramdan oldin onam gilamni hovliga osib qo'ydi.",
+"Men uni kechasi qoqib qo'yay dedim.",
+"Oxirigacha ko'ring!",
+"Birinchi zarbadan keyin gilam ortidan kimdir yo'taldi.",
+"Gilamda inson shaklidagi bo'rtiq paydo bo'ldi!",
+"U sekin menga qarab egildi.",
+"Gilam orqasidan uzun qo'l chiqib, kaltakni tortib oldi!",
+"Ertalab qarasam, gilamdagi naqshlar orasida bir yuz bor edi!",
+"Gilam qoqmoqchi bo'lsangiz, obuna bo'ling!",
+"Qoqmasangiz, layk bosing!"
+]
+},
+"v08": {
+"type": "fun",
+"music": "fun",
+"lines": [
+"Uchta sovg'adan birini tanla! U sening yangi yilingni aytadi!",
+"Diqqat bilan qara: qizil, ko'k va oltin quti.",
+"Birini tanla va raqamini yodda tut!",
+"Oxirigacha ko'r, javob oxirida!",
+"Bir: qizil quti. Senga yangi yilda katta sevgi keladi!",
+"Ikki: ko'k quti. Senga katta sayohat va yangi do'stlar keladi!",
+"Uch: oltin quti. Senga ko'p pul va omad keladi!",
+"Qaysi birini tanlading? Raqamini izohga yoz!",
+"Do'stingga yubor, u qaysi qutini tanlar ekan?",
+"Har kuni yangi test, obuna bo'l!"
+]
+},
+"v09": {
+"type": "horror",
+"music": "musicbox",
+"lines": [
+"Ustoz aytdi: Yangi yil bazmidan keyin maktab zalida qolma!",
+"Bazm tugadi, men niqobimni zalda unutib qoldirdim.",
+"Qaytib kirsam, chiroqlar o'chgan, archa yonib turardi.",
+"Oxirigacha ko'ring!",
+"Zal o'rtasida niqob taqqan bola yolg'iz raqsga tushardi.",
+"U mening niqobimni taqib olgan edi!",
+"Men niqobni so'radim. U sekin yechdi.",
+"Niqob ostida yuz yo'q edi, faqat qora bo'shliq!",
+"Ertalab ustoz aytdi: bizning sinfda hech kim bu niqobni taqmagan.",
+"Zalda qolmoqchi bo'lsangiz, obuna bo'ling!",
+"Qolmasangiz, layk bosing!"
+]
+},
+"v10": {
+"type": "fun",
+"music": "tense",
+"lines": [
+"Uyga uchta buvi kirdi. Bittasi haqiqiy emas! Sen topa olasanmi?",
+"Qish kechasi eshik taqilladi. Diqqat bilan qara!",
+"Ostonada uchta buvi turardi. Uchalasi ham bir xil!",
+"Bittasining oyog'iga qara! Uch... ikki... bir!",
+"Bir, ikki yoki uch. Qaysi biri soxta?",
+"Besh... to'rt... uch... ikki... bir!",
+"Bir dedingmi? Noto'g'ri!",
+"To'g'ri javob: uch!",
+"Uchinchi buvining oyoqlari teskari qarab turibdi!",
+"Topgan bo'lsang, izohga yoz va buvingga yubor!",
+"Har kuni yangi test, obuna bo'l!"
+]
+},
+"v11": {
+"type": "horror",
+"music": "horror",
+"lines": [
+"Dadam aytardi: qishda tunda mashinada yolg'iz o'tirma!",
+"Qishda dadamni kutib, mashinada o'tirdim.",
+"Motor ishlab turar, oynalar terlab ketdi.",
+"Oxirigacha ko'ring!",
+"Terlagan oynada o'zi bir qo'l izi paydo bo'ldi.",
+"Keyin ikkinchisi, uchinchisi. Izlar tashqaridan emas, ichkaridan edi!",
+"Orqa o'rindiqdan kimdir sekin nafas oldi.",
+"Ko'zguga qarasam, orqamda hech kim yo'q edi!",
+"Dadam kelib eshikni ochdi va qotib qoldi: oynada yozuv bor edi, ketma!",
+"Mashinada o'tirmoqchi bo'lsangiz, obuna bo'ling!",
+"O'tirmasangiz, layk bosing!"
+]
+},
+"v12": {
+"type": "horror",
+"music": "strings",
+"lines": [
+"Opam aytdi: tunda podyezd zinasini sanama!",
+"Biz to'rtinchi qavatda yashaymiz. Har qavatda o'n uchta zina.",
+"Kechasi chiroq o'chib qoldi, men zinalarni sanab chiqdim.",
+"Oxirigacha ko'ring!",
+"O'n bir, o'n ikki, o'n uch... O'n to'rt!",
+"Bitta zina ortiqcha edi!",
+"Ortiqcha zinadan oyog'imni kimdir ushlab oldi!",
+"Pastdan ovoz keldi: sen meni bosib turibsan!",
+"Ertalab sanasam, zina yana o'n uchta edi. Lekin oyog'imda qora barmoq izlari qolgan!",
+"Zinani sanamoqchi bo'lsangiz, obuna bo'ling!",
+"Sanamasangiz, layk bosing!"
+]
+}
+}

@@ -24,6 +24,8 @@
 
 - 2026-12-11: survival "Sen nima qilasan (1/2/3)" 3 kunga to'xtatildi (XATOLAR X22); shaxsiy savolli jumboq ("senda nechta?") ulashishda eng yaxshi (Y6). Timing xatosini tuzatish endi bitta buyruq: `python3 fixb.py vNN 2:6.98-11.33 5:14.58-17.51` (`gaps.py` jimliklaridan; o'zgartirilgan gaplar so'z/s bilan chiqadi). Qisqa ovoz (<28 s): `vNN/tempo.txt` (0.93) + `prep.py` + `pad.py vNN i S`. Manbalar: `examples/2026-12-12/`.
 
+- 2026-12-12: QORBOBO (mavsumiy Yangi yil horror) 22.9k — bayram/fasl mavzulari ko'paytiriladi (XATOLAR Y7); detal-test g'olib (Y8). Jumboqda ochiq savol YO'Q (X23). G'olib formulaning hook MATNI kechagi navbat bilan solishtiriladi (X24, G6). Qayta TTS qilinsa `prep.py` endi `voice_orig.wav` ni o'chiradi (aks holda vdyn eski ovozni ishlatardi). `walk()` y ni bosadi — balandlikda yurish: `{...walk(T), y: h + w.y}`. Manbalar: `examples/2026-12-13/`.
+
 - 2026-12-10: 09–10.12 navbat fayli bo'lmagan (XATOLAR X20) — kunlik ish HAR KUNI navbatni push qilib, `YUKLA_DATE=<ertaga> YUKLA_HOUR=5 yukla.py item` bilan tekshirishi SHART (B5). qc.py endi 5+ so'zli gapda <0.25 s/so'z bo'linishni ham FAIL qiladi (`gaps.py` + `fixtiming.redo`). 9:16 kadr tor: qahramon kamera o'qidan ±3 birlikdan uzoq bo'lmasin, kamera bino/devor ichida bo'lmasin (kontakt-varaq). Manbalar: `examples/2026-12-11/`.
 
 ## 0.0 YUKLASH JADVALI (egasi 2026-11-28, QAT'IY — boshqa bo'limlardan ustun)
